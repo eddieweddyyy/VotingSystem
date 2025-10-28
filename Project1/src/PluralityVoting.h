@@ -38,4 +38,4 @@ class PluralityVoting : public VotingAlgorithm {
         Candiadate* tieBreaker(std::list<Candidate*> candidateList) override;
 };
 
-#endif
+#endif  // PLURALITYVOTING_H_

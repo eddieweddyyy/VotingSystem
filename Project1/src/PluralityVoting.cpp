@@ -55,7 +55,7 @@ std::tuple<std::list<Candidate*>, std::list<Candidate*>> calculateWinners(std::l
                 std::list<Candidate*> ties = {maxCand, cand}
                 maxCand = tieBreaker(ties);
             }
-        }   
+        }
         electCandidate(maxCand);
         i++;
     }

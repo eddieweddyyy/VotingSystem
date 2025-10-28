@@ -101,5 +101,4 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::list<Candidate*
         }
     }
     newFile.close();
-
 }

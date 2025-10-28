@@ -44,4 +44,4 @@ class AuditLogWriter {
 
 };
 
-#endif
+#endif  // AUDITLOGWRITER_H_
