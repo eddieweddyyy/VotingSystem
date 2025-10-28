@@ -1,8 +1,6 @@
 #include "AuditLogWriter.h"
-#include <fstream>
-#include <sstream>
-#include <iomanip>
-#include <algorithm>
+#include "Candidate.h"
+#include "Ballot.h"
 
 AuditLogWriter::AuditLogWriter() {
     date = std::time(nullptr);

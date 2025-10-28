@@ -1,7 +1,6 @@
 #include "PluralityVoting.h"
 #include "Candidate.h"
 #include "Ballot.h"
-#include <iostream>
 
 /**
  * @brief Construct a new Plurality Voting:: Plurality Voting object

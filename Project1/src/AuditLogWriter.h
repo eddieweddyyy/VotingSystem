@@ -4,8 +4,10 @@
 #include <list>
 #include <string>
 #include <ctime>
-#include "Candidate.h"
-#include "Ballot.h"
+#include <fstream>
+#include <sstream>
+#include <iomanip>
+#include <algorithm>
 
 class AuditLogWriter {
     private:
