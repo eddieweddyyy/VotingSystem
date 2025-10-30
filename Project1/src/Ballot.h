@@ -10,8 +10,6 @@
 #include <tuple>
 #include <string>
 
-class Candidate;
-
 class Ballot {
     private:
         int id;
