@@ -1,5 +1,9 @@
+/**
+ * Ballot.h
+ * Implementation file for the Ballot class, representing a single voter's ballot.
+ * Cole Hansen
+ */
 #include "Ballot.h"
-
 
 Ballot::Ballot(int id, std::list<std::tuple<std::string, std::string>> candidates) {
     this->id = id;
