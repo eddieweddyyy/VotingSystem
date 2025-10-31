@@ -21,6 +21,9 @@ class Candidate {
 
         std::tuple<std::string, std::string> getInfo();
 
+        std::string getName() { return name; }
+        std::string getParty() { return party; }
+
         int getNumBallots();
 
         int addBallot(Ballot* ballot);

@@ -1,0 +1,83 @@
+#include "BallotFileReader.h"
+#include "Ballot.h"
+#include "Candidate.h"
+
+BallotFileReader::BallotFileReader(std::string ballotFileName) {
+    this->ballotFileName = ballotFileName;
+}
+
+std::vector<Ballot*> BallotFileReader::getBallots() {
+    return ballots;
+}
+
+std::vector<Candidate*> BallotFileReader::getCandidates() {
+    return candidates;
+}
+
+int BallotFileReader::read(int ballotId) {
+    std::ifstream ballotFile(ballotFileName);
+    
+    std::vector<Candidate*> candidates{};
+    std::vector<Ballot*> ballots{};
+
+    std::string line;
+    getline(ballotFile, line);
+
+    for (size_t i = 0; i < line.length(); i++) {
+        std::string name = "";
+        std::string party = "";
+        // at left bracket, skip 1
+        i++; 
+        // read name until comma
+        while (line[i] != ',') { 
+            name += line[i];
+            i++;
+        }
+        // at comma + space, skip 2
+        i += 2;
+        // read party until right bracket
+        while (line[i] != ']') {
+            party += line[i];
+            i++;
+        }
+        // add our new candidate
+        candidates.push_back(new Candidate(name, party));
+        // at a comma, skip 1 for next iteration
+        i += 1; 
+    }
+
+    while (getline(ballotFile, line)) {
+        std::vector<Candidate*> ballotCandidates {};
+        ballotCandidates.assign(candidates.size(), nullptr);
+
+        // read in candidates to their ranked positions
+        int candidateIndex = 0;
+        for (int i = 0; i < line.size(); i++) {
+            // read until next comma
+            std::string read = "";
+            while (line[i] != ',' && i < line.size()) {
+                read += line[i];
+                i++;
+            }
+            if (read != "") {
+                // add candidate at ranked position if we read one
+                int rank = stoi(read);
+                ballotCandidates[rank-1] = candidates.at(candidateIndex);
+            }
+            candidateIndex++;
+        }
+
+        // get rid of nulls
+        std::vector<Candidate*> actualCandidates {};
+        for (int i = 0; i < ballotCandidates.size(); i++) {
+            if (ballotCandidates[i] != nullptr) {
+                actualCandidates.push_back(ballotCandidates[i]);
+            }
+        }
+
+        ballots.push_back(new Ballot(ballotId, actualCandidates));
+        ballotId++;
+    }
+
+    return ballotId;
+}

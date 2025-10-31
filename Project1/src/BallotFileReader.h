@@ -1,30 +1,27 @@
 #ifndef BALLOT_FILE_READER_H
 #define BALLOT_FILE_READER_H
 
-// TODO: Doxygen
-// TODO: finish impl
-
+#include <vector>
 #include <string>
-#include <list>
-#include "Ballot.h"
-#include "Candidate.h"
+#include <fstream>
 
+class Ballot;
+class Candidate;
 
 class BallotFileReader {
     private:
-        std::list<Ballot*> ballots;
-        std::list<Candidate*> candidates;
-        std::string fileName;
+        std::string ballotFileName;
+        std::vector<Ballot*> ballots {};
+        std::vector<Candidate*> candidates {};
 
     public:
-        BallotFileReader(std::string fileName);
+        BallotFileReader(std::string ballotFileName);
 
-        std::list<Ballot*> getBallots();
+        std::vector<Ballot*> getBallots();
 
-        std::list<Candidate*> getCandidates();
-
-        int read(int ballotStartId);
+        std::vector<Candidate*> getCandidates();
+        
+        int read(int startBallotId);
 };
-
 
 #endif
