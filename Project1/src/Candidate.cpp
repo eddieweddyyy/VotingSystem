@@ -3,7 +3,7 @@
 Candidate::Candidate(std::string name, std::string party) {
     this->name = name;
     this->party = party;
-    this->ballots = std::list<Ballot*> {};
+    this->ballots = std::vector<Ballot*> {};
     this->numBallots = 0;
 }
 
@@ -21,12 +21,12 @@ int Candidate::addBallot(Ballot* ballot) {
     return numBallots;
 }
 
-std::list<Ballot*> Candidate::getBallots() {
+std::vector<Ballot*> Candidate::getBallots() {
     return ballots;
 }
 
-std::list<Ballot*> Candidate::removeBallots() {
+std::vector<Ballot*> Candidate::removeBallots() {
     auto removed = ballots;
-    ballots = std::list<Ballot*> {};
+    ballots = std::vector<Ballot*> {};
     return removed;
 }

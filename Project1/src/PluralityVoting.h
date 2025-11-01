@@ -2,7 +2,7 @@
 #define PLURALITYVOTING_H_
 
 #include "VotingAlgorithm.h"
-#include <list>
+#include <vector>
 #include <tuple>
 #include <string>
 #include <cstdlib>
@@ -14,29 +14,29 @@ class Candidate;
 
 class PluralityVoting : public VotingAlgorithm {
     public:
-    /**
-     * @brief Construct a new Plurality Voting object
-     * 
-     * @param numSeats
-     */
+        /**
+         * @brief Construct a new Plurality Voting object
+         * 
+         * @param numSeats
+         */
         PluralityVoting(int numSeats);
-    /**
-     * @brief 
-     * 
-     * @param ballots 
-     * @param candidates 
-     * @return std::tuple<std::list<Candidate*>, std::list<Candidate*>> 
-     */
-        std::tuple<std::list<Candidate*>, std::list<Candidate*>> calculateWinners(std::list<Ballots*> ballots, std::list<Candidate*> candidateList) override;
+        /**
+         * @brief 
+         * 
+         * @param ballots 
+         * @param candidates 
+         * @return std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> 
+         */
+        std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidatevector) override;
         
     protected:
         /**
-     * @brief Random coin toss to choose the winner in case of a tie between two candidates
-     * 
-     * @param candidateList 
-     * @return Candiadate* 
-     */
-        Candiadate* tieBreaker(std::list<Candidate*> candidateList) override;
+         * @brief Random coin toss to choose the winner in case of a tie between two candidates
+         * 
+         * @param candidatevector 
+         * @return Candiadate* 
+         */
+        Candidate* tieBreaker(std::vector<Candidate*> candidatevector) override;
 };
 
 #endif  // PLURALITYVOTING_H_

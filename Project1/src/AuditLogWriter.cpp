@@ -6,11 +6,11 @@ AuditLogWriter::AuditLogWriter() {
     date = std::time(nullptr);
 }
 
-void AuditLogWriter::appendBallots(std::list<Candidate*> candidateList) {
+void AuditLogWriter::appendBallots(std::vector<Candidate*> candidateList) {
     ballotsPerRound.push_back(candidateList);
 }
 
-void AuditLogWriter::writeLog(int seats, int numCandidates, std::list<Candidate*> electedList, std::list<Candidate*> eliminatedList, std::list<Ballot*> ballots) {
+void AuditLogWriter::writeLog(int seats, int numCandidates, std::vector<Candidate*> electedList, std::vector<Candidate*> eliminatedList, std::vector<Ballot*> ballots) {
     //make filename with date
     std::stringstream ss;
     ss << "SRSElection_" << std::put_time(std::localtime(&date), "%Y%m%d_%H%M");
@@ -69,15 +69,15 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::list<Candidate*
         if (count >= 10) {
             break;
         }
-        if (ballot.getID() == ballot.getShuffleID()) {
-            numTimessame++;
+        if (ballot->getId() == ballot->getShuffleId()) {
+            numTimesSame++;
         }
         count++;
     }
     if (numTimesSame != 10) {
         for (size_t j = 0; j < ballots.size(); j++) {
             if (j > 0) {
-                newFile << ", " <<ballots[j]->getID();
+                newFile << ", " <<ballots[j]->getId();
             }
         }
         newFile << std::endl;
@@ -85,14 +85,14 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::list<Candidate*
 
     //Write ballot assignments into the file according to each round
     for (size_t k = 0; k < ballotsPerRound.size(); k++) {
-        newFile << "Round" << (k + 1) << << std::endl;
-        for (Candiadate* cand : ballotsPerRound[k]) {
+        newFile << "Round" << (k + 1) << std::endl;
+        for (Candidate* cand : ballotsPerRound[k]) {
             auto [name, party] = cand->getInfo();
-            std::list<Ballot*> cand_ballot = cand->getBallots();
+            std::vector<Ballot*> cand_ballot = cand->getBallots();
             newFile << name << ", " << party << ": ";
             for (size_t a = 0; a < cand_ballot.size(); a++) {
                 if (a > 0) {
-                    newFile << ", " << cand_ballot[a]->getID();
+                    newFile << ", " << cand_ballot[a]->getId();
                 }
             }
             newFile << std::endl;

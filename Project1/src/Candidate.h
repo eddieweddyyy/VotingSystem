@@ -3,7 +3,7 @@
 
 // TODO: Doxygen 
 
-#include <list>
+#include <vector>
 #include <tuple>
 #include <string>
 
@@ -13,7 +13,7 @@ class Candidate {
     private:
         std::string name;
         std::string party;
-        std::list<Ballot*> ballots;
+        std::vector<Ballot*> ballots;
         int numBallots;
 
     public:
@@ -28,9 +28,9 @@ class Candidate {
 
         int addBallot(Ballot* ballot);
 
-        std::list<Ballot*> getBallots();
+        std::vector<Ballot*> getBallots();
 
-        std::list<Ballot*> removeBallots();
+        std::vector<Ballot*> removeBallots();
 };
 
 

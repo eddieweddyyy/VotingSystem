@@ -79,3 +79,4 @@ class STVVoting : public VotingAlgorithm {
         int calcDroopQuota(int numSeats, int ballotNum)
 
 }
+#endif  // STVVOTING_H_

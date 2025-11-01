@@ -1,7 +1,7 @@
 #ifndef AUDITLOGWRITER_H_
 #define AUDITLOGWRITER_H_
 
-#include <list>
+#include <vector>
 #include <string>
 #include <ctime>
 #include <fstream>
@@ -9,18 +9,21 @@
 #include <iomanip>
 #include <algorithm>
 
+class Ballot;
+class Candidate;
+
 class AuditLogWriter {
     private:
         /**
         * @brief 
         * 
         */
-        std::list<std::list<Candidate*>> ballotsPerRound;
+        std::vector<std::vector<Candidate*>> ballotsPerRound;
         /**
          * @brief 
          * 
          */
-        std::time_t data;
+        std::time_t date;
     public:
         /**
          * @brief Construct a new Audit Log Writer object
@@ -32,7 +35,7 @@ class AuditLogWriter {
          * 
          * @param candidateList 
          */
-        void appendBallots(std::list<Candidate*> candidateList);
+        void appendBallots(std::vector<Candidate*> candidateList);
         /**
          * @brief 
          * 
@@ -42,7 +45,7 @@ class AuditLogWriter {
          * @param eliminatedList 
          * @param ballots 
          */
-        void writeLog(int seats, int numCandidates, std::list<Candidate*> electedList, std::list<Candidate*> eliminatedList, std::list<Ballot*> ballots);
+        void writeLog(int seats, int numCandidates, std::vector<Candidate*> electedList, std::vector<Candidate*> eliminatedList, std::vector<Ballot*> ballots);
 
 };
 
