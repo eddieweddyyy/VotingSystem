@@ -1,12 +1,9 @@
 #include "STVVoting.h"
+#include "Ballot.h"
 #include "Candidate.h"
 #include "AuditLogWriter.h"
 
 class STVVoting {
-  private:
-    protected std::list<Candidate> winners;
-    protected std::list<Candidate> eliminated;
-    protected std::list<Candidate> candidates;
     protected int seats;
     protected int numBallots;
     protected int candidateCount;
@@ -16,103 +13,103 @@ class STVVoting {
     public:
 
         STVVoting(int seatNum, int candNum) {
-            seats = seatNum;
-            candidateCount = candNum;
-            shuffleEnabled = false;
+            this->seats = seatNum;
+            this->candidateCount = candNum;
+            this->shuffleEnabled = false;
+            this->candidates = std::vector<Candidate*>();
+            this->winners = std::vector<Candidate*>();
+            this->eliminated = std::vector<Candidate*>();
         }
 
         void eliminateCandidate() {
-            Canidate minCand = candidates.front()
-            for (std::list<Candidate>::iterator candIter = ++(candidates.begin()); candIter != candidates.end(); ++candIter) {
-                if ((*candIter).getNumBallots() < minCand.getNumBallots()) {
-                    minCand = (*candIter);
-                } else if ((*candIter).getNumBallots() == minCand.getNumBallots()) {
-                    list<Candidate> tied = {minCand, (*candIter)};
+            Canidate* minCand = this->candidates.front()
+            for (Candidate* currCand : this->candidates) {
+                if (currCand->getNumBallots() < minCand->getNumBallots()) {
+                    minCand = currCand;
+                } else if (currCand->getNumBallots() == minCand->getNumBallots()) {
+                    std::vector<Candidate*> tied = {minCand, currCand};
                     minCand = tieBreaker(tied);
                 }
             }
 
-            minCand.removeBallots();
-            eliminated.push_back(minCand);
+            minCand->removeBallots();
+            this->eliminated.push_back(minCand);
         }
 
-        void displayResults() {
-            std::cout << "---STV Election Results---\n"
-            std::cout << "Total Ballots: " << numBallots << "\n"
-            std::cout << "Number of Seats: " << seats << "\n"
-            std::cout << "Number of Candidates " << candidateCount << "\n\n"
+        std::string displayResults() {
+            std::string display =   "---STV Election Results---\n" + 
+                                    "Total Ballots: " + std::to_string(this->numBallots) + "\n"
+                                    "Number of Seats: " + std::to_string(this->seats) + "\n"
+                                    "Number of Candidates " + std::to_string(this->candidateCount) + "\n\n"
 
-            std::cout << "Elected Candidates:\n"
+            display += "Elected Candidates:\n"
             int i = 1;
-            for (std::list<Candidate>::iterator winIter = winners.begin(); winIter != winners.end(); ++winIter) {
-                std::tuple<string, string> candidateTuple = (*winIter).getInfo();
-                cout << i << ". " << std::get<0>(candidateTuple) << " of the " << std::get<1>(candidateTuple) << " Party."
+            for (Candidate* currWinner : this->winners) {
+                std::tuple<std::string, std::string> candidateTuple = currWinner->getInfo();
+                display += std::to_string(i) + ". " + std::get<0>(candidateTuple) + " of the " + std::get<1>(candidateTuple) + " Party.\n"
                 i++;
             }
             
-            cout << "Eliminated Candidates:\n"
+            display += "\nEliminated Candidates:\n"
             i = 1;
-            for (std::list<Candidate>::iterator elimIter = eliminated.begin(); elimIter != eliminated.end(); ++elimIter) {
-                std::tuple<string, string> candidateTuple = (*elimIter).getInfo();
-                cout << i << ". " << std::get<0>(candidateTuple) << " of the " << std::get<1>(candidateTuple) << " Party."
+            for (Candidate* currElim : this->eliminated) {
+                candidateTuple = elimIter->getInfo();
+                display += std::to_string(i) + ". " + std::get<0>(candidateTuple) + " of the " + std::get<1>(candidateTuple) + " Party.\n"
                 i++;
             }
+            return display
         }
 
-        void generateAuditLog(std::list<Ballot> ballots) {
+        void generateAuditLog(std::vector<Ballot*> ballots) {
             audit.writeLog(seats, candidateCount, winners, eliminated, ballots);
         }
 
-        std::list<Ballot> shuffleBallots(std::list<Ballot> ballots) {
+        std::vector<Ballot*> shuffleBallots(std::vector<Ballot*> ballots) {
             std::mt19937 rand;
-            std::vector<Ballot> vecBallots(ballots.begin(), ballots.end());
 
-            std::shuffle(vecBallots.begin(), vecBallots.end(), rand);
-
-            std::copy(vecBallots.begin(), vecBallots.end(), ballots.begin())
-            
+            std::shuffle(ballots.begin(), ballots.end(), rand);
+                        
             unsigned long int i = 1;
-            for(std::list<Ballot>::iterator ballotIter = ballots.begin(); ballotIter != ballots.end(); ++ballotIter) {
-                (*ballotIter).setShuffleID(i);
+            for(Ballot* currBallot : ballots) {
+                currBallot->setShuffleID(i);
                 i++;
             }
-
             return ballots;
         }
 
         void enableShuffle() {
-            shuffleEnabled = true;
+            this->shuffleEnabled = true;
         }
 
         void disableShuffle() {
-            shuffleEnabled = false;
+            this->shuffleEnabled = false;
         }
 
-        std::tuple<std::list<Candidate>, std::list<Candidate>>
-        calculateWinners(std::list<Ballot> ballots, std::list<Candidate> candidates) {
+        std::tuple<std::vector<Candidate*>, std::vector<Candidate*>>
+        calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidates) {
 
             numBallots = ballots.size()
-            int droop = calcDroopQuota(seats, numBallots)
+            int droop = calcDroopQuota(this->seats, this->numBallots)
 
-            if (shuffleEnabled) {
+            if (this->shuffleEnabled) {
                 ballots = shuffleBallots(ballots);
             }
 
-            while (winners.size() + eliminated.size() < candidateCount) {
+            while (this->winners.size() + this->eliminated.size() < this->candidateCount) {
 
-                for (std::list<Ballot>::iterator ballotIter = ballots.begin(); ballotIter != ballots.end(); ++ballotIter) {
+                for (Ballot* currBallot : ballots) {
                     bool not_allowed = true;
 
                     // ensure current highest ranked candidate on ballot is not already elected or eliminated
                     while (not_allowed) {
-                        std::tuple<string, string> candidateTuple = (*ballotIter).getCandidate();
-                        Candidate cand = findCandidate(candidateTuple);
+                        std::tuple<std::string, std::string> candidateTuple = currBallot->getCandidate();
+                        Candidate* cand = findCandidate(candidateTuple);
 
                         // if (std::find(winners.begin(), winner.end(), cand)) {
                         //     not_allowed = false;
                         //     winner_ballot = true; 
                         // } else 
-                        if (std::find(eliminated.begin(), eliminated.end(), cand)) {
+                        if (std::find(this->eliminated.begin(), this->eliminated.end(), cand) != this->eliminated.end()) {
                             ballot.popCandidate();
                         } else {
                             not_allowed = false;
@@ -120,13 +117,13 @@ class STVVoting {
                     }
 
                     int num_ballots_received = 0;
-                    num_ballots_received = cand.addBallot((*ballotIter));
+                    num_ballots_received = cand->addBallot(currBallot);
 
                     if num_ballots_received >= droop {
                         electCandidate(cand);
                         // remove all ballots assigned to that candidate from the pool
-                        for (std::list<Ballot>::iterator candBallotIter = cand.getBallots().begin(); candBallotIter != cand.getBallots().end(); ++ballotIter) {
-                            ballots.remove((*candBallotIter));
+                        for (Ballot* candCurrBallot : cand->getBallots()) {
+                            ballots.remove(candCurrBallot);
                         }
                     }
                 }
@@ -138,20 +135,20 @@ class STVVoting {
                 eliminateCandidate();
 
             }
+            
+            generateAuditLog(ballots)
 
-            audit.writeLog(seats, candidateCount, winners, eliminated, ballots);
-
-            return make_tuple(winners, eliminated);
+            return make_tuple(this->winners, this->eliminated);
 
         }
 
             protected:
-        Candidate tieBreaker(std::list<Candidate> tiedCandidates) {
+        Candidate* tieBreaker(std::vector<Candidate*> tiedCandidates) {
             minCand = tiedCandidates.front();
-            for (std::list<Candidate>::iterator candIter = ++(tiedCandidates.begin()); candIter != tiedCandidates.end(); ++candIter) {
+            for (Candidate* currCand : tiedCandidates) {
                 // If the current candidate in the loop received their first ballot later (greater shuffle ID = later ballot) they should be eliminated instead
-                if (*candIter).getBallots().front().getShuffleID() > minCand.getBallots.front().getShuffleID() {
-                    minCand = (*candIter);
+                if (currCand->getBallots().front()->getShuffleID() > minCand->getBallots.front()->getShuffleID()) {
+                    minCand = currCand;
                 }
             }
             return minCand;
@@ -161,5 +158,4 @@ class STVVoting {
         int calcDroopQuota(int numSeats, int ballotNum) {
             return floor(static_cast<float>(ballotNum) / static_cast<float>((numSeats + 1))) + 1
         }
-
 };
