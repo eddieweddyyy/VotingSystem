@@ -1,7 +1,7 @@
 #include "gtest/gtest.h"
-#include "Project1/src/PluralityVoting.h"
-#include "Project1/src/Candidate.h"
-#include "Project1/src/Ballot.h"
+#include "../src/PluralityVoting.h"
+#include "../src/Candidate.h"
+#include "../src/Ballot.h"
 #include <vector>
 #include <algorithm>
 
@@ -10,8 +10,6 @@ public:
     void SetUp() override {
         // code here will execute just before the test ensues 
         voting = nullptr;
-        candidates =  nullptr;
-        ballots = nullptr;
     }
 protected:
     PluralityVoting* voting;
@@ -36,7 +34,6 @@ protected:
         }
     }
 };
-    createBallots({0, 0, 0, 0, 0, 1, 1, 1, 2, 2});
 
 /**
  * @brief Tests if the constructor properly initializes the object
@@ -114,7 +111,7 @@ TEST_F(PluralityVotingTest, SeatsEqualCandidatesTest) {
         {"Elliot", "Independent"}
     });
     
-    createBallots({0, 0, 1, 1, 2});
+    createBallots({0, 0, 0, 1, 1, 2});
     
     auto [winners, eliminated] = voting->calculateWinners(ballots, candidates);
     
