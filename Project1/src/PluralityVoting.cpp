@@ -33,7 +33,6 @@ std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> PluralityVoting::ca
             //add ballot to the candidate found
             candidate->addBallot(ballot);
         }
-
     }
 
     int i = 0;
