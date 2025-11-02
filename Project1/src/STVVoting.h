@@ -1,6 +1,9 @@
 #ifndef STVVOTING_H_
 #define STVVOTING_H_
 
+#include "VotingAlgorithm.h"
+#include <vector>
+#include <cstdlib>
 #include <iostream>
 #include <list>
 #include <tuple>
