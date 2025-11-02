@@ -115,7 +115,7 @@ public:
      * @brief Displays the result
      * 
      */
-    virtual void displayResults() const;
+    virtual std::string displayResults() const;
 };
 
 

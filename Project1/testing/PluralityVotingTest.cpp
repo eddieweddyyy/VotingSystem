@@ -34,6 +34,10 @@ protected:
         }
     }
 };
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
 
 /**
  * @brief Tests if the constructor properly initializes the object
@@ -99,7 +103,7 @@ TEST_F(PluralityVotingTest, MultipleWinnersTest) {
 }
 
 /**
- * @brief Tests when number of candidates equals number of seats
+ * @brief Tests when number of candidates equals number of seats (all should be elected)
  * 
  */
 TEST_F(PluralityVotingTest, SeatsEqualCandidatesTest) {

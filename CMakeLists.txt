@@ -29,12 +29,21 @@ target_include_directories(Election
 add_executable(
   PluralityVotingTest
   Project1/testing/PluralityVotingTest.cpp
+<<<<<<< Updated upstream
   #AuditLogWriterTest
   #Project1/testing/AuditLogWriterTest.cpp
 )
 target_link_libraries(
   PluralityVotingTest
   #AuditLogWriterTest
+=======
+  AuditLogWriterTest
+  Project1/testing/AuditLogWriterTest.cpp
+)
+target_link_libraries(
+  PluralityVotingTest
+  AuditLogWriterTest
+>>>>>>> Stashed changes
   PRIVATE
   Election
   GTest::gtest_main
@@ -42,4 +51,8 @@ target_link_libraries(
 
 include(GoogleTest)
 gtest_discover_tests(PluralityVotingTest)
+<<<<<<< Updated upstream
 #gtest_discover_tests(AuditLogWriterTest)
+=======
+gtest_discover_tests(AuditLogWriterTest)
+>>>>>>> Stashed changes
