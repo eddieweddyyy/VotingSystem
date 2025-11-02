@@ -76,4 +76,4 @@ void VotingAlgorithm::setSeats(int numSeats) {
     seats = numSeats;
 }
 
-void VotingAlgorithm::displayResults() const {}
+std::string VotingAlgorithm::displayResults() const {}
