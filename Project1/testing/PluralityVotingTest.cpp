@@ -1,4 +1,4 @@
-#include <gtest/gtest.h>
+#include "gtest/gtest.h"
 #include "Project1/src/PluralityVoting.h"
 #include "Project1/src/Candidate.h"
 #include "Project1/src/Ballot.h"
