@@ -6,7 +6,7 @@
 
 
 int calcDroopQuota(int numSeats, int ballotNum) {
-    return floor(static_cast<float>(ballotNum) / static_cast<float>((numSeats + 1))) + 1
+    return floor(static_cast<float>(ballotNum) / static_cast<float>((numSeats + 1))) + 1;
 }
 
 /**
@@ -14,7 +14,7 @@ int calcDroopQuota(int numSeats, int ballotNum) {
  * 
  * @param seatNum, candNum 
  */
-STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0){
+STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0) {
     this->seats = seatNum;
     this->candidateCount = candNum;
     this->numBallots = 0;
@@ -25,7 +25,7 @@ STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0){
 }
 
 void eliminateCandidate() {
-    Canidate* minCand = this->candidates.front()
+    Canidate* minCand = this->candidates.front();
     for (Candidate* currCand : this->candidates) {
         if (currCand->getNumBallots() < minCand->getNumBallots()) {
             minCand = currCand;
@@ -64,7 +64,7 @@ std::string displayResults() {
 }
 
 void generateAuditLog(std::vector<Ballot*> ballots) {
-    this->audit.writeLog(seats, candidateCount, winners, eliminated, ballots);
+    this->audit.writeLog(this->seats, this->candidateCount, this->winners, this->eliminated, ballots);
 }
 
 std::vector<Ballot*> shuffleBallots(std::vector<Ballot*> ballots) {
@@ -140,7 +140,7 @@ calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidate
         eliminateCandidate();
     }
     
-    generateAuditLog(allballots)
+    generateAuditLog(allballots);
 
     return make_tuple(this->winners, this->eliminated);
 

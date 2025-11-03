@@ -8,19 +8,19 @@
 #include <list>
 #include <tuple>
 #include <string>
+#include <cmath>
 
 class Ballot;
 class Candidate;
 
 class STVVoting : public VotingAlgorithm {
-    private:
         protected int seats;
         protected int numBallots;
         protected int candidateCount;
         private AuditLogWriter audit;
         private bool shuffleEnabled;
 
-
+    private:
         /**
          * @brief 
          * 
