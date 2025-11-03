@@ -75,5 +75,3 @@ std::vector<Candidate*> VotingAlgorithm::getEliminated() const {
 void VotingAlgorithm::setSeats(int numSeats) {
     seats = numSeats;
 }
-
-std::string VotingAlgorithm::displayResults() const {}

@@ -34,10 +34,6 @@ protected:
         }
     }
 };
-<<<<<<< Updated upstream
-=======
-
->>>>>>> Stashed changes
 
 /**
  * @brief Tests if the constructor properly initializes the object

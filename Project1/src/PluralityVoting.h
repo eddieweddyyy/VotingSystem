@@ -28,6 +28,8 @@ class PluralityVoting : public VotingAlgorithm {
          * @return std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> 
          */
         std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidatevector) override;
+
+        std::string displayResults() override;
         
     protected:
         /**

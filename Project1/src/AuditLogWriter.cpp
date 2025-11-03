@@ -75,24 +75,27 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::vector<Candidat
         count++;
     }
     if (numTimesSame != 10) {
-        for (size_t j = 0; j < ballots.size(); j++) {
-            if (j > 0) {
-                newFile << ", " <<ballots[j]->getId();
+        if (!ballots.empty()) {
+            newFile << ballots[0]->getId(); 
+            for (size_t j = 1; j < ballots.size(); j++) {
+                newFile << ", " << ballots[j]->getId();
             }
         }
         newFile << std::endl;
     }
 
-    //Write ballot assignments into the file according to each round
+    // Write ballot into the file according to each round
     for (size_t k = 0; k < ballotsPerRound.size(); k++) {
         newFile << "Round" << (k + 1) << std::endl;
         for (Candidate* cand : ballotsPerRound[k]) {
             auto [name, party] = cand->getInfo();
             std::vector<Ballot*> cand_ballot = cand->getBallots();
             newFile << name << ", " << party << ": ";
-            for (size_t a = 0; a < cand_ballot.size(); a++) {
-                if (a > 0) {
-                    newFile << ", " << cand_ballot[a]->getId();
+            if (!cand_ballot.empty()) {
+                newFile << cand_ballot[0]->getId(); 
+                for (size_t a = 1; a < cand_ballot.size(); a++) {
+                    // 3. Print the comma *before* the ID
+                    newFile << ", " << cand_ballot[a]->getId(); 
                 }
             }
             newFile << std::endl;
