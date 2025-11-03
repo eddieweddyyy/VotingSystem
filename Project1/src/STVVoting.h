@@ -9,27 +9,47 @@
 #include <tuple>
 #include <string>
 
+class Ballot;
+class Candidate;
+
 class STVVoting : public VotingAlgorithm {
+    private:
+        protected int seats;
+        protected int numBallots;
+        protected int candidateCount;
+        private AuditLogWriter audit;
+        private bool shuffleEnabled;
+
+
+        /**
+         * @brief 
+         * 
+         * @param number of seats up for election
+         * @param number of ballots
+         * @return Droop Quota 
+         */
+        int calcDroopQuota(int numSeats, int ballotNum)
+
     public:
 
         /**
          * @brief eliminate candidate with the fewest ballots
          * 
          */
-        void eliminateCanddiate() override;
+        void eliminateCandidate() override;
 
         /**
          * @brief display resutls of STV election
          * 
          */
-        void displayResults() override;
+        string displayResults() override;
 
         /**
          * @brief genereate audit log for STV election
          * 
          * @param ballots
          */
-        void generateAuditLog(std::list<Ballot> ballots);
+        void generateAuditLog(std::vector<Ballot*> ballots);
 
         /**
          * @brief shuffle ballot order
@@ -37,7 +57,7 @@ class STVVoting : public VotingAlgorithm {
          * @param ballots
          * @return shuffled ballots
          */
-        std::list<Ballot> shuffleBallots(std::list<Ballot> ballots);
+        std::vector<Ballot*> shuffleBallots(std::vector<Ballot*> ballots);
 
         /**
          * @brief enable ballot shuffling for STV election
@@ -58,7 +78,7 @@ class STVVoting : public VotingAlgorithm {
          * @param candidates 
          * @return std::tuple<std::list<Candidate>, std::list<Candidate>> 
          */
-        std::tuple<std::list<Candidate>, std::list<Candidate>> calculateWinners(std::list<Ballots> ballots, std::list<Candidate> candidates) override;
+        std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballots*> ballots, std::vector<Candidate*> candidates) override;
 
     protected:
 
@@ -68,18 +88,7 @@ class STVVoting : public VotingAlgorithm {
          * @param tiedCandidates
          * @return Candidate
          */
-        Candidate tieBreaker(std::list<Candiate> tiedCandidates);
-
-    private:
-
-        /**
-         * @brief 
-         * 
-         * @param number of seats up for election
-         * @param number of ballots
-         * @return Droop Quota 
-         */
-        int calcDroopQuota(int numSeats, int ballotNum)
+        Candidate* tieBreaker(std::vector<Candiate*> tiedCandidates);
 
 }
 #endif  // STVVOTING_H_
