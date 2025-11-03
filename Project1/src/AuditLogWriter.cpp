@@ -94,7 +94,6 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::vector<Candidat
             if (!cand_ballot.empty()) {
                 newFile << cand_ballot[0]->getId(); 
                 for (size_t a = 1; a < cand_ballot.size(); a++) {
-                    // 3. Print the comma *before* the ID
                     newFile << ", " << cand_ballot[a]->getId(); 
                 }
             }
