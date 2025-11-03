@@ -16,6 +16,27 @@ public:
         // code here will execute just before the test ensues 
         writer = new AuditLogWriter();
     }
+    void TearDown() override {
+        for (auto* candidate : candidates) {
+            delete candidate;
+        }
+        candidates.clear();
+
+        for (auto* ballot : ballots) {
+            delete ballot;
+        }
+        ballots.clear();
+
+        delete writer;
+
+        for (const auto& filename : createdFiles) {
+            if (std::filesystem::exists(filename)) {
+                std::filesystem::remove(filename);
+            }
+        }
+        createdFiles.clear();
+    }
+    
 protected:
     AuditLogWriter* writer;
     std::vector<Candidate*> candidates;
@@ -37,7 +58,7 @@ protected:
             if (candidateIndices[i] >= 0 && candidateIndices[i] < static_cast<int>(candidates.size())) {
                 choices.push_back(candidates[candidateIndices[i]]);
             }
-            ballots.push_back(new Ballot(i + 1, choices));
+            ballots.push_back(new Ballot(i, choices));
         }
     }
 
@@ -143,12 +164,9 @@ TEST_F(AuditLogWriterTest, AllCandidateTest) {
     std::string filename = findFile();
     std::string content = readFile(filename);
     
-    EXPECT_TRUE(content.find("Eddie") != std::string::npos);
-    EXPECT_TRUE(content.find("Democrat") != std::string::npos);
-    EXPECT_TRUE(content.find("Shana") != std::string::npos);
-    EXPECT_TRUE(content.find("Republican") != std::string::npos);
-    EXPECT_TRUE(content.find("Elliot") != std::string::npos);
-    EXPECT_TRUE(content.find("Independent") != std::string::npos);
+    EXPECT_TRUE(content.find("Eddie, Democrat") != std::string::npos);
+    EXPECT_TRUE(content.find("Shana, Republican") != std::string::npos);
+    EXPECT_TRUE(content.find("Elliot, Independent") != std::string::npos);
 }
 
 /**
@@ -237,7 +255,7 @@ TEST_F(AuditLogWriterTest, AppendBallotsRecordRoundTest) {
         {"Shana", "Republican"}
     });
     
-    createBallots({{0}, {0}, {1}});
+    createBallots({0, 0, 1});
     distributeBallots();
     
     // Append round 1 data
@@ -251,8 +269,8 @@ TEST_F(AuditLogWriterTest, AppendBallotsRecordRoundTest) {
     std::string filename = findFile();
     std::string content = readFile(filename);
     
-    EXPECT_TRUE(content.find("Round1") != std::string::npos);
-    EXPECT_FALSE(content.find("Round4") != std::string::npos); // No Round 4
+    EXPECT_TRUE(content.find("Round 1") != std::string::npos);
+    EXPECT_FALSE(content.find("Round 4") != std::string::npos); // No Round 4
 
 }
 
@@ -270,7 +288,7 @@ TEST_F(AuditLogWriterTest, MultipleRoundsTest) {
         {"Elliot", "Independent"}
     });
     
-    createBallots({{0}, {1}, {2}});
+    createBallots({0, 1, 2});
     distributeBallots();
     
     // Round 1
@@ -287,9 +305,9 @@ TEST_F(AuditLogWriterTest, MultipleRoundsTest) {
     std::string filename = findFile();
     std::string content = readFile(filename);
     
-    EXPECT_TRUE(content.find("Round1") != std::string::npos);
-    EXPECT_TRUE(content.find("Round2") != std::string::npos);
-    EXPECT_FALSE(content.find("Round4") != std::string::npos); // No Round 4
+    EXPECT_TRUE(content.find("Round 1") != std::string::npos);
+    EXPECT_TRUE(content.find("Round 2") != std::string::npos);
+    EXPECT_FALSE(content.find("Round 4") != std::string::npos); // No Round 4
 
 }
 
@@ -303,16 +321,17 @@ TEST_F(AuditLogWriterTest, BallotOrderRecordingTest) {
     });
     
     // Create 10 ballots, each voting for candidates[0]
-    createBallots({{0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}});
+    createBallots({0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
     //make sure 10 ballots were actually created
     ASSERT_EQ(ballots.size(), 10);
 
     // Set all shuffle ids to match their id
     for(size_t i = 0; i < ballots.size(); ++i) {
-        ballots[i]->setShuffleId(i); 
+        int newid = ballots[i]->getId();
+        ballots[i]->setShuffleId(newid); 
     }
     //shuffle
-    ballots[5]->setShuffleId(999);
+    ballots[5]->setShuffleId(50);
     //numTimesSame will be 9
 
     std::vector<Candidate*> elected = {candidates[0]};
@@ -324,7 +343,7 @@ TEST_F(AuditLogWriterTest, BallotOrderRecordingTest) {
     std::string content = readFile(filename);
     
 
-    EXPECT_TRUE(content.find(", 1, 2, 3, 4, 5, 6, 7, 8, 9") != std::string::npos);
+    EXPECT_TRUE(content.find("0, 1, 2, 3, 4, 5, 6, 7, 8, 9") != std::string::npos);
 }
 
 
@@ -336,13 +355,13 @@ TEST_F(AuditLogWriterTest, BallotOrderNotRecordingTest) {
     createCandidates({{"Eddie", "Democrat"}});
     
     // Create 10 ballots, each voting for candidates[0]
-    createBallots({{0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}});
+    createBallots({0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
     
     ASSERT_EQ(ballots.size(), 10);
 
     // Set all shuffle ids to match their id
     for(size_t i = 0; i < ballots.size(); ++i) {
-        ballots[i]->setShuffleId(i); 
+        ballots[i]->setShuffleId(ballots[i]->getId()); 
     }
     // numTimesSame will be 10
 
@@ -356,7 +375,7 @@ TEST_F(AuditLogWriterTest, BallotOrderNotRecordingTest) {
     
     // numTimesSame == 10, so the if statement is skipped
     // The ballot order string should not be printed
-    EXPECT_FALSE(content.find(", 1, 2, 3, 4, 5, 6, 7, 8, 9") != std::string::npos);
+    EXPECT_FALSE(content.find("0, 1, 2, 3, 4, 5, 6, 7, 8, 9") != std::string::npos);
 }
 
 /**
@@ -455,7 +474,7 @@ TEST_F(AuditLogWriterTest, BallotCorrectCandidateTest) {
         {"Shana", "Republican"}
     });
     
-    createBallots({{0}, {0}, {1}});
+    createBallots({0, 0, 1});
     distributeBallots();
     
     writer->appendBallots(candidates);
@@ -557,7 +576,7 @@ TEST_F(AuditLogWriterTest, NoBallotTest) {
     std::string filename = findFile();
     std::string content = readFile(filename);
     
-    EXPECT_TRUE(content.find("Round1") != std::string::npos);
+    EXPECT_TRUE(content.find("Round 1") != std::string::npos);
     EXPECT_TRUE(content.find("Eddie, Democrat: ") != std::string::npos);
     EXPECT_TRUE(content.find("Shana, Republican: ") != std::string::npos);
 }

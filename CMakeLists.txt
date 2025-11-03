@@ -50,4 +50,4 @@ target_link_libraries(
 
 include(GoogleTest)
 gtest_discover_tests(PluralityVotingTest)
-#gtest_discover_tests(AuditLogWriterTest)
+gtest_discover_tests(AuditLogWriterTest)

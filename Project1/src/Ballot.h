@@ -19,6 +19,8 @@ class Ballot {
 
         int getShuffleId();
 
+        void setShuffleId(int id);
+
         Candidate* getCandidate();
 
         Candidate* popCandidate();

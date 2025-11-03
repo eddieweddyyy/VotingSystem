@@ -15,6 +15,8 @@ int Ballot::getId() { return id; }
 
 int Ballot::getShuffleId() { return shuffleId; }
 
+void Ballot::setShuffleId(int id) { shuffleId = id;}
+
 Candidate* Ballot::getCandidate() {
     if (candidates.size() == 0) {
         return nullptr;
