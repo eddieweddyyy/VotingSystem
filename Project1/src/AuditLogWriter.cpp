@@ -7,7 +7,23 @@ AuditLogWriter::AuditLogWriter() {
 }
 
 void AuditLogWriter::appendBallots(std::vector<Candidate*> candidateList) {
-    ballotsPerRound.push_back(candidateList);
+    std::map<std::string, std::vector<int>> round;
+    
+    for (Candidate* cand : candidateList) {
+        auto [name, party] = cand->getInfo();
+        std::string key = name + ", " + party;
+        
+        // Get current ballots and extract their ids
+        std::vector<Ballot*> ballots = cand->getBallots();
+        std::vector<int> ballotIds;
+        for (Ballot* ballot : ballots) {
+            ballotIds.push_back(ballot->getId());
+        }
+        
+        round[key] = ballotIds;
+    }
+    
+    ballotsPerRound.push_back(round);
 }
 
 void AuditLogWriter::writeLog(int seats, int numCandidates, std::vector<Candidate*> electedList, std::vector<Candidate*> eliminatedList, std::vector<Ballot*> ballots) {
@@ -34,17 +50,6 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::vector<Candidat
     //write file
     newFile << "SRS Election" << std::endl;
     newFile << std::put_time(std::localtime(&date), "%Y-%m-%d") << std::endl;
-
-    // Writing all candidate names
-    for (Candidate* cand : electedList) {
-        auto [name, party] = cand->getInfo();
-        newFile << name <<", "<< party<< std::endl;
-    } 
-
-    for (Candidate* cand : eliminatedList) {
-        auto [name, party] = cand->getInfo();
-        newFile << name <<", "<< party<< std::endl;
-    } 
 
     newFile << "Total number of candidates: " << numCandidates << std::endl;
     newFile << "Seats to be filled by election: " << seats << std::endl;
@@ -86,15 +91,14 @@ void AuditLogWriter::writeLog(int seats, int numCandidates, std::vector<Candidat
 
     // Write ballot into the file according to each round
     for (size_t k = 0; k < ballotsPerRound.size(); k++) {
-        newFile << "Round" << (k + 1) << std::endl;
-        for (Candidate* cand : ballotsPerRound[k]) {
-            auto [name, party] = cand->getInfo();
-            std::vector<Ballot*> cand_ballot = cand->getBallots();
-            newFile << name << ", " << party << ": ";
-            if (!cand_ballot.empty()) {
-                newFile << cand_ballot[0]->getId(); 
-                for (size_t a = 1; a < cand_ballot.size(); a++) {
-                    newFile << ", " << cand_ballot[a]->getId(); 
+        newFile << "Round " << (k + 1) << std::endl;
+
+        for (const auto& [candidateKey, ballotIds] : ballotsPerRound[k]) {
+            newFile << candidateKey << ": ";
+            if (!ballotIds.empty()) {
+                newFile << ballotIds[0];
+                for (size_t a = 1; a < ballotIds.size(); a++) {
+                    newFile << ", " << ballotIds[a];
                 }
             }
             newFile << std::endl;
