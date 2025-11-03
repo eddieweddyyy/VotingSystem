@@ -28,7 +28,7 @@ protected:
      * @brief Different algorithms have different tiebreaking rules
      * 
      * @param tiedCandidates 
-     * @return Candidate* 
+     * @return Candidate* winner among tied candidates
      */
     virtual Candidate* tieBreaker(std::vector<Candidate*> tiedCandidates) = 0;
     
@@ -37,7 +37,7 @@ protected:
      * 
      * @param name 
      * @param party 
-     * @return Candidate* 
+     * @return Candidate* candidate to be found
      */
     Candidate* findCandidate(const std::string& name, const std::string& party);
     
@@ -48,7 +48,11 @@ protected:
      */
     void electCandidate(Candidate* candidate);
     
-    // Move a candidate to the eliminated list
+    /**
+     * @brief Move a candidate to the eliminated list
+     * 
+     * @param candidate 
+     */
     void eliminateCandidate(Candidate* candidate);
 
 public:
@@ -61,46 +65,46 @@ public:
     VotingAlgorithm(int numSeats, int ballotCount);
     
     /**
-     * @brief Returns tuple of (winners, eliminated)
+     * @brief Calculate winner based on the what voting algorithm is used
      * 
      * @param ballots 
      * @param candidates 
-     * @return std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> 
+     * @return std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> tuple of (winners, eliminated)
      */
     virtual std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidates) = 0;
     
     /**
      * @brief Get the Seats object
      * 
-     * @return int 
+     * @return int seats 
      */
     int getSeats() const;
 
     /**
      * @brief Get the Candidate List object
      * 
-     * @return std::vector<Candidate*> 
+     * @return std::vector<Candidate*> list of candidates
      */
     std::vector<Candidate*> getCandidateList() const;
 
     /**
      * @brief Get the Num Ballots object
      * 
-     * @return int 
+     * @return int number of ballots
      */
     int getNumBallots() const;
 
     /**
      * @brief Get the Winners object
      * 
-     * @return std::vector<Candidate*> 
+     * @return std::vector<Candidate*> list of elected candidates
      */
     std::vector<Candidate*> getWinners() const;
 
     /**
      * @brief Get the Eliminated object
      * 
-     * @return std::vector<Candidate*> 
+     * @return std::vector<Candidate*> list of eliminated candidates
      */
     std::vector<Candidate*> getEliminated() const;
     
@@ -112,9 +116,9 @@ public:
     void setSeats(int numSeats);
     
     /**
-     * @brief Displays the result and returns the string of what should be displayed
+     * @brief Displays the result of the election
      * 
-     * @return std::string
+     * @return std::string the string of what should be displayed
      */
     virtual std::string displayResults() = 0;
 };

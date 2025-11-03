@@ -22,19 +22,20 @@ class PluralityVoting : public VotingAlgorithm {
          * @param numSeats
          */
         PluralityVoting(int numSeats);
+
         /**
-         * @brief 
+         * @brief Calculate winners of the election based on plurality voting alogrithm
          * 
          * @param ballots 
          * @param candidates 
-         * @return std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> 
+         * @return std::tuple<std::vector<Candidate*>, std::vector<Candidate*>>  tuple of (winners, eliminated)
          */
         std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidatevector) override;
 
         /**
-         * @brief 
+         * @brief Displays the result of the election
          * 
-         * @return std::string 
+         * @return std::string the string of what should be displayed
          */
         std::string displayResults() override;
         

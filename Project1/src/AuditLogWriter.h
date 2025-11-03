@@ -20,25 +20,29 @@ class AuditLogWriter {
         * 
         */
         std::vector<std::map<std::string, std::vector<int>>> ballotsPerRound;
+
         /**
-         * @brief 
+         * @brief Date when the audit log writer was created
          * 
          */
         std::time_t date;
+        
     public:
         /**
          * @brief Construct a new Audit Log Writer object
          * 
          */
         AuditLogWriter();
+
         /**
-         * @brief 
+         * @brief Appends current ballot distribution for a round
          * 
          * @param candidateList 
          */
         void appendBallots(std::vector<Candidate*> candidateList);
+
         /**
-         * @brief 
+         * @brief Writes the audit log to a file
          * 
          * @param seats 
          * @param numCandidates 
