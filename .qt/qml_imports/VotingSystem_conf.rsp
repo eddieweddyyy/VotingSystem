@@ -1,0 +1,9 @@
+-rootPath
+C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+-cmake-output
+-output-file
+C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/.qt/qml_imports/VotingSystem_conf.cmake
+-importPath
+C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+-importPath
+C:/Qt/6.9.2/mingw_64/qml
