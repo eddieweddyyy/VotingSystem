@@ -1,0 +1,62 @@
+#include <vector>
+#include "Ballot.h"
+#include "Candidate.h"
+#include "VotingAlgorithm.h"
+#include "BallotFileReader.h"
+#include "STVVoting.h"
+#include "PluralityVoting.h"
+
+#ifndef INPUT_H
+#define INPUT_H
+
+class Input
+{
+    
+public:
+/**
+ * @brief Create new Input object
+ */
+    Input();
+    /**
+     * @brief Determine if chosen election is STVVoting or Plurality election
+     */
+    void chooseElectionType(std::string type);
+    /**
+     * @brief Read the ballot information from the given ballot files and save them as Ballot
+     * @param ballotFiles list of ballot file names
+     */
+    void loadBallots(std::vector<std::string> ballotFiles);
+    /**
+     * @brief Set up the number of seats in the election
+     * @param seatNum number of seats given by UI
+     */
+    void inputSeats(int seatNum);
+    /**
+     * @brief Run the election based on set information
+     */
+    void runElection();
+    /**
+     * @brief Get the election
+     */
+    VotingAlgorithm* getElection();
+    /**
+     * @brief return the string that shows the results of the election
+     */
+    std::string displayResults();
+
+private:
+/**
+ * @brief list of the ballots read in from loadBallots
+ */
+    std::vector<Ballot*> ballots;
+/**
+ * @brief Election that will be run by runElection
+ */
+    VotingAlgorithm* election;
+    /**
+     * @brief candidates in the given election, found through loadBallots
+     */
+    std::vector<Candidate*> candidates;
+};
+
+#endif

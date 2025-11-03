@@ -327,8 +327,9 @@ TEST_F(AuditLogWriterTest, BallotOrderRecordingTest) {
 
     // Set all shuffle ids to match their id
     for(size_t i = 0; i < ballots.size(); ++i) {
-        int newid = ballots[i]->getId();
-        ballots[i]->setShuffleId(newid); 
+
+        ballots[i]->setShuffleId(ballots[i]->getId()); 
+
     }
     //shuffle
     ballots[5]->setShuffleId(50);

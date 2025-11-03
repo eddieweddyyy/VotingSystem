@@ -16,7 +16,7 @@ class Candidate;
 class AuditLogWriter {
     private:
         /**
-        * @brief 
+        * @brief Stores ballot distribution
         * 
         */
         std::vector<std::map<std::string, std::vector<int>>> ballotsPerRound;

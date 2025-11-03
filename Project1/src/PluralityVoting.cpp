@@ -97,7 +97,9 @@ std::string PluralityVoting::displayResults() {
     for (Candidate* currElim : this->eliminated) {
         auto [name, party] = currElim->getInfo();
         int votes = currElim->getNumBallots();
-        double percentage = (this->numBallots > 0) ? (static_cast<double>(votes) / this->numBallots * 100.0) : 0.0;
+
+        double percentage = (this->numBallots > 0) ? 
+            (static_cast<double>(votes) / this->numBallots * 100.0) : 0.0;
         
         display << i << ". " << name << " of the " << party << " Party. ";
         display << std::fixed << std::setprecision(2) << percentage << "% of votes." << std::endl;

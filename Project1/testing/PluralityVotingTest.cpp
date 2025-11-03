@@ -453,13 +453,14 @@ TEST_F(PluralityVotingTest, DisplayResultsPercentageTest) {
         {"Shana", "Republican"}
     });
     
+
     createBallots({0, 0, 0, 0, 0, 0, 1, 1, 1, 1});
     
     auto [winners, eliminated] = voting->calculateWinners(ballots, candidates);
     std::string result = voting->displayResults();
     
     EXPECT_TRUE(result.find("60.00% of votes") != std::string::npos);
-    
+
     EXPECT_TRUE(result.find("40.00% of votes") != std::string::npos);
 }
 
@@ -487,7 +488,7 @@ TEST_F(PluralityVotingTest, DisplayResultsExactPercentageTest) {
 }
 
 /**
- * @brief Tests displayResults() with no ballots (edge case)
+ * @brief Tets displayResults() with no ballots
  * 
  */
 TEST_F(PluralityVotingTest, DisplayResultsNoBallotTest) {
@@ -498,7 +499,7 @@ TEST_F(PluralityVotingTest, DisplayResultsNoBallotTest) {
         {"Shana", "Republican"}
     });
     
-    // No ballots
+
     auto [winners, eliminated] = voting->calculateWinners(ballots, candidates);
     std::string result = voting->displayResults();
     
@@ -528,7 +529,9 @@ TEST_F(PluralityVotingTest, DisplayResultsSingleCandidateTest) {
     
     size_t nonElectedPos = result.find("Non-Elected Candidates:");
     if (nonElectedPos != std::string::npos) {
-        std::string afterNonElected = result.substr(nonElectedPos + 23); // 23 = length of "Non-Elected Candidates:"
+
+        std::string afterNonElected = result.substr(nonElectedPos + 23);
+
         EXPECT_TRUE(afterNonElected.find("1.") == std::string::npos);
     }
 }
@@ -562,7 +565,7 @@ TEST_F(PluralityVotingTest, DisplayResultsAllTiedTest) {
 }
 
 /**
- * @brief Tests displayResults() with many ballots (large numbers)
+ * @brief Tests displayResults() with many ballots
  * 
  */
 TEST_F(PluralityVotingTest, DisplayResultsManyBallotsTest) {
@@ -573,7 +576,7 @@ TEST_F(PluralityVotingTest, DisplayResultsManyBallotsTest) {
         {"Shana", "Republican"}
     });
     
-    // Eddie: 600 (60%), Shana: 400 (40%)
+
     std::vector<int> ballot;
     for (int i = 0; i < 600; i++) ballot.push_back(0);
     for (int i = 0; i < 400; i++) ballot.push_back(1);
@@ -588,7 +591,7 @@ TEST_F(PluralityVotingTest, DisplayResultsManyBallotsTest) {
 }
 
 /**
- * @brief Tests displayResults() ordering of candidates
+ * @brief Tests displayResults() orders of candidates
  * 
  */
 TEST_F(PluralityVotingTest, DisplayResultsOrderTest) {
@@ -600,7 +603,6 @@ TEST_F(PluralityVotingTest, DisplayResultsOrderTest) {
         {"Elliot", "Independent"}
     });
     
-    // Eddie: 5, Shana: 3, Elliot: 2
     createBallots({0, 0, 0, 0, 0, 1, 1, 1, 2, 2});
     
     auto [winners, eliminated] = voting->calculateWinners(ballots, candidates);
@@ -650,7 +652,7 @@ TEST_F(PluralityVotingTest, DisplayResultsNoSeatsTest) {
 }
 
 /**
- * @brief Tests displayResults() format consistency with party names
+ * @brief Tests displayResults() format with party names
  * 
  */
 TEST_F(PluralityVotingTest, DisplayResultsPartyFormatTest) {
@@ -668,4 +670,5 @@ TEST_F(PluralityVotingTest, DisplayResultsPartyFormatTest) {
     
     EXPECT_TRUE(result.find("of the Democrat Party") != std::string::npos);
     EXPECT_TRUE(result.find("of the Republican Party") != std::string::npos);
+
 }

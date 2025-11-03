@@ -19,7 +19,7 @@ class Ballot {
 
         int getShuffleId();
 
-        void setShuffleId(int id);
+        void setShuffleId(int shuffleId);
 
         Candidate* getCandidate();
 
