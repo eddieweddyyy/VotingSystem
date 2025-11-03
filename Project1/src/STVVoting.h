@@ -14,13 +14,10 @@ class Ballot;
 class Candidate;
 
 class STVVoting : public VotingAlgorithm {
-        protected int seats;
-        protected int numBallots;
-        protected int candidateCount;
-        private AuditLogWriter audit;
-        private bool shuffleEnabled;
 
     private:
+        AuditLogWriter audit;
+        bool shuffleEnabled;
         /**
          * @brief 
          * 
@@ -78,9 +75,12 @@ class STVVoting : public VotingAlgorithm {
          * @param candidates 
          * @return std::tuple<std::list<Candidate>, std::list<Candidate>> 
          */
-        std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballots*> ballots, std::vector<Candidate*> candidates) override;
+        std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidates) override;
 
     protected:
+        int seats;
+        int numBallots;
+        int candidateCount;
 
         /**
          * @brief Construct a new Plurality Voting object
@@ -88,7 +88,7 @@ class STVVoting : public VotingAlgorithm {
          * @param tiedCandidates
          * @return Candidate
          */
-        Candidate* tieBreaker(std::vector<Candiate*> tiedCandidates);
+        Candidate* tieBreaker(std::vector<Candidate*> tiedCandidates);
 
 }
 #endif  // STVVOTING_H_
