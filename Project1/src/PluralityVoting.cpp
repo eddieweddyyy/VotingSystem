@@ -70,5 +70,40 @@ Candidate* PluralityVoting::tieBreaker(std::vector<Candidate*> candidatevector) 
 }
 
 std::string PluralityVoting::displayResults() {
-    return "";
+    std::stringstream display;
+    
+    display << "---Plurality Voting Election Results---" << std::endl;
+    display << "Number of Ballots: " << this->numBallots << std::endl;
+    display << "Number of Seats: " << this->seats << std::endl;
+    display << "Number of Candidates: " << this->candidateCount << std::endl;
+    
+    // Display elected candidates with percentage
+    display << "Elected Candidates:" << std::endl;
+    int i = 1;
+    for (Candidate* currWinner : this->winners) {
+        auto [name, party] = currWinner->getInfo();
+        int votes = currWinner->getNumBallots();
+        double percentage = (this->numBallots > 0) ? 
+            (static_cast<double>(votes) / this->numBallots * 100.0) : 0.0;
+        
+        display << i << ". " << name << " of the " << party << " Party. ";
+        display << std::fixed << std::setprecision(2) << percentage << "% of votes." << std::endl;
+        i++;
+    }
+    
+    // Display non-elected candidates with percentage
+    display << "Non-Elected Candidates:" << std::endl;
+    i = 1;
+    for (Candidate* currElim : this->eliminated) {
+        auto [name, party] = currElim->getInfo();
+        int votes = currElim->getNumBallots();
+        double percentage = (this->numBallots > 0) ? 
+            (static_cast<double>(votes) / this->numBallots * 100.0) : 0.0;
+        
+        display << i << ". " << name << " of the " << party << " Party. ";
+        display << std::fixed << std::setprecision(2) << percentage << "% of votes." << std::endl;
+        i++;
+    }
+    
+    return display.str();
 }
