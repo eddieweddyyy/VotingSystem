@@ -25,7 +25,7 @@ class STVVoting : public VotingAlgorithm {
          * @param number of ballots
          * @return Droop Quota 
          */
-        int calcDroopQuota(int numSeats, int ballotNum)
+        int calcDroopQuota(int numSeats, int ballotNum);
 
     public:
 
@@ -39,7 +39,7 @@ class STVVoting : public VotingAlgorithm {
          * @brief display resutls of STV election
          * 
          */
-        string displayResults() override;
+        std::string displayResults() override;
 
         /**
          * @brief genereate audit log for STV election

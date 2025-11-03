@@ -5,7 +5,7 @@
 
 
 
-int calcDroopQuota(int numSeats, int ballotNum) {
+int STVVoting::calcDroopQuota(int numSeats, int ballotNum) {
     return floor(static_cast<float>(ballotNum) / static_cast<float>((numSeats + 1))) + 1;
 }
 
@@ -24,7 +24,7 @@ STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0) {
     this->eliminated = std::vector<Candidate*>();
 }
 
-void eliminateCandidate() {
+void STVVoting::eliminateCandidate() {
     Canidate* minCand = this->candidates.front();
     for (Candidate* currCand : this->candidates) {
         if (currCand->getNumBallots() < minCand->getNumBallots()) {
@@ -39,7 +39,7 @@ void eliminateCandidate() {
     this->eliminated.push_back(minCand);
 }
 
-std::string displayResults() {
+std::string STVVoting::displayResults() {
     std::string display =   "---STV Election Results---\n" + 
                             "Total Ballots: " + std::to_string(this->numBallots) + "\n" +
                             "Number of Seats: " + std::to_string(this->seats) + "\n" +
@@ -63,7 +63,7 @@ std::string displayResults() {
     return display;
 }
 
-void generateAuditLog(std::vector<Ballot*> ballots) {
+void STVVoting::generateAuditLog(std::vector<Ballot*> ballots) {
     this->audit.writeLog(this->seats, this->candidateCount, this->winners, this->eliminated, ballots);
 }
 
@@ -80,16 +80,16 @@ std::vector<Ballot*> shuffleBallots(std::vector<Ballot*> ballots) {
     return ballots;
 }
 
-void enableShuffle() {
+void STVVoting::enableShuffle() {
     this->shuffleEnabled = true;
 }
 
-void disableShuffle() {
+void STVVoting::disableShuffle() {
     this->shuffleEnabled = false;
 }
 
 std::tuple<std::vector<Candidate*>, std::vector<Candidate*>>
-calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidates) {
+STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidates) {
 
     this->numBallots = ballots.size();
     this->candidates = candidates;
@@ -146,7 +146,7 @@ calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidate
 
 }
 
-Candidate* tieBreaker(std::vector<Candidate*> tiedCandidates) {
+Candidate* STVVoting::tieBreaker(std::vector<Candidate*> tiedCandidates) {
     minCand = tiedCandidates.front();
     for (Candidate* currCand : tiedCandidates) {
         // If the current candidate in the loop received their first ballot later (greater shuffle ID = later ballot) they should be eliminated instead
