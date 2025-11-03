@@ -112,10 +112,11 @@ public:
     void setSeats(int numSeats);
     
     /**
-     * @brief Displays the result
+     * @brief Displays the result and returns the string of what should be displayed
      * 
+     * @return std::string
      */
-    virtual std::string displayResults() const;
+    virtual std::string displayResults() = 0;
 };
 
 

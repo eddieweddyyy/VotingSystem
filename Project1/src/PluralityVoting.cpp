@@ -68,3 +68,7 @@ Candidate* PluralityVoting::tieBreaker(std::vector<Candidate*> candidatevector) 
     int choice = std::rand() % 2;
     return candidatevector[choice];
 }
+
+std::string PluralityVoting::displayResults() {
+    return "";
+}
