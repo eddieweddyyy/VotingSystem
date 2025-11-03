@@ -1,8 +1,6 @@
 #include "STVVoting.h"
-#include "Ballot.h"
 #include "Candidate.h"
-#include "AuditLogWriter.h"
-
+#include "Ballot.h"
 
 
 int STVVoting::calcDroopQuota(int numSeats, int ballotNum) {
@@ -25,7 +23,7 @@ STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0) {
 }
 
 void STVVoting::eliminateCandidate() {
-    Canidate* minCand = this->candidates.front();
+    Candidate* minCand = this->candidates.front();
     for (Candidate* currCand : this->candidates) {
         if (currCand->getNumBallots() < minCand->getNumBallots()) {
             minCand = currCand;
@@ -40,8 +38,7 @@ void STVVoting::eliminateCandidate() {
 }
 
 std::string STVVoting::displayResults() {
-    std::string display =   "---STV Election Results---\n" + 
-                            "Total Ballots: " + std::to_string(this->numBallots) + "\n" +
+    std::string display =   "---STV Election Results---\nTotal Ballots: " + std::to_string(this->numBallots) + "\n" +
                             "Number of Seats: " + std::to_string(this->seats) + "\n" +
                             "Number of Candidates " + std::to_string(this->candidateCount) + "\n\n";
 
@@ -56,7 +53,7 @@ std::string STVVoting::displayResults() {
     display += "\nEliminated Candidates:\n";
     i = 1;
     for (Candidate* currElim : this->eliminated) {
-        candidateTuple = elimIter->getInfo();
+        std::tuple<std::string, std::string> candidateTuple = currElim->getInfo();
         display += std::to_string(i) + ". " + std::get<0>(candidateTuple) + " of the " + std::get<1>(candidateTuple) + " Party.\n";
         i++;
     }
@@ -68,13 +65,14 @@ void STVVoting::generateAuditLog(std::vector<Ballot*> ballots) {
 }
 
 std::vector<Ballot*> shuffleBallots(std::vector<Ballot*> ballots) {
-    std::mt19937 rand;
+    std::random_device rand;
+    std::mt19937 g(rand);
 
-    std::shuffle(ballots.begin(), ballots.end(), rand);
+    std::shuffle(ballots.begin(), ballots.end(), g);
                 
     unsigned long int i = 1;
     for(Ballot* currBallot : ballots) {
-        currBallot->setShuffleID(i);
+        currBallot->setShuffleId(i);
         i++;
     }
     return ballots;
@@ -107,32 +105,31 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
             bool not_allowed = true;
 
             // ensure current highest ranked candidate on ballot is not already elected or eliminated
+            Candidate* cand = currBallot->getCandidate();
             while (not_allowed) {
-                std::tuple<std::string, std::string> candidateTuple = currBallot->getCandidate();
-                Candidate* cand = findCandidate(std::get<0>(candidateTuple), std::get<1>(candidateTuple));
-
                 // If the candidate isn't in this->candidates (e.g. findCandidate returned nullptr), 
                 // then it's in this->winners (since eliminateCandidate doesn't remove candidates from this->candidates but electCandidate does)
-                if (cand == nullptr) || (std::find(this->eliminated.begin(), this->eliminated.end(), cand) != this->eliminated.end()) {
-                    ballot.popCandidate();
+                if ((cand == nullptr) || (std::find(this->eliminated.begin(), this->eliminated.end(), cand) != this->eliminated.end())) {
+                    currBallot->popCandidate();
                 } else {
                     not_allowed = false;
                 }
+                cand = currBallot->getCandidate();
             }
 
             int num_ballots_received = 0;
             num_ballots_received = cand->addBallot(currBallot);
 
-            if num_ballots_received >= droop {
+            if (num_ballots_received >= droop) {
                 electCandidate(cand);
                 // remove all ballots assigned to that candidate from the pool
                 for (Ballot* candCurrBallot : cand->getBallots()) {
                     // remove ballots assigned to new winner from pool
-                    ballots.erase(std::remove(ballots.begin(), ballots.end(), candCurrBallot), ballot.end());  //ballots.remove(candCurrBallot);
+                    ballots.erase(std::remove(ballots.begin(), ballots.end(), candCurrBallot), ballots.end());  //ballots.remove(candCurrBallot);
                 }
             }
         }
-
+    
         // record current ballot distribution
         audit.appendBallots(this->candidates);
 
@@ -147,10 +144,10 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
 }
 
 Candidate* STVVoting::tieBreaker(std::vector<Candidate*> tiedCandidates) {
-    minCand = tiedCandidates.front();
+    Candidate* minCand = tiedCandidates.front();
     for (Candidate* currCand : tiedCandidates) {
         // If the current candidate in the loop received their first ballot later (greater shuffle ID = later ballot) they should be eliminated instead
-        if (currCand->getBallots().front()->getShuffleID() > minCand->getBallots.front()->getShuffleID()) {
+        if (currCand->getBallots().front()->getShuffleId() > minCand->getBallots().front()->getShuffleId()) {
             minCand = currCand;
         }
     }

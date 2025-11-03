@@ -1,10 +1,14 @@
 #ifndef STVVOTING_H_
 #define STVVOTING_H_
 
+#include "Ballot.h"
+#include "Candidate.h"
+#include "AuditLogWriter.h"
 #include "VotingAlgorithm.h"
 #include <vector>
 #include <cstdlib>
 #include <iostream>
+#include <random>
 #include <list>
 #include <tuple>
 #include <string>
@@ -30,10 +34,18 @@ class STVVoting : public VotingAlgorithm {
     public:
 
         /**
+         * @brief Construct a new STV Voting object
+         * 
+         * @param numSeats
+         * @param candNum
+         */
+        STVVoting(int numSeats, int candNum);
+
+        /**
          * @brief eliminate candidate with the fewest ballots
          * 
          */
-        void eliminateCandidate() override;
+        void eliminateCandidate();
 
         /**
          * @brief display resutls of STV election
@@ -90,5 +102,5 @@ class STVVoting : public VotingAlgorithm {
          */
         Candidate* tieBreaker(std::vector<Candidate*> tiedCandidates);
 
-}
+};
 #endif  // STVVOTING_H_
