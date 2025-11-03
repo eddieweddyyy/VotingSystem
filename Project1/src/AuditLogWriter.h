@@ -8,6 +8,7 @@
 #include <sstream>
 #include <iomanip>
 #include <algorithm>
+#include <map>
 
 class Ballot;
 class Candidate;
@@ -18,7 +19,7 @@ class AuditLogWriter {
         * @brief 
         * 
         */
-        std::vector<std::vector<Candidate*>> ballotsPerRound;
+        std::vector<std::map<std::string, std::vector<int>>> ballotsPerRound;
         /**
          * @brief 
          * 
