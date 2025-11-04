@@ -9,15 +9,15 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "Election_autogen/timestamp" "custom" "Election_autogen/deps"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Election_autogen/mocs_compilation.cpp" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp" "CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp" "CMakeFiles/Election.dir/Project1/src/Ballot.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/Ballot.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp" "CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp" "CMakeFiles/Election.dir/Project1/src/Candidate.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/Candidate.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp" "CMakeFiles/Election.dir/Project1/src/Input.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/Input.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp" "CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp" "CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.obj.d"
-  "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp" "CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.obj" "gcc" "CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.obj.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Election_autogen/mocs_compilation.cpp" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp" "CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp" "CMakeFiles/Election.dir/Project1/src/Ballot.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/Ballot.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp" "CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp" "CMakeFiles/Election.dir/Project1/src/Candidate.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/Candidate.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp" "CMakeFiles/Election.dir/Project1/src/Input.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/Input.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp" "CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp" "CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.o.d"
+  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp" "CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

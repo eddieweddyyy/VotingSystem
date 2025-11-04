@@ -74,6 +74,7 @@ void Interface::beginVoting(std::string type, int seats, std::vector<std::string
     }
     QTimer::singleShot(100, this, [this]() {
         input->runElection();
+        emit finishedVoting();
         std::string results = input->displayResults();
         resultsPage->setResults(results);
         goToResultsPage();

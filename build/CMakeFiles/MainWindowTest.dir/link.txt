@@ -1,3 +1,1 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\MainWindowTest.dir/objects.a
-C:\Strawberry\c\bin\ar.exe qc CMakeFiles\MainWindowTest.dir/objects.a @CMakeFiles\MainWindowTest.dir\objects1.rsp
-C:\Strawberry\c\bin\c++.exe -Wl,--whole-archive CMakeFiles\MainWindowTest.dir/objects.a -Wl,--no-whole-archive -o MainWindowTest.exe -Wl,--out-implib,libMainWindowTest.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\MainWindowTest.dir\linkLibs.rsp
+/usr/bin/c++ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o -o MainWindowTest  /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2 /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2 /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2 /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so 

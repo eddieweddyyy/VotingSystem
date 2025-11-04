@@ -63,13 +63,14 @@ void MainWindow::addBallot(){
 
     QString filePath = QDir::currentPath() + "/" + newBallot;
 
-    if (!QFile::exists(filePath)) {
-        QMessageBox::warning(this, "Error", "Ballot file does not exist in the current directory!");
+    if (!newBallot.toLower().endsWith(".csv")) {
+        QMessageBox::warning(this, "Error", "Ballot file must be a CSV file!");
         ui->ballotFileInput->clear();
         return;
     }
-    if (!newBallot.toLower().endsWith(".csv")) {
-        QMessageBox::warning(this, "Error", "Ballot file must be a CSV file!");
+
+    if (!QFile::exists(filePath)) {
+        QMessageBox::warning(this, "Error", "Ballot file does not exist in the current directory!");
         ui->ballotFileInput->clear();
         return;
     }

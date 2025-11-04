@@ -320,12 +320,17 @@ void InterfaceTest::testQuitSignalQuitsApplication()
 {
     // Test that when it receives quit signal, it quits application
     ResultsPage* resultsPage = qobject_cast<ResultsPage*>(
-        interface->findChild<QStackedWidget*>("stackedWidget")->widget(1));
+    interface->findChild<QStackedWidget*>("stackedWidget")->widget(1));
     QVERIFY(resultsPage != nullptr);
     
     QSignalSpy spy(qApp, &QApplication::aboutToQuit);
     
-    emit resultsPage->quit();
+    QTimer::singleShot(0, resultsPage, &ResultsPage::quit);
+
+    QCoreApplication::processEvents();
+    QTest::qWait(100);
+
+    QCOMPARE(spy.count(), 1);
 }
 
 QTEST_MAIN(InterfaceTest)
