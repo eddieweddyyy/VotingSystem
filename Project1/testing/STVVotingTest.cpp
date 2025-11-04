@@ -1,4 +1,5 @@
-#include "gtest/gtest.h"
+// #include "gtest/gtest.h"
+#include <gtest/gtest.h>
 #include "../src/STVVoting.h"
 #include "../src/Candidate.h"
 #include "../src/Ballot.h"
@@ -25,13 +26,14 @@ protected:
     // helper function to create ballots from vectors of candidate choices
     void createBallots(const std::vector<std::vector<int>>& candidateIndices) {
         for (size_t i = 0; i < candidateIndices.size(); i++) {
+            std::vector<Candidate*> choices;
             for (size_t j = 0; j < candidateIndices[i].size(); i++) {
-                std::vector<Candidate*> choices;
                 if (candidateIndices[i][j] >= 0 && candidateIndices[i][j] < static_cast<int>(candidates.size())) {
                     choices.push_back(candidates[candidateIndices[i][j]]);
                 }
             }
             ballots.push_back(new Ballot(i + 1, choices));
+            choices.clear();
         }
     }
 };
@@ -106,15 +108,15 @@ TEST_F(STVVotingTest, ShuffleTest) {
     }
     createBallots(ballot);
 
-    std::vector<Ballot*> shuffled = voting.shuffleBallots(ballots);
+    std::vector<Ballot*> shuffled = voting->shuffleBallots(ballots);
     int numsame = 0;
     for (size_t i = 0; i < shuffled.size(); i++) {
         // Since shuffleid should be set, it should never be 0
-        ASSERT_TRUE(shuffled[i]->getShuffleId != 0);
+        ASSERT_TRUE(shuffled[i]->getShuffleId() != 0);
 
         // count number of id == shuffleid, since we can't assume shufflid will never equal id (random), 
         // but we can guess with higher probability that shuffleid will mostly not equal id
-        if (shuffled[i]->getShuffleId == shuffled[i]->getId) {
+        if (shuffled[i]->getShuffleId() == shuffled[i]->getId()) {
             numsame += 1;
         }
     }
@@ -233,7 +235,7 @@ TEST_F(STVVotingTest, TieBreakerID) {
     
     createCandidates({
         {"Eddie", "Democrat"},
-        {"Shana", "Republican"}
+        {"Shana", "Republican"},
         {"Elliott", "Independent"}
     });
     
@@ -271,7 +273,7 @@ TEST_F(STVVotingTest, NumBallotTieBreaker) {
     createCandidates({
         {"Eddie", "Democrat"},
         {"Shana", "Republican"},
-        {"Elliott", "Independent"}
+        {"Elliott", "Independent"},
         {"Cole", "Green"}
     });
     
@@ -506,14 +508,14 @@ TEST_F(STVVotingTest, CorrectOrderTest) {
     // First round: Elliott elected, Cole elected (7, 10 > 7). Eddie eliminated (fewest votes)
     // Second round: Shana elected with Eddie's votes redistributed to her (skipping Eddie since he's been elected)
     // 1 vote remains unassigned
-    std::vector<int> ballot;
+    std::vector<std::vector<int>> ballot;
     for (int i = 0; i < 3; i++) ballot.push_back({0, 1, 2, 3});  // Eddie
 
     for (int i = 0; i < 7; i++) ballot.push_back({2, 0, 1, 3});  // Elliott
 
     for (int i = 0; i < 5; i++) ballot.push_back({1, 0, 2, 3});  // Shana
 
-    for (int i = 0; i < 10; i++) ballot.push_back({3, 0, 1 2}); // Cole
+    for (int i = 0; i < 10; i++) ballot.push_back({3, 0, 1, 2}); // Cole
     
     createBallots(ballot);
     
