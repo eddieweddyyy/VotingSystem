@@ -1,3 +1,1 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\Test.dir/objects.a
-C:\Strawberry\c\bin\ar.exe qc CMakeFiles\Test.dir/objects.a @CMakeFiles\Test.dir\objects1.rsp
-C:\Strawberry\c\bin\c++.exe -Wl,--whole-archive CMakeFiles\Test.dir/objects.a -Wl,--no-whole-archive -o Test.exe -Wl,--out-implib,libTest.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Test.dir\linkLibs.rsp
+/usr/bin/c++ CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o -o Test  /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 libElection.a lib/libgtest_main.a lib/libgtest.a 

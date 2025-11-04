@@ -7,7 +7,7 @@ Input::Input(){
 
 void Input::chooseElectionType(std::string type){
     if (type.compare("STV") == 0){
-        election = new STVVoting(0);
+        election = new STVVoting(0, 0);
     }
     else{
         election = new PluralityVoting(0);
@@ -41,4 +41,11 @@ std::string Input::displayResults(){
 
 VotingAlgorithm* Input::getElection(){
     return election;
+}
+
+std::vector<Ballot*> Input::getBallots(){
+    return ballots;
+}
+std::vector<Candidate*> Input::getCandidates(){
+    return candidates;
 }

@@ -17,7 +17,7 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
 # Find Qt
-set(CMAKE_PREFIX_PATH "C:/Qt/6.9.2/mingw_64/lib/cmake")
+set(CMAKE_PREFIX_PATH "Project1/Include/cmake")
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets Test)
 # find_package(GTest REQUIRED)
 
@@ -50,6 +50,63 @@ ${CMAKE_SOURCE_DIR}/${SOURCES})
 target_link_libraries(VotingSystem
     PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::Test
 )
+
+# Each QT Test has its own main, so it has to have its own executable
+qt_add_executable(HelpPageTest
+Project1/testing/HelpPageTest.cpp
+Project1/src/HelpPage.cpp)
+target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
+
+qt_add_executable(InterfaceTest
+Project1/testing/InterfaceTest.cpp
+Project1/src/Interface.cpp
+Project1/src/HelpPage.cpp
+Project1/src/MainWindow.cpp
+Project1/src/ResultsPage.cpp
+Project1/src/VotingPage.cpp
+Project1/src/PluralityVoting.cpp
+Project1/src/VotingAlgorithm.cpp
+Project1/src/Candidate.cpp
+Project1/src/Ballot.cpp
+Project1/src/AuditLogWriter.cpp
+Project1/src/Input.cpp
+Project1/src/BallotFileReader.cpp
+Project1/src/STVVoting.cpp)
+target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
+
+qt_add_executable(MainWindowTest
+Project1/testing/MainWindowTest.cpp
+Project1/src/MainWindow.cpp)
+target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
+
+qt_add_executable(ResultsPageTest
+Project1/testing/ResultsPageTest.cpp
+Project1/src/ResultsPage.cpp)
+target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
+
+qt_add_executable(VotingPageTest
+Project1/testing/VotingPageTest.cpp
+Project1/src/VotingPage.cpp)
+target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
+
+qt_add_executable(SystemTest
+Project1/testing/SystemTest.cpp
+Project1/src/Interface.cpp
+Project1/src/HelpPage.cpp
+Project1/src/MainWindow.cpp
+Project1/src/ResultsPage.cpp
+Project1/src/VotingPage.cpp
+Project1/src/PluralityVoting.cpp
+Project1/src/VotingAlgorithm.cpp
+Project1/src/Candidate.cpp
+Project1/src/Ballot.cpp
+Project1/src/AuditLogWriter.cpp
+Project1/src/Input.cpp
+Project1/src/BallotFileReader.cpp
+Project1/src/STVVoting.cpp)
+target_link_libraries(SystemTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
+
+
 
 include(FetchContent)
 FetchContent_Declare(
@@ -99,39 +156,6 @@ target_link_libraries(
 
 include(GoogleTest)
 
-gtest_discover_tests(PluralityVotingTest)
-gtest_discover_tests(AuditLogWriterTest)
+# gtest_discover_tests(PluralityVotingTest)
+# gtest_discover_tests(AuditLogWriterTest)
 gtest_discover_tests(Test)
-
-
-# Each QT Test has its own main, so it has to have its own executable
-qt_add_executable(HelpPageTest
-Project1/testing/HelpPageTest.cpp
-Project1/src/HelpPage.cpp)
-target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-
-qt_add_executable(InterfaceTest
-Project1/testing/InterfaceTest.cpp
-Project1/src/Interface.cpp
-Project1/src/HelpPage.cpp
-Project1/src/MainWindow.cpp
-Project1/src/ResultsPage.cpp
-Project1/src/VotingPage.cpp
-)
-target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-
-qt_add_executable(MainWindowTest
-Project1/testing/MainWindowTest.cpp
-Project1/src/MainWindow.cpp)
-target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-
-qt_add_executable(ResultsPageTest
-Project1/testing/ResultsPageTest.cpp
-Project1/src/ResultsPage.cpp)
-target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-
-qt_add_executable(VotingPageTest
-Project1/testing/VotingPageTest.cpp
-Project1/src/VotingPage.cpp)
-target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-

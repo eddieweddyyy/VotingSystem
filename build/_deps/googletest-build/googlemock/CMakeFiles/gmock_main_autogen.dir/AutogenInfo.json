@@ -1,24 +1,28 @@
 {
-	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen",
-	"CMAKE_BINARY_DIR" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock",
-	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock",
-	"CMAKE_EXECUTABLE" : "C:/Program Files/CMake/bin/cmake.exe",
+	"BUILD_DIR" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen",
+	"CMAKE_BINARY_DIR" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
 	"CMAKE_LIST_FILES" : 
 	[
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/CMakeLists.txt",
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/cmake/gmock.pc.in",
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/cmake/gmock_main.pc.in"
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/CMakeLists.txt",
+		"/usr/share/cmake-3.28/Modules/FindThreads.cmake",
+		"/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake",
+		"/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake",
+		"/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake",
+		"/usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake",
+		"/usr/share/cmake-3.28/Modules/FindPackageMessage.cmake",
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/cmake/gmock.pc.in",
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/cmake/gmock_main.pc.in"
 	],
-	"CMAKE_SOURCE_DIR" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5",
-	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/deps",
+	"CMAKE_SOURCE_DIR" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5",
+	"DEP_FILE" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "gmock_main_autogen/timestamp",
 	"HEADERS" : [],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/include",
-	"MOC_COMPILATION_FILE" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/include",
+	"MOC_COMPILATION_FILE" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : [],
 	"MOC_DEPEND_FILTERS" : 
 	[
@@ -29,52 +33,52 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/include",
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock",
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest/include",
-		"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest",
-		"C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++",
-		"C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32",
-		"C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward",
-		"C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include",
-		"C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed",
-		"C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include"
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/include",
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock",
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest/include",
+		"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest",
+		"/usr/include/c++/14",
+		"/usr/include/x86_64-linux-gnu/c++/14",
+		"/usr/include/c++/14/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/14/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
 	],
 	"MOC_MACRO_NAMES" : 
 	[
 		"Q_OBJECT",
 		"Q_GADGET",
-		"Q_NAMESPACE",
-		"Q_NAMESPACE_EXPORT",
 		"Q_GADGET_EXPORT",
-		"Q_ENUM_NS"
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT"
 	],
 	"MOC_OPTIONS" : [],
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
-		"C:/Strawberry/c/bin/c++.exe",
+		"/usr/bin/c++",
 		"-std=c++17",
-		"-w",
 		"-dM",
 		"-E",
-		"C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp"
+		"-c",
+		"/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/gmock_main_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
-	"PARALLEL" : 10,
-	"PARSE_CACHE_FILE" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main_autogen.dir/ParseCache.txt",
-	"QT_MOC_EXECUTABLE" : "C:/Qt/6.9.2/mingw_64/bin/moc.exe",
-	"QT_UIC_EXECUTABLE" : "C:/Qt/6.9.2/mingw_64/bin/uic.exe",
+	"PARALLEL" : 6,
+	"PARSE_CACHE_FILE" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "/usr/lib/qt6/libexec/uic",
 	"QT_VERSION_MAJOR" : 6,
-	"QT_VERSION_MINOR" : 9,
-	"SETTINGS_FILE" : "C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main_autogen.dir/AutogenUsed.txt",
+	"QT_VERSION_MINOR" : 4,
+	"SETTINGS_FILE" : "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+			"/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
 			"MU",
 			null
 		]
@@ -83,6 +87,5 @@
 	"UIC_SEARCH_PATHS" : [],
 	"UIC_SKIP" : [],
 	"UIC_UI_FILES" : [],
-	"USE_BETTER_GRAPH" : true,
 	"VERBOSITY" : 0
 }

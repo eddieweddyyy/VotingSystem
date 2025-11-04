@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
-# Source directory: C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock
-# Build directory: C:/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock
+# Source directory: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googlemock
+# Build directory: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googlemock
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.

@@ -1,3 +1,6 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/gtest_autogen_timestamp_deps"
+)
 
 # Per-language clean rules from dependency scanning.
 foreach(lang )
