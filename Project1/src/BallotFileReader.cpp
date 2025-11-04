@@ -16,9 +16,6 @@ std::vector<Candidate*> BallotFileReader::getCandidates() {
 
 int BallotFileReader::read(int ballotId) {
     std::ifstream ballotFile(ballotFileName);
-    
-    std::vector<Candidate*> candidates{};
-    std::vector<Ballot*> ballots{};
 
     std::string line;
     getline(ballotFile, line);
