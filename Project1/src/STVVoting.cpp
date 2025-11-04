@@ -66,7 +66,7 @@ void STVVoting::generateAuditLog(std::vector<Ballot*> ballots) {
 
 std::vector<Ballot*> shuffleBallots(std::vector<Ballot*> ballots) {
     std::random_device rand;
-    std::mt19937 g(rand);
+    std::mt19937 g(rand());
 
     std::shuffle(ballots.begin(), ballots.end(), g);
                 
