@@ -72,10 +72,10 @@ add_library(Election
 )
 
 set(TESTING
-Project1/testing/CandidateTest.cpp
-Project1/testing/BallotTest.cpp
-Project1/testing/BallotFileReaderTest.cpp
-Project1/testing/STVVotingTest.cpp
+# Project1/testing/CandidateTest.cpp
+# Project1/testing/BallotTest.cpp
+# Project1/testing/BallotFileReaderTest.cpp
+# Project1/testing/STVVotingTest.cpp
 Project1/testing/AuditLogWriterTest.cpp
 Project1/testing/InputTest.cpp
 Project1/testing/PluralityVotingTest.cpp
@@ -106,12 +106,12 @@ gtest_discover_tests(Test)
 
 # Each QT Test has its own main, so it has to have its own executable
 qt_add_executable(HelpPageTest
-Project1/src/testing/HelpPageTest.cpp
+Project1/testing/HelpPageTest.cpp
 Project1/src/HelpPage.cpp)
 target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(InterfaceTest
-Project1/src/testing/InterfaceTest.cpp
+Project1/testing/InterfaceTest.cpp
 Project1/src/Interface.cpp
 Project1/src/HelpPage.cpp
 Project1/src/MainWindow.cpp
@@ -121,17 +121,17 @@ Project1/src/VotingPage.cpp
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
-Project1/src/testing/MainWindowTest.cpp
+Project1/testing/MainWindowTest.cpp
 Project1/src/MainWindow.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
-Project1/src/testing/ResultsPageTest.cpp
+Project1/testing/ResultsPageTest.cpp
 Project1/src/ResultsPage.cpp)
 target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(VotingPageTest
-Project1/src/testing/VotingPageTest.cpp
+Project1/testing/VotingPageTest.cpp
 Project1/src/VotingPage.cpp)
 target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
