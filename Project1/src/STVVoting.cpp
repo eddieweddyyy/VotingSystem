@@ -23,6 +23,9 @@ STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0) {
 }
 
 void STVVoting::eliminateCandidate() {
+    if (candidates.size() == 0) {
+        return;
+    }
     Candidate* minCand = this->candidates.front();
     for (Candidate* currCand : this->candidates) {
         if (currCand->getNumBallots() < minCand->getNumBallots()) {
@@ -33,8 +36,15 @@ void STVVoting::eliminateCandidate() {
         }
     }
 
+    // Add candidate to eliminated + remove ballots
     minCand->removeBallots();
     this->eliminated.push_back(minCand);
+
+    // remove candidate from candidates
+    auto it = std::find(candidates.begin(), candidates.end(), minCand);
+    if (it != candidates.end()) {
+        candidates.erase(it);
+    }
 }
 
 std::string STVVoting::displayResults() {
@@ -90,6 +100,10 @@ std::tuple<std::vector<Candidate*>, std::vector<Candidate*>>
 STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*> candidates) {
 
     this->numBallots = ballots.size();
+    if (this->numBallots < this->seats) {
+        // Return empty winners/eliminated
+        return make_tuple(this->winners, this->eliminated);
+    }
     this->candidates = candidates;
 
     int droop = calcDroopQuota(this->seats, this->numBallots);
@@ -107,9 +121,9 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
             // ensure current highest ranked candidate on ballot is not already elected or eliminated
             Candidate* cand = currBallot->getCandidate();
             while (not_allowed) {
-                // If the candidate isn't in this->candidates (e.g. findCandidate returned nullptr), 
-                // then it's in this->winners (since eliminateCandidate doesn't remove candidates from this->candidates but electCandidate does)
-                if ((cand == nullptr) || (std::find(this->eliminated.begin(), this->eliminated.end(), cand) != this->eliminated.end())) {
+                // Check if the candidate is on the winners or eliminated list, if they are then remove them. 
+                // If the are not there are either no candiadtes left on the ballot (All candidates won/similar, cand = nullptr) or there is a candidate to assign this ballot to
+                if (((std::find(this->winners.begin(), this->winners.end(), cand) != this->winners.end())) || (std::find(this->eliminated.begin(), this->eliminated.end(), cand) != this->eliminated.end())) {
                     currBallot->popCandidate();
                 } else {
                     not_allowed = false;
@@ -118,9 +132,12 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
             }
 
             int num_ballots_received = 0;
-            num_ballots_received = cand->addBallot(currBallot);
+            // ensure that there are candidates left to receive votes (cand != nullptr). Skip this ballot if cand is nullptr
+            if (cand != nullptr) {
+                num_ballots_received = cand->addBallot(currBallot);
+            }
 
-            if (num_ballots_received >= droop) {
+            if ((num_ballots_received >= droop) && (this->winners.size() < this->seats)) {
                 electCandidate(cand);
                 // remove all ballots assigned to that candidate from the pool
                 for (Ballot* candCurrBallot : cand->getBallots()) {
@@ -147,8 +164,15 @@ Candidate* STVVoting::tieBreaker(std::vector<Candidate*> tiedCandidates) {
     Candidate* minCand = tiedCandidates.front();
     for (Candidate* currCand : tiedCandidates) {
         // If the current candidate in the loop received their first ballot later (greater shuffle ID = later ballot) they should be eliminated instead
-        if (currCand->getBallots().front()->getShuffleId() > minCand->getBallots().front()->getShuffleId()) {
-            minCand = currCand;
+        // Use normal ID if shuffle is disabled
+        if (this->shuffleEnabled) {
+            if (currCand->getBallots().front()->getShuffleId() > minCand->getBallots().front()->getShuffleId()) {
+                minCand = currCand;
+            }
+        } else {
+            if (currCand->getBallots().front()->getId() > minCand->getBallots().front()->getId()) {
+                minCand = currCand;
+            }
         }
     }
     return minCand;
