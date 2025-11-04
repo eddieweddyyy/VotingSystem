@@ -11,7 +11,6 @@
 #include "ResultsPage.h"
 #include "VotingPage.h"
 #include "Input.h"
-#include "ElectionWorker.h"
 
 namespace Ui {
     class Interface;
