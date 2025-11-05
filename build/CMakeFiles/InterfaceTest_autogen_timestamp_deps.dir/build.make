@@ -66,11 +66,11 @@ include CMakeFiles/InterfaceTest_autogen_timestamp_deps.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/InterfaceTest_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
-CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
 CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
-CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
+CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
+CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
 CMakeFiles/InterfaceTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
 
 InterfaceTest_autogen_timestamp_deps: CMakeFiles/InterfaceTest_autogen_timestamp_deps

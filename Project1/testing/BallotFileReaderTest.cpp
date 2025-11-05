@@ -8,12 +8,12 @@
 #include "../src/Candidate.h"
 #include "../src/BallotFileReader.h"
 
-class BallotFileReaderTest : public ::testing:Test {};
+class BallotFileReaderTest : public ::testing::Test {};
 
 /**
  * @brief Test no ballots before read
  */
-F_TEST(BallotFileReaderTest, TestNoBallotsBeforeRead) {
+TEST_F(BallotFileReaderTest, TestNoBallotsBeforeRead) {
     // Create bfr with arbitrary name.
     BallotFileReader* bfr = new BallotFileReader("nofile");
     // Get ballots.
@@ -25,7 +25,7 @@ F_TEST(BallotFileReaderTest, TestNoBallotsBeforeRead) {
 /**
  * @brief Test no candidates before read
  */
-F_TEST(BallotFileReaderTest, TestNoBallotsBeforeRead) {
+TEST_F(BallotFileReaderTest, TestNoCandidatesBeforeRead) {
     // Create bfr with arbitrary file name.
     BallotFileReader* bfr = new BallotFileReader("nofile");
     // Get candidates.
@@ -37,7 +37,7 @@ F_TEST(BallotFileReaderTest, TestNoBallotsBeforeRead) {
 /**
  * @brief Test we get the right candidate from read
  */
-F_TEST(BallotFileReaderTest, RightCandidatesRead) {
+TEST_F(BallotFileReaderTest, RightCandidatesRead) {
     // Create bfr with a real file.
     BallotFileReader* bfr = new BallotFileReader("test_plurality_ballot.csv");
     // Read file.
@@ -53,7 +53,7 @@ F_TEST(BallotFileReaderTest, RightCandidatesRead) {
 /**
  * @brief Test we get the right ballot from read
  */
-F_TEST(BallotFileReaderTest, RightBallotsRead) {
+TEST_F(BallotFileReaderTest, RightBallotsRead) {
     // Create bfr with real file.
     BallotFileReader* bfr = new BallotFileReader("test_plurality_ballot.csv");
     // Read file.

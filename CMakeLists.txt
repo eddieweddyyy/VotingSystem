@@ -130,9 +130,9 @@ add_library(Election
 
 set(TESTING
 # Project1/testing/CandidateTest.cpp
-# Project1/testing/BallotTest.cpp
-# Project1/testing/BallotFileReaderTest.cpp
-# Project1/testing/STVVotingTest.cpp
+Project1/testing/BallotTest.cpp
+Project1/testing/BallotFileReaderTest.cpp
+Project1/testing/STVVotingTest.cpp
 Project1/testing/AuditLogWriterTest.cpp
 Project1/testing/InputTest.cpp
 Project1/testing/PluralityVotingTest.cpp
@@ -156,6 +156,4 @@ target_link_libraries(
 
 include(GoogleTest)
 
-# gtest_discover_tests(PluralityVotingTest)
-# gtest_discover_tests(AuditLogWriterTest)
 gtest_discover_tests(Test)

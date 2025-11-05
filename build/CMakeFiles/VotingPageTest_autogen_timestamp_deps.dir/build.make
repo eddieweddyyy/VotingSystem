@@ -66,11 +66,11 @@ include CMakeFiles/VotingPageTest_autogen_timestamp_deps.dir/compiler_depend.mak
 # Include the progress variables for this target.
 include CMakeFiles/VotingPageTest_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
-CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
 CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
-CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
+CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
+CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
 CMakeFiles/VotingPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
 
 VotingPageTest_autogen_timestamp_deps: CMakeFiles/VotingPageTest_autogen_timestamp_deps

@@ -66,11 +66,11 @@ include CMakeFiles/HelpPageTest_autogen_timestamp_deps.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/HelpPageTest_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
-CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
 CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
-CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
+CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
+CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/qt6/libexec/uic
 CMakeFiles/HelpPageTest_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
 
 HelpPageTest_autogen_timestamp_deps: CMakeFiles/HelpPageTest_autogen_timestamp_deps

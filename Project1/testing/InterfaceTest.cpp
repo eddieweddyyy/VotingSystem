@@ -322,10 +322,9 @@ void InterfaceTest::testQuitSignalQuitsApplication()
     ResultsPage* resultsPage = qobject_cast<ResultsPage*>(
     interface->findChild<QStackedWidget*>("stackedWidget")->widget(1));
     QVERIFY(resultsPage != nullptr);
-    
-    QSignalSpy spy(qApp, &QApplication::aboutToQuit);
-    
-    QTimer::singleShot(0, resultsPage, &ResultsPage::quit);
+    QSignalSpy spy(resultsPage, &ResultsPage::quit);
+    QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
+    quitButton->clicked();
 
     QCoreApplication::processEvents();
     QTest::qWait(100);

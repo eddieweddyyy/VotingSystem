@@ -1248,6 +1248,54 @@ Project1/testing/AuditLogWriterTest.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.s
 .PHONY : Project1/testing/AuditLogWriterTest.cpp.s
 
+Project1/testing/BallotFileReaderTest.o: Project1/testing/BallotFileReaderTest.cpp.o
+.PHONY : Project1/testing/BallotFileReaderTest.o
+
+# target to build an object file
+Project1/testing/BallotFileReaderTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o
+.PHONY : Project1/testing/BallotFileReaderTest.cpp.o
+
+Project1/testing/BallotFileReaderTest.i: Project1/testing/BallotFileReaderTest.cpp.i
+.PHONY : Project1/testing/BallotFileReaderTest.i
+
+# target to preprocess a source file
+Project1/testing/BallotFileReaderTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.i
+.PHONY : Project1/testing/BallotFileReaderTest.cpp.i
+
+Project1/testing/BallotFileReaderTest.s: Project1/testing/BallotFileReaderTest.cpp.s
+.PHONY : Project1/testing/BallotFileReaderTest.s
+
+# target to generate assembly for a file
+Project1/testing/BallotFileReaderTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.s
+.PHONY : Project1/testing/BallotFileReaderTest.cpp.s
+
+Project1/testing/BallotTest.o: Project1/testing/BallotTest.cpp.o
+.PHONY : Project1/testing/BallotTest.o
+
+# target to build an object file
+Project1/testing/BallotTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o
+.PHONY : Project1/testing/BallotTest.cpp.o
+
+Project1/testing/BallotTest.i: Project1/testing/BallotTest.cpp.i
+.PHONY : Project1/testing/BallotTest.i
+
+# target to preprocess a source file
+Project1/testing/BallotTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.i
+.PHONY : Project1/testing/BallotTest.cpp.i
+
+Project1/testing/BallotTest.s: Project1/testing/BallotTest.cpp.s
+.PHONY : Project1/testing/BallotTest.s
+
+# target to generate assembly for a file
+Project1/testing/BallotTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.s
+.PHONY : Project1/testing/BallotTest.cpp.s
+
 Project1/testing/HelpPageTest.o: Project1/testing/HelpPageTest.cpp.o
 .PHONY : Project1/testing/HelpPageTest.o
 
@@ -1391,6 +1439,30 @@ Project1/testing/ResultsPageTest.s: Project1/testing/ResultsPageTest.cpp.s
 Project1/testing/ResultsPageTest.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/testing/ResultsPageTest.cpp.s
 .PHONY : Project1/testing/ResultsPageTest.cpp.s
+
+Project1/testing/STVVotingTest.o: Project1/testing/STVVotingTest.cpp.o
+.PHONY : Project1/testing/STVVotingTest.o
+
+# target to build an object file
+Project1/testing/STVVotingTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o
+.PHONY : Project1/testing/STVVotingTest.cpp.o
+
+Project1/testing/STVVotingTest.i: Project1/testing/STVVotingTest.cpp.i
+.PHONY : Project1/testing/STVVotingTest.i
+
+# target to preprocess a source file
+Project1/testing/STVVotingTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.i
+.PHONY : Project1/testing/STVVotingTest.cpp.i
+
+Project1/testing/STVVotingTest.s: Project1/testing/STVVotingTest.cpp.s
+.PHONY : Project1/testing/STVVotingTest.s
+
+# target to generate assembly for a file
+Project1/testing/STVVotingTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.s
+.PHONY : Project1/testing/STVVotingTest.cpp.s
 
 Project1/testing/SystemTest.o: Project1/testing/SystemTest.cpp.o
 .PHONY : Project1/testing/SystemTest.o
@@ -1669,6 +1741,12 @@ help:
 	@echo "... Project1/testing/AuditLogWriterTest.o"
 	@echo "... Project1/testing/AuditLogWriterTest.i"
 	@echo "... Project1/testing/AuditLogWriterTest.s"
+	@echo "... Project1/testing/BallotFileReaderTest.o"
+	@echo "... Project1/testing/BallotFileReaderTest.i"
+	@echo "... Project1/testing/BallotFileReaderTest.s"
+	@echo "... Project1/testing/BallotTest.o"
+	@echo "... Project1/testing/BallotTest.i"
+	@echo "... Project1/testing/BallotTest.s"
 	@echo "... Project1/testing/HelpPageTest.o"
 	@echo "... Project1/testing/HelpPageTest.i"
 	@echo "... Project1/testing/HelpPageTest.s"
@@ -1687,6 +1765,9 @@ help:
 	@echo "... Project1/testing/ResultsPageTest.o"
 	@echo "... Project1/testing/ResultsPageTest.i"
 	@echo "... Project1/testing/ResultsPageTest.s"
+	@echo "... Project1/testing/STVVotingTest.o"
+	@echo "... Project1/testing/STVVotingTest.i"
+	@echo "... Project1/testing/STVVotingTest.s"
 	@echo "... Project1/testing/SystemTest.o"
 	@echo "... Project1/testing/SystemTest.i"
 	@echo "... Project1/testing/SystemTest.s"
