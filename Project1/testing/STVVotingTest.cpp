@@ -16,6 +16,7 @@ protected:
     STVVoting* voting;
     std::vector<Candidate*> candidates;
     std::vector<Ballot*> ballots;
+
     // helper function to create candidates
     void createCandidates(const std::vector<std::tuple<std::string, std::string>>& candidateInfo) {
         for (const auto& [name, party] : candidateInfo) {
@@ -27,7 +28,7 @@ protected:
     void createBallots(const std::vector<std::vector<int>>& candidateIndices) {
         for (size_t i = 0; i < candidateIndices.size(); i++) {
             std::vector<Candidate*> choices;
-            for (size_t j = 0; j < candidateIndices[i].size(); i++) {
+            for (size_t j = 0; j < candidateIndices[i].size(); j++) {
                 if (candidateIndices[i][j] >= 0 && candidateIndices[i][j] < static_cast<int>(candidates.size())) {
                     choices.push_back(candidates[candidateIndices[i][j]]);
                 }
@@ -602,4 +603,9 @@ TEST_F(STVVotingTest, NoSeatTest) {
     
     EXPECT_EQ(winners.size(), 0);
     EXPECT_EQ(eliminated.size(), 2);
+}
+
+int main(int argc, char **argv) {
+  testing::InitGoogleTest(&argc, argv);
+  return RUN_ALL_TESTS();
 }
