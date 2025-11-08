@@ -30,7 +30,7 @@ void STVVoting::eliminateCandidate() {
     for (Candidate* currCand : this->candidates) {
         if (currCand->getNumBallots() < minCand->getNumBallots()) {
             minCand = currCand;
-        } else if (currCand->getNumBallots() == minCand->getNumBallots()) {
+        } else if (currCand->getNumBallots() == minCand->getNumBallots() && currCand != minCand) {
             std::vector<Candidate*> tied = {minCand, currCand};
             minCand = tieBreaker(tied);
         }
