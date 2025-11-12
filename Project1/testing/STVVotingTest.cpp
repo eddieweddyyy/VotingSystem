@@ -11,6 +11,8 @@ public:
     void SetUp() override {
         // code here will execute just before the test ensues 
         voting = nullptr;
+        candidates.clear();
+        ballots.clear();
     }
 protected:
     STVVoting* voting;
@@ -26,14 +28,25 @@ protected:
     // helper function to create ballots from vectors of candidate choices
     void createBallots(const std::vector<std::vector<int>>& candidateIndices) {
         for (size_t i = 0; i < candidateIndices.size(); i++) {
-            std::vector<Candidate*> choices;
-            for (size_t j = 0; j < candidateIndices[i].size(); i++) {
-                if (candidateIndices[i][j] >= 0 && candidateIndices[i][j] < static_cast<int>(candidates.size())) {
-                    choices.push_back(candidates[candidateIndices[i][j]]);
+            std::vector<Candidate*> choices {};
+            choices.assign(candidates.size(), nullptr);
+    
+            for (size_t j = 0; j < candidateIndices[i].size(); j++) {
+                if (candidateIndices[i][j] >= 0) {
+                    choices[j] = candidates[candidateIndices[i][j]];
                 }
             }
-            ballots.push_back(new Ballot(i + 1, choices));
+    
+            std::vector<Candidate*> nonNullChoices {};
+            for (int j = 0; j < choices.size(); j++) {
+                if (choices[j] != nullptr) {
+                    nonNullChoices.push_back(choices[j]);
+                }
+            }
+    
+            ballots.push_back(new Ballot(i + 1, nonNullChoices));
             choices.clear();
+            nonNullChoices.clear();
         }
     }
 };
@@ -43,7 +56,7 @@ protected:
  * 
  */
 TEST_F(STVVotingTest, ConstructorTest) {
-    voting = new STVVoting(3, 5);
+    STVVoting* voting = new STVVoting(3, 5);
     
     EXPECT_EQ(voting->getSeats(), 3);
     EXPECT_EQ(voting->getNumBallots(), 0);
@@ -52,7 +65,7 @@ TEST_F(STVVotingTest, ConstructorTest) {
 }
 
 /**
- * @brief Tests displayResults() output format and content
+ * @brief Tests displayResults() output for correctness and format
  * 
  */
 TEST_F(STVVotingTest, DisplayResultsTest) {
@@ -66,13 +79,14 @@ TEST_F(STVVotingTest, DisplayResultsTest) {
     
     // Droop = 4 (9 / (2 + 1) -> 3, + 1 = 4), Since all candidates will have the same number of votes after the first distribution round, the candidate that will be eliminated
     // Since (2, Elliott) has receivedd his ballots last (highest ID), he should be eliminated, with Eddie and Shana getting elected.
-    createBallots({
+    createBallots(
+        {
         {0, 1, 2},
         {0, 2, 1},
         {0, 1, 2},
         {1, 0, 2},
         {1, 0, 2},
-        {1, 2, 1},
+        {1, 2, 0},
         {2, 1, 0},
         {2, 1, 0},
         {2, 0, 1}});
@@ -86,13 +100,17 @@ TEST_F(STVVotingTest, DisplayResultsTest) {
     EXPECT_TRUE(result.find("Number of Candidates: 3") != std::string::npos);
     
     EXPECT_TRUE(result.find("Elected Candidates:") != std::string::npos);
-    EXPECT_TRUE(result.find("1. Eddie of the Democrat Party.") != std::string::npos);
-    EXPECT_TRUE(result.find("2. Shana of the Republican Party") != std::string::npos);
+    EXPECT_TRUE(result.find("1. Shana of the Republican Party.") != std::string::npos);
+    EXPECT_TRUE(result.find("2. Eddie of the Democrat Party") != std::string::npos);
     
     EXPECT_TRUE(result.find("Eliminated Candidates:") != std::string::npos);
     EXPECT_TRUE(result.find("1. Elliott of the Independent Party") != std::string::npos);
 }
 
+/**
+ * @brief Test to ensure shuffle functions correctly
+ * 
+ */
 TEST_F(STVVotingTest, ShuffleTest) {
     voting = new STVVoting(2, 3);
 
@@ -168,7 +186,7 @@ TEST_F(STVVotingTest, MultipleWinnersTest) {
         {"Elliott", "Independent"}
     });
     
-    // Since droop is 4 (10 / (3 + 1) -> 2, + 1 -> 3), 2 (Elliott) should be elected in the first round, then his 5th vote will be counted for 0 (Eddie), 
+    // Since droop is 4 (10 / (2 + 1) -> 3, + 1 -> 4), 2 (Elliott) should be elected in the first round, then his 5th vote will be counted for 0 (Eddie), 
     // who should also get elected. The remaining candidate (1, Shana) will be eliminated because there are only 2 seats available
     createBallots({
         {0, 1, 2},
@@ -177,18 +195,18 @@ TEST_F(STVVotingTest, MultipleWinnersTest) {
         {2, 0, 1},
         {2, 0, 1},
         {0, 2, 1},
-        {2, 1, 0},
+        {2, 1, 0}, // Elliott elected here
         {1, 2, 0},
-        {2, 0, 1},
-        {0, 2, 1}});
+        {2, 0, 1}, // vote goes to Eddie r1, 
+        {0, 2, 1}}); // Eddie is elected r1, so Winners = Elliott, Eddie, Eliminated = Shana
     
     auto [winners, eliminated] = voting->calculateWinners(ballots, candidates);
     
     ASSERT_EQ(winners.size(), 2);
     ASSERT_EQ(eliminated.size(), 1);
-    EXPECT_EQ(winners[0]->getName(), "Eddie");
-    EXPECT_EQ(winners[1]->getName(), "Shana");
-    EXPECT_EQ(eliminated[0]->getName(), "Elliott");
+    EXPECT_EQ(winners[0]->getName(), "Elliott");
+    EXPECT_EQ(winners[1]->getName(), "Eddie");
+    EXPECT_EQ(eliminated[0]->getName(), "Shana");
 }
 
 /**
@@ -199,7 +217,7 @@ TEST_F(STVVotingTest, SeatsEqualCandidatesTest) {
     voting = new STVVoting(3, 3);
     
     createCandidates({
-        {"Eddie", "Democrat"},
+        {"Eddie", "DemocratSECT"},
         {"Shana", "Republican"},
         {"Elliott", "Independent"}
     });
@@ -211,7 +229,7 @@ TEST_F(STVVotingTest, SeatsEqualCandidatesTest) {
         {0, 1, 2},
         {1, 0, 2},
         {1, 0, 2},
-        {1, 2, 0},
+        {1, 2, 0},  
         {2, 1, 0},
         {2, 1, 0},
         {2, 0, 1},
@@ -264,7 +282,7 @@ TEST_F(STVVotingTest, TieBreakerID) {
 }
 
 /**
- * @brief Tests tieBreaker() with a candiate having fewer ballots assigned to them than the others.
+ * @brief Tests tieBreaker() with a candidate having fewer ballots assigned to them than the others.
  * 
  */
 TEST_F(STVVotingTest, NumBallotTieBreaker) {
@@ -279,7 +297,7 @@ TEST_F(STVVotingTest, NumBallotTieBreaker) {
     
     // Droop = 4 (9 / (2+1) = 3, + 1 = 4). On first pass: Eddie gets elected, 2 votes to Shana, 2 to Elliott, 1 to Cole. 
     // Cole is eliminated because of having the least amount of votes, vote goes to Eddie (on winners) -> goes to Shana
-    // Shana gets Droop, gets elected. Winners = Eddie, Shana. Eliminated = Cole, Elliott
+    // Shana has 3 votes, Elliott has 2, Elliott is eliminated, votes go to Shana -> Shana is elected. Winners = Eddie, Shana. Eliminated = Cole, Elliott
     createBallots({
         {0, 1, 2, 3},
         {0, 2, 1, 3},
@@ -301,14 +319,14 @@ TEST_F(STVVotingTest, NumBallotTieBreaker) {
     std::string elimOne = eliminated[0]->getName();
     std::string elimTwo = eliminated[1]->getName();
 
-    EXPECT_TRUE(winnerOne == "Eddie");
-    EXPECT_TRUE(winnerTwo == "Shana");
-    EXPECT_TRUE(elimOne == "Cole");
-    EXPECT_TRUE(elimTwo == "Elliott");
+    EXPECT_EQ(winnerOne, "Eddie");
+    EXPECT_EQ(winnerTwo, "Shana");
+    EXPECT_EQ(elimOne, "Cole");
+    EXPECT_EQ(elimTwo, "Elliott");
 }
 
 /**
- * @brief Tests in case of empty ballot FINISH
+ * @brief Tests in case of no ballots
  * 
  */
 TEST_F(STVVotingTest, EmptyBallotTest) {
@@ -329,12 +347,13 @@ TEST_F(STVVotingTest, EmptyBallotTest) {
 }
 
 /**
- * @brief Tests with only one candidate
+ * @brief Tests STV Election with only one candidate
  * 
  */
 TEST_F(STVVotingTest, SingleCandidateTest) {
     voting = new STVVoting(1, 1);
     
+    // Droop = 2 (3 / (1 + 1) -> 1, + 1 = 2)
     createCandidates({
         {"Eddie", "Democrat"}
     });
@@ -349,7 +368,7 @@ TEST_F(STVVotingTest, SingleCandidateTest) {
     ASSERT_EQ(winners.size(), 1);
     ASSERT_EQ(eliminated.size(), 0);
     EXPECT_TRUE(winners[0]->getName() == "Eddie");
-    ASSERT_EQ(winners[0]->getNumBallots(), 3);
+    EXPECT_EQ(winners[0]->getNumBallots(), 2); // Only 2 ballots are counted since droop = 2, third ballot is unnecessary
 }
 
 /**
@@ -437,6 +456,7 @@ TEST_F(STVVotingTest, NullBallotTest) {
         {"Shana", "Republican"}
     });
     
+    // Droop = 3 (5 / (1 + 1) -> 2, + 1 -> 3)
     createBallots(
         {{0, 1},
         {0, 1},
@@ -444,12 +464,12 @@ TEST_F(STVVotingTest, NullBallotTest) {
         {1, 0}});
     
     // Add a ballot with no candidates
-    std::vector<Candidate*> nullpointer;
-    ballots.push_back(new Ballot(3, nullpointer));
+    std::vector<Candidate*> empty;
+    ballots.push_back(new Ballot(5, empty));
     
     auto [winners, eliminated] = voting->calculateWinners(ballots, candidates);
     
-    //ignore nullptr
+    //ignore empty ballot
     ASSERT_EQ(winners.size(), 1);
     ASSERT_EQ(eliminated.size(), 1);
 
@@ -524,20 +544,20 @@ TEST_F(STVVotingTest, CorrectOrderTest) {
     ASSERT_EQ(winners.size(), 3);
     ASSERT_EQ(eliminated.size(), 1);
 
-    EXPECT_TRUE(winners[0]->getName() == "Elliott");
-    EXPECT_TRUE(winners[1]->getName() == "Cole");
-    EXPECT_TRUE(winners[2]->getName() == "Shana");
+    EXPECT_EQ(winners[0]->getName(), "Elliott");
+    EXPECT_EQ(winners[1]->getName(), "Cole");
+    EXPECT_EQ(winners[2]->getName(), "Shana");
 
     // All winners should have droop (7) ballots.
-    ASSERT_EQ(winners[0]->getNumBallots(), 7);
-    ASSERT_EQ(winners[1]->getNumBallots(), 7);
-    ASSERT_EQ(winners[2]->getNumBallots(), 7);
+    EXPECT_EQ(winners[0]->getNumBallots(), 7);
+    EXPECT_EQ(winners[1]->getNumBallots(), 7);
+    EXPECT_EQ(winners[2]->getNumBallots(), 7);
 
-    EXPECT_TRUE(eliminated[0]->getName() == "Eddie");
+    EXPECT_EQ(eliminated[0]->getName(), "Eddie");
 }
 
 /**
- * @brief Tests with cadidates with same parties
+ * @brief Tests with candidates with same parties
  * 
  */
 TEST_F(STVVotingTest, SamePartyTest) {
@@ -602,4 +622,9 @@ TEST_F(STVVotingTest, NoSeatTest) {
     
     EXPECT_EQ(winners.size(), 0);
     EXPECT_EQ(eliminated.size(), 2);
+}
+
+int main(int argc, char **argv) {
+  testing::InitGoogleTest(&argc, argv);
+  return RUN_ALL_TESTS();
 }
