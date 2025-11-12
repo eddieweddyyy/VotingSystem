@@ -149,8 +149,8 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
                 // remove all ballots assigned to that candidate from the pool
                 for (Ballot* candCurrBallot : cand->getBallots()) {
                     // remove ballots assigned to new winner from pool
-                    ballots.erase(std::find(ballots.begin(), ballots.end(), candCurrBallot), ballots.end());
-                }
+                    ballots.erase(std::find(ballots.begin(), ballots.end(), candCurrBallot));
+                }   
             }
         }
     
