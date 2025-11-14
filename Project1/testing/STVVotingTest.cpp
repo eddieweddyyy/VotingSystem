@@ -526,9 +526,8 @@ TEST_F(STVVotingTest, CorrectOrderTest) {
     });
     
     // Droop = 7 (25 / (3+1) = 6, + 1 = 7), So 
-    // First round: Elliott elected, Cole elected (7, 10 > 7). Eddie eliminated (fewest votes)
-    // Second round: Shana elected with Eddie's votes redistributed to her (skipping Eddie since he's been elected)
-    // 1 vote remains unassigned
+    // First round: Elliott elected, Cole elected (7, 7 >= 7). Cole's extra votes go to Eddie, Shana eliminated (fewest votes, 5 votes vs Eddie's 6 with Cole's extras)
+    // Second round: Eddie elected with Shana's votes redistributed to him
     std::vector<std::vector<int>> ballot;
     for (int i = 0; i < 3; i++) ballot.push_back({0, 1, 2, 3});  // Eddie
 
@@ -547,14 +546,14 @@ TEST_F(STVVotingTest, CorrectOrderTest) {
 
     EXPECT_EQ(winners[0]->getName(), "Elliott");
     EXPECT_EQ(winners[1]->getName(), "Cole");
-    EXPECT_EQ(winners[2]->getName(), "Shana");
+    EXPECT_EQ(winners[2]->getName(), "Eddie");
 
     // All winners should have droop (7) ballots.
     EXPECT_EQ(winners[0]->getNumBallots(), 7);
     EXPECT_EQ(winners[1]->getNumBallots(), 7);
     EXPECT_EQ(winners[2]->getNumBallots(), 7);
 
-    EXPECT_EQ(eliminated[0]->getName(), "Eddie");
+    EXPECT_EQ(eliminated[0]->getName(), "Shana");
 }
 
 /**
