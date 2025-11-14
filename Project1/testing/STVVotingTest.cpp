@@ -39,7 +39,7 @@ protected:
             }
     
             std::vector<Candidate*> nonNullChoices {};
-            for (int j = 0; j < choices.size(); j++) {
+            for (size_t j = 0; j < choices.size(); j++) {
                 if (choices[j] != nullptr) {
                     nonNullChoices.push_back(choices[j]);
                 }
@@ -218,7 +218,7 @@ TEST_F(STVVotingTest, SeatsEqualCandidatesTest) {
     voting = new STVVoting(3, 3);
     
     createCandidates({
-        {"Eddie", "DemocratSECT"},
+        {"Eddie", "Democrat"},
         {"Shana", "Republican"},
         {"Elliott", "Independent"}
     });

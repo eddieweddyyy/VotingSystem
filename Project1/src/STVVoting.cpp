@@ -122,7 +122,8 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
 
     while (this->winners.size() + this->eliminated.size() < this->candidateCount) {
 
-        for (Ballot* currBallot : ballots) {
+        for (size_t i = 0; i < ballots.size(); i++) {
+            Ballot* currBallot = ballots[i];
             bool not_allowed = true;
 
             // ensure current highest ranked candidate on ballot is not already elected or eliminated
@@ -150,6 +151,7 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
                 for (Ballot* candCurrBallot : cand->getBallots()) {
                     // remove ballots assigned to new winner from pool
                     ballots.erase(std::find(ballots.begin(), ballots.end(), candCurrBallot));
+                    i--;
                 }   
             }
         }
