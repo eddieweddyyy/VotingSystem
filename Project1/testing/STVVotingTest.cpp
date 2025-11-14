@@ -18,6 +18,7 @@ protected:
     STVVoting* voting;
     std::vector<Candidate*> candidates;
     std::vector<Ballot*> ballots;
+
     // helper function to create candidates
     void createCandidates(const std::vector<std::tuple<std::string, std::string>>& candidateInfo) {
         for (const auto& [name, party] : candidateInfo) {
