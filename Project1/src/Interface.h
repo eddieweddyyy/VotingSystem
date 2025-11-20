@@ -11,7 +11,8 @@
 #include "ResultsPage.h"
 #include "VotingPage.h"
 #include "Input.h"
-#include "ElectionWorker.h"
+#include "STVVoting.h"
+#include "VotingAlgorithm.h"
 
 namespace Ui {
     class Interface;
@@ -21,6 +22,8 @@ class Interface : public QMainWindow
 {
     Q_OBJECT
 
+signals:
+    void finishedVoting();
 public:
     /**
      * @brief Create new Interface object
@@ -33,7 +36,7 @@ public:
      */
     ~Interface();
 
-private slots:
+public slots:
     /**
      * @brief Set the current page to main window page
      */

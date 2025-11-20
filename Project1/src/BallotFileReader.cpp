@@ -16,9 +16,6 @@ std::vector<Candidate*> BallotFileReader::getCandidates() {
 
 int BallotFileReader::read(int ballotId) {
     std::ifstream ballotFile(ballotFileName);
-    
-    std::vector<Candidate*> candidates{};
-    std::vector<Ballot*> ballots{};
 
     std::string line;
     getline(ballotFile, line);
@@ -59,10 +56,20 @@ int BallotFileReader::read(int ballotId) {
                 read += line[i];
                 i++;
             }
-            if (read != "") {
-                // add candidate at ranked position if we read one
-                int rank = stoi(read);
+            if (!read.empty()) {
+                int rank = 0;
+                try{
+                    // add candidate at ranked position if we read one
+                    rank = stoi(read);
+                }catch (const std::invalid_argument&) {
+                    // If invalid (like text), default to position order
+                    rank = candidateIndex + 1;
+                } catch (const std::out_of_range&) {
+                    // If number is too large, clamp it to last rank
+                    rank = candidates.size();
+                }
                 ballotCandidates[rank-1] = candidates.at(candidateIndex);
+
             }
             candidateIndex++;
         }

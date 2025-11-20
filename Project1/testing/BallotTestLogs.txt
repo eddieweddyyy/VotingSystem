@@ -1,0 +1,22 @@
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from BallotTest
+[ RUN      ] BallotTest.Id
+[       OK ] BallotTest.Id (0 ms)
+[ RUN      ] BallotTest.ShuffleId
+[       OK ] BallotTest.ShuffleId (0 ms)
+[ RUN      ] BallotTest.GetCandidateReturnsNullPtr
+[       OK ] BallotTest.GetCandidateReturnsNullPtr (0 ms)
+[ RUN      ] BallotTest.GetCandidateReturnsCorrectCandidate
+[       OK ] BallotTest.GetCandidateReturnsCorrectCandidate (0 ms)
+[ RUN      ] BallotTest.PopCandidateReturnsNullPtr
+[       OK ] BallotTest.PopCandidateReturnsNullPtr (0 ms)
+[ RUN      ] BallotTest.PopCandidateActuallyPops
+[       OK ] BallotTest.PopCandidateActuallyPops (0 ms)
+[ RUN      ] BallotTest.PopCandidateCorrectOrder
+[       OK ] BallotTest.PopCandidateCorrectOrder (0 ms)
+[----------] 7 tests from BallotTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 7 tests.

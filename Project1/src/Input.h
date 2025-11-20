@@ -43,6 +43,14 @@ public:
      * @brief return the string that shows the results of the election
      */
     std::string displayResults();
+    /**
+     * @brief return the ballot list
+     */
+    std::vector<Ballot*> getBallots();
+    /**
+     * @brief return the candidate list
+     */
+    std::vector<Candidate*> getCandidates();
 
 private:
 /**

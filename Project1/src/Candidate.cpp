@@ -11,6 +11,14 @@ std::tuple<std::string, std::string> Candidate::getInfo() {
     return std::tuple<std::string, std::string> {name, party};
 }
 
+std::string Candidate::getName() {
+    return name;
+}
+
+std::string Candidate::getParty() {
+    return party;
+}
+
 int Candidate::getNumBallots() {
     return numBallots;
 }
@@ -28,5 +36,6 @@ std::vector<Ballot*> Candidate::getBallots() {
 std::vector<Ballot*> Candidate::removeBallots() {
     auto removed = ballots;
     ballots = std::vector<Ballot*> {};
+    numBallots = 0;
     return removed;
 }

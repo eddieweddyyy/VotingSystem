@@ -1,6 +1,6 @@
 #include <QtTest/QtTest>
 #include <QLabel>
-#include "VotingPage.h"
+#include "../src/VotingPage.h"
 
 class VotingPageTest : public QObject
 {
