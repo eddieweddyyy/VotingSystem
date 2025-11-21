@@ -43,12 +43,20 @@ std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> MunicipalVoting::ca
             if (cand->getNumBallots() > maxCand->getNumBallots()) {
                 maxCand = cand;
             }
-            else if (cand->getNumBallots() == maxCand->getNumBallots()) {
-                //tiebreaker
-                std::vector<Candidate*> ties = {maxCand, cand};
-                maxCand = tieBreaker(ties);
+        }
+
+        std::vector<Candidate*> tiedCandidates;
+        for (Candidate* cand : this->candidates) {
+            if (cand->getNumBallots() == maxCand->getNumBallots()) {
+                tiedCandidates.push_back(cand);
             }
         }
+
+        // if there are tie(s), tiebreaker
+        if (tiedCandidates.size() > 1) {
+            maxCand = tieBreaker(tiedCandidates);
+        }
+
         electCandidate(maxCand);
         i++;
     }
