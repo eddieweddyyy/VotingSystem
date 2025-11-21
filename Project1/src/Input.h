@@ -65,6 +65,10 @@ private:
      * @brief candidates in the given election, found through loadBallots
      */
     std::vector<Candidate*> candidates;
+    /**
+     * @brief number of seats in election
+     */
+    int numSeats;
 };
 
 #endif
