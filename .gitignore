@@ -1,31 +1,4 @@
-# Ignore Qt source and build trees
-qt_src/
-qt_build/
-
-# General CMake ignores
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-
-# Object files
-*.o
-*.obj
+.vscode/
 *.gch
+*.hxx.gch
 *.pch
-*.d
-
-# MOC, UIC, RCC generated
-moc_*
-*.moc
-*.qrc.depends
-*_autogen/
-
-# Qt build cache
-*.pro.user
-*.qmake.stash
-*.qmake.cache
-
-# Build directories
-build*/
-out*/
