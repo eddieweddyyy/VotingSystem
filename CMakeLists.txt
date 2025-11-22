@@ -6,13 +6,23 @@
 # In build folder: cmake .. -DCMAKE_PREFIX_PATH="$HOME/repo-Team5/Lib/qt_linux/qt_install" -DQt6_DIR="$HOME/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6"
 # In repo folder: cmake --build build
 
+# If failed due to : Test run of "moc" executable "/home/krame965/repo-Team5/Lib/qt_linux/qt_install/libexec/moc" failed.
+# ls -l $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
 # This will correctly set up the CMake environment
+
+# Build Steps:
+# 1. If build folder exists, delete it. Create a new build folder
+# 2. cd into the build folder and run: cmake .. -DCMAKE_PREFIX_PATH="$HOME/repo-Team5/Lib/qt_linux/qt_install" -DQt6_DIR="$HOME/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6"
+#    May need to change $HOME if it does not match the actual path
+#    If not on CSE Lab machine, may just be able to run cmake ..
+# 3. cd out of build folder in to repo-Team5 main folder and run: cmake --build build
+#    If this failed due to: 'Test run of "moc" executable "/home/krame965/repo-Team5/Lib/qt_linux/qt_install/libexec/moc" failed.' or something similar:
+#    Run: chmod +x $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/*
+#    Verify with (should show that it is executable): ls -l $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
 
 # Force Qt lookup inside the repo only
 # Use the Qt built inside the repo
-set(CMAKE_PREFIX_PATH
-    "${CMAKE_SOURCE_DIR}\\Lib\\qt_linux\\qt_install"
-)
+set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}\\Lib\\qt_linux\\qt_install")
 
 # Prevent fallback to system Qt
 set(Qt6_NO_SYSTEM_PATHS ON)
@@ -24,7 +34,7 @@ project(VotingSystem LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-cmake 
+
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
