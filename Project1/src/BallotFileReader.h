@@ -23,6 +23,29 @@ class BallotFileReader {
         BallotFileReader(std::string ballotFileName);
 
         /**
+         * @brief Get the election type
+         * 
+         * Must have called read() before.
+         * 
+         * Return values include the strings:
+         *  "STV": Single Transferable Vote
+         *  "PV": Plurality Vote
+         *  "MV": Municipal Vote
+         * 
+         * @return std::string 
+         */
+        std::string getElectionType();
+
+        /**
+         * @brief Get the number of seats for the election being read.
+         * 
+         * Must have called read() before.
+         * 
+         * @return int
+         */
+        int getNumSeats();
+
+        /**
          * @brief Get the ballots read in from the file.
          * 
          * Must have called read() before.
