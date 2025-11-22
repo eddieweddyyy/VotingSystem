@@ -57,7 +57,7 @@ public slots:
     /**
      * @brief Start the election based on info from main window
      */
-    void beginVoting(std::string type, int seats, std::vector<std::string> ballotFiles, bool shuffleEnabled);
+    void beginVoting(std::vector<std::string> ballotFiles, bool shuffleEnabled);
     /**
      * @brief Return to the page that was open before opening the help page
      */
