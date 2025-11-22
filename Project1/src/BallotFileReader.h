@@ -13,6 +13,8 @@ class BallotFileReader {
         std::string ballotFileName;
         std::vector<Ballot*> ballots {};
         std::vector<Candidate*> candidates {};
+        int numSeats;
+        std::string electionType;
 
     public:
         /**
