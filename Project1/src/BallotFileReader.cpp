@@ -10,6 +10,10 @@ std::vector<Ballot*> BallotFileReader::getBallots() {
     return ballots;
 }
 
+std::vector<Ballot*> BallotFileReader::getInvalidBallots() {
+    return invalidBallots;
+}
+
 std::vector<Candidate*> BallotFileReader::getCandidates() {
     return candidates;
 }
@@ -82,8 +86,14 @@ int BallotFileReader::read(int ballotId) {
             }
         }
 
-        ballots.push_back(new Ballot(ballotId, actualCandidates));
-        ballotId++;
+        if ((getElectionType() == "STV") && ((static_cast<float>(actualCandidates.size()) / static_cast<float>(candidates.size())) < 0.6)) {
+            // STV Ballot with less than 60% of candidates ranked
+            invalidBallots.push_back(new Ballot(1, actualCandidates));
+        } else {
+            // Only add ballot if not invalid (or not STV, in which case we assume valid)
+            ballots.push_back(new Ballot(ballotId, actualCandidates));
+            ballotId++;
+        }
     }
 
     return ballotId;
