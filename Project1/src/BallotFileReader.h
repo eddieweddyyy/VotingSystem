@@ -13,7 +13,6 @@ class BallotFileReader {
         std::string ballotFileName;
         std::vector<Ballot*> ballots {};
         std::vector<Candidate*> candidates {};
-        std::vector<Ballot*> invalidBallots {};
 
     public:
         /**
@@ -31,15 +30,6 @@ class BallotFileReader {
          * @return std::vector<Ballot*> 
          */
         std::vector<Ballot*> getBallots();
-
-        /**
-         * @brief Get the invalid ballots read in from the file.
-         * 
-         * Must have called read() before.
-         * 
-         * @return std::vector<Ballot*> 
-         */
-        std::vector<Ballot*> getInvalidBallots();
 
         /**
          * @brief Get the candidates read in from the file.
