@@ -102,6 +102,7 @@ void SystemTest::initTestCase()
 {
     interface = new Interface();
     interface->show();
+    QTest::qWaitForWindowExposed(interface);
 
     boxSpy = new MessageBoxSpy();
 
@@ -275,36 +276,7 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QVERIFY(stack != nullptr);
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
     QVERIFY(mainWindow != nullptr);
-    interface->goToMainWindow();
 
-    // Test 1: Help from main window
-    int startPage1 = stack->currentIndex();
-    QCOMPARE(startPage1, 0); // Verify we start on main window
-    
-    QSignalSpy spyHelp1(interface, &Interface::accessHelp);
-    helpButton->click();
-    
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyHelp1]() { return spyHelp1.count() > 0; }, 1000));
-    QCOMPARE(stack->currentIndex(), 3);
-    
-    HelpPage* helpPage = qobject_cast<HelpPage*>(stack->widget(3));
-    QVERIFY(helpPage != nullptr);
-    
-    QSignalSpy spyReturn1(helpPage, &HelpPage::returnToPage);
-    QPushButton *returnButton = helpPage->findChild<QPushButton*>("returnButton");
-    QVERIFY(returnButton != nullptr);
-    QTest::mouseClick(returnButton, Qt::LeftButton);
-    
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyReturn1]() { return spyReturn1.count() > 0; }, 1000));
-    
-    // Should return to the page we came from (page 0)
-    int returnPage1 = stack->currentIndex();
-    QVERIFY2(returnPage1 == startPage1, 
-             qPrintable(QString("Expected to return to page %1, got %2").arg(startPage1).arg(returnPage1)));
-
-    // Test 2: Start voting
     QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
     seatInput->setValue(1);
 
@@ -316,46 +288,47 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
     shuffleCheck->setChecked(true);
 
-    QSignalSpy spyBeginVoting(mainWindow, &MainWindow::beginVotingSignal);
-    QSignalSpy spyFinishedVoting(interface, &Interface::finishedVoting);
+    helpButton->click();
+    QTest::qWait(100);
+    QCoreApplication::processEvents();
+    QCOMPARE(stack->currentIndex(), 3);
+    HelpPage* helpPage = qobject_cast<HelpPage*>(stack->widget(3));
+    QPushButton *returnButton = helpPage->findChild<QPushButton*>("returnButton");
+    QTest::mouseClick(returnButton, Qt::LeftButton);
+    QTest::qWait(100);
+    QCoreApplication::processEvents();
+    QCOMPARE(stack->currentIndex(), 0);
 
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     QPushButton *stvButton = mainWindow->findChild<QPushButton*>("stvVotingButton");
     QTest::mouseClick(stvButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyBeginVoting]() { return spyBeginVoting.count() > 0; }, 1000));
-    QCOMPARE(stack->currentIndex(), 2);
-    
-    // Test 3: Help from voting page (BEFORE voting finishes)
-    VotingPage *votingPage = qobject_cast<VotingPage*>(stack->widget(2));
-    QVERIFY(votingPage != nullptr);
-    
-    int startPage2 = stack->currentIndex();
-    QCOMPARE(startPage2, 2); // Verify we're on voting page
-    
-    QSignalSpy spyHelp2(interface, &Interface::accessHelp);
-    helpButton->click();
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyHelp2]() { return spyHelp2.count() > 0; }, 1000));
-    QCOMPARE(stack->currentIndex(), 3);
-    
-    QSignalSpy spyReturn2(helpPage, &HelpPage::returnToPage);
-    QTest::mouseClick(returnButton, Qt::LeftButton);
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyReturn2]() { return spyReturn2.count() > 0; }, 1000));
-    
-    // Check if we're on voting (2) OR results (1)
-    // Because voting might have completed while we were in help
-    int returnPage2 = stack->currentIndex();
-    QVERIFY2(returnPage2 == 2 || returnPage2 == 1, 
-             qPrintable(QString("Expected page 2 or 1, got %1").arg(returnPage2)));
-    
-    if (returnPage2 == 2) {
-        // Wait for voting to complete
-        QVERIFY(QTest::qWaitFor([&spyFinishedVoting]() { return spyFinishedVoting.count() > 0; }, 5000));
-        QCOMPARE(stack->currentIndex(), 1);
-    }
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
-    // Test 4: Help from results page
+    QCOMPARE(stack->currentIndex(), 2);
+    helpButton->click();
+    QTest::qWait(100);
+    QCoreApplication::processEvents();
+    QCOMPARE(stack->currentIndex(), 3);
+    QTest::mouseClick(returnButton, Qt::LeftButton);
+    QTest::qWait(100);
+    QCoreApplication::processEvents();
+    
+
+    QTest::qWait(600);
+    QCoreApplication::processEvents();
+
+    QCOMPARE(stack->currentIndex(), 2);
+
+    helpButton->click();
+    QTest::qWait(100);
+    QCoreApplication::processEvents();
+    QCOMPARE(stack->currentIndex(), 3);
+    QTest::mouseClick(returnButton, Qt::LeftButton);
+    QTest::qWait(100);
+    QCoreApplication::processEvents();
+    QCOMPARE(stack->currentIndex(), 1);
+
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
     QVERIFY(resultsPage != nullptr);
     QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
@@ -363,32 +336,13 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QVERIFY(!resultsText->toPlainText().isEmpty());
     QVERIFY(resultsText->toPlainText().contains("STV"));
 
-    int startPage3 = stack->currentIndex();
-    QCOMPARE(startPage3, 1); // Verify we're on results page
     
-    QSignalSpy spyHelp3(interface, &Interface::accessHelp);
-    helpButton->click();
-    
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyHelp3]() { return spyHelp3.count() > 0; }, 1000));
-    QCOMPARE(stack->currentIndex(), 3);
-    
-    QSignalSpy spyReturn3(helpPage, &HelpPage::returnToPage);
-    QTest::mouseClick(returnButton, Qt::LeftButton);
-    
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyReturn3]() { return spyReturn3.count() > 0; }, 1000));
-    
-    int returnPage3 = stack->currentIndex();
-    QVERIFY2(returnPage3 == startPage3, 
-             qPrintable(QString("Expected to return to page %1, got %2").arg(startPage3).arg(returnPage3)));
-    
-    QSignalSpy spyQuit(resultsPage, &ResultsPage::quit);
+    QSignalSpy spy1(resultsPage, &ResultsPage::quit);
+
     QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
     QTest::mouseClick(quitButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyQuit]() { return spyQuit.count() > 0; }, 1000));
-    
+    QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
 }
 
 void SystemTest::testMultipleVotingRounds(){
@@ -445,9 +399,6 @@ void SystemTest::testMultipleVotingRounds(){
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy2]() { return spy2.count() > 0; }, 1000));
 
-    QCOMPARE(stack->currentIndex(), 2);
-    QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 1; }, 1000));
     QCOMPARE(stack->currentIndex(), 1);
 
     QVERIFY(!resultsText->toPlainText().isEmpty());
@@ -533,9 +484,6 @@ void SystemTest::testErrorRecoveryWorkflow(){
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
     QVERIFY(boxSpy->lastText.contains("already"));
-
-    seatInput->setValue(1);
-
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     QSignalSpy spyv(interface, &Interface::finishedVoting);
 

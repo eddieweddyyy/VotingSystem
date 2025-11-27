@@ -57,11 +57,10 @@ void Interface::goToVoting(){
     }
 void Interface::goToHelpPage(){
     ui->stackedWidget->setCurrentIndex(3);
+    emit accessHelp();
     }
-void Interface::beginVoting(std::string type, int seats, std::vector<std::string> ballotFiles, bool shuffleEnabled) {
-    input->chooseElectionType(type);
+void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEnabled) {
     input->loadBallots(ballotFiles);
-    input->inputSeats(seats);
     goToVoting();
     STVVoting* voting = static_cast<STVVoting*>(input->getElection());
     if (voting != nullptr){

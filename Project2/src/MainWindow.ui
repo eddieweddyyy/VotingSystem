@@ -6,53 +6,17 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>428</width>
-    <height>331</height>
+    <width>434</width>
+    <height>347</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
   </property>
-  <widget class="QLabel" name="dateTime">
-   <property name="geometry">
-    <rect>
-     <x>10</x>
-     <y>10</y>
-     <width>71</width>
-     <height>16</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>DateTime</string>
-   </property>
-  </widget>
-  <widget class="QLabel" name="seatNumberLabel">
-   <property name="geometry">
-    <rect>
-     <x>10</x>
-     <y>30</y>
-     <width>81</width>
-     <height>16</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>Seat Number:</string>
-   </property>
-  </widget>
-  <widget class="QSpinBox" name="seatInput">
-   <property name="geometry">
-    <rect>
-     <x>90</x>
-     <y>30</y>
-     <width>51</width>
-     <height>24</height>
-    </rect>
-   </property>
-  </widget>
   <widget class="QLabel" name="ballotFileLabel">
    <property name="geometry">
     <rect>
-     <x>160</x>
+     <x>60</x>
      <y>30</y>
      <width>71</width>
      <height>16</height>
@@ -65,7 +29,7 @@
   <widget class="QLineEdit" name="ballotFileInput">
    <property name="geometry">
     <rect>
-     <x>240</x>
+     <x>130</x>
      <y>30</y>
      <width>141</width>
      <height>22</height>
@@ -75,43 +39,30 @@
   <widget class="QListView" name="ballotFileList">
    <property name="geometry">
     <rect>
-     <x>160</x>
+     <x>60</x>
      <y>60</y>
-     <width>221</width>
+     <width>211</width>
      <height>161</height>
     </rect>
    </property>
   </widget>
-  <widget class="QPushButton" name="pluralityButton">
+  <widget class="QPushButton" name="beginVotingButton">
    <property name="geometry">
     <rect>
-     <x>50</x>
+     <x>300</x>
      <y>260</y>
      <width>101</width>
      <height>24</height>
     </rect>
    </property>
    <property name="text">
-    <string>Plurality Voting</string>
-   </property>
-  </widget>
-  <widget class="QPushButton" name="stvVotingButton">
-   <property name="geometry">
-    <rect>
-     <x>190</x>
-     <y>260</y>
-     <width>101</width>
-     <height>24</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>STV Voting</string>
+    <string>Begin Voting</string>
    </property>
   </widget>
   <widget class="QCheckBox" name="shuffleEnabled">
    <property name="geometry">
     <rect>
-     <x>190</x>
+     <x>300</x>
      <y>290</y>
      <width>111</width>
      <height>20</height>
@@ -124,7 +75,7 @@
   <widget class="QPushButton" name="addBallotButton">
    <property name="geometry">
     <rect>
-     <x>390</x>
+     <x>280</x>
      <y>30</y>
      <width>31</width>
      <height>24</height>
@@ -137,7 +88,7 @@
   <widget class="QPushButton" name="removeBallotButton">
    <property name="geometry">
     <rect>
-     <x>390</x>
+     <x>280</x>
      <y>200</y>
      <width>31</width>
      <height>24</height>

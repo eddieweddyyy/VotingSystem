@@ -10,7 +10,8 @@ MainWindow::MainWindow(QWidget* parent)
     ui->ballotFileList->setModel(model);
     connect(ui->addBallotButton, &QPushButton::clicked, this, &MainWindow::addBallot);
     connect(ui->removeBallotButton, &QPushButton::clicked, this, &MainWindow::removeBallot);
-    connect(ui->beginVotingButton, &QPushButton::clicked, this, [this](){beginVoting();});
+    connect(ui->pluralityButton, &QPushButton::clicked, this, [this](){beginVoting("Plurality");});
+    connect(ui->stvVotingButton, &QPushButton::clicked, this, [this](){beginVoting("STV");});
 }
 
 MainWindow::~MainWindow()
@@ -18,8 +19,13 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
-void MainWindow::beginVoting(){
+void MainWindow::beginVoting(std::string type){
+    bool validSeats = true;
     bool validBallots = true;
+    int seats = ui->seatInput->value();
+    if (seats <= 0){
+        validSeats = false;
+    }
     std::vector<std::string> ballotList = {};
 
     for (QString qstr: model->stringList()){
@@ -31,13 +37,21 @@ void MainWindow::beginVoting(){
         validBallots = false;
     }
 
-    if(!validBallots){
-        std::string message = "Enter at least one ballot file";
+    if(!validSeats || !validBallots){
+        std::string message = "";
+        if (!validSeats){
+            message = "Enter a valid number of seats (1 or more)";
+        }
+        if (!validBallots){
+            message += "\nEnter at least one ballot file";
+        }
+
         QMessageBox::warning(this, "Error",  QString::fromStdString(message));
     }else{
         model->setStringList({});
+        ui->seatInput->setValue(0);
         bool shuffleEnabled = ui->shuffleEnabled->isChecked();
-        emit beginVotingSignal(ballotList, shuffleEnabled);
+        emit beginVotingSignal(type, seats, ballotList, shuffleEnabled);
     }
 }
 

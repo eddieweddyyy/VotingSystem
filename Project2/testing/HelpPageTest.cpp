@@ -46,7 +46,26 @@ void HelpPageTest::testHelpTextContent()
     
     QString actualText = helpText->toPlainText();
     
-    QString expectedText = "";
+    QString expectedText = "Main Window:"+
+"Ballot File(s): Input relative path to Ballot file. The ballot file must include:"+
+"	Voting Algorithm (STV, PV, or MV)"+
+"	Number of Seats"+
+"	Candidates ([Name, Party])"+
+"	Ballots (at least 1)"+
+"The \"+\" button is to add the ballot file inputted (if the given file is not a valid csv file it will not input)."+
+"If you want to remove a ballot file from the list, select the ballot file in the list and click the \"-\" button."+
+"Once all of the wanted ballot files have been inputted, select Begin Voting to begin voting.\n"+
+"VotingPage:"+
+"Is open when the voting algorithm is running.\n"+
+"ResultsPage:"+
+"Shows the results of the given voting algorithm. It lists the:"+
+"	Election type"+
+"	Candidates in election"+
+"	Winning candidates"+
+"	Eliminated candidates"+
+"	Statistics on the election"+
+"Able to Vote Again to return to the main page and run another election."+
+"Able to Quit to close the application";
         
     QVERIFY(!actualText.isEmpty());
     

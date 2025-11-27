@@ -20,12 +20,10 @@ class MainWindow : public QWidget
 signals:
     /**
      * @brief Indicates that user requested election result calculation to begin
-     * @param type Indicates election type
-     * @param seats Indicates number of seats in this election
-     * @param ballotFiles Indicates the ballot files in this election
+     * @param ballotFiles Indicates the ballot files in this election (which has election type and seats in it)
      * @param shuffleEnable Indicates if shuffle is enabled, if the election is a test or not
      */
-    void beginVotingSignal(std::string type, int seats, std::vector<std::string> ballotFiles, bool shuffleEnabled);
+    void beginVotingSignal(std::vector<std::string> ballotFiles, bool shuffleEnabled);
 private slots:
     /**
      * @brief how the user adds a ballot to the list
@@ -36,10 +34,9 @@ private slots:
      */
     void removeBallot();
     /**
-     * @brief how the user starts the election based on the election button they pressed
-     * @param type The string indicating which election type was chosen
+     * @brief how the user starts the election
      */
-    void beginVoting(std::string type);
+    void beginVoting();
 public:
     /**
      * @brief Create new HelpPage object

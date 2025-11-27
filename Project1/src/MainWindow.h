@@ -25,7 +25,7 @@ signals:
      * @param ballotFiles Indicates the ballot files in this election
      * @param shuffleEnable Indicates if shuffle is enabled, if the election is a test or not
      */
-    void beginVotingSignal(std::vector<std::string> ballotFiles, bool shuffleEnabled);
+    void beginVotingSignal(std::string type, int seats, std::vector<std::string> ballotFiles, bool shuffleEnabled);
 private slots:
     /**
      * @brief how the user adds a ballot to the list
@@ -39,7 +39,7 @@ private slots:
      * @brief how the user starts the election based on the election button they pressed
      * @param type The string indicating which election type was chosen
      */
-    void beginVoting();
+    void beginVoting(std::string type);
 public:
     /**
      * @brief Create new HelpPage object

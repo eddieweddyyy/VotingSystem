@@ -13,8 +13,6 @@ class BallotFileReader {
         std::string ballotFileName;
         std::vector<Ballot*> ballots {};
         std::vector<Candidate*> candidates {};
-        int numSeats;
-        std::string electionType;
 
     public:
         /**
@@ -23,29 +21,6 @@ class BallotFileReader {
          * @param ballotFileName the name of the ballot file to read in.
          */
         BallotFileReader(std::string ballotFileName);
-
-        /**
-         * @brief Get the election type
-         * 
-         * Must have called read() before.
-         * 
-         * Return values include the strings:
-         *  "STV": Single Transferable Vote
-         *  "PV": Plurality Vote
-         *  "MV": Municipal Vote
-         * 
-         * @return std::string 
-         */
-        std::string getElectionType();
-
-        /**
-         * @brief Get the number of seats for the election being read.
-         * 
-         * Must have called read() before.
-         * 
-         * @return int
-         */
-        int getNumSeats();
 
         /**
          * @brief Get the ballots read in from the file.
