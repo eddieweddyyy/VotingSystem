@@ -24,7 +24,6 @@ class Interface : public QMainWindow
 
 signals:
     void finishedVoting();
-    void accessHelp();
 public:
     /**
      * @brief Create new Interface object

@@ -108,13 +108,12 @@ void InterfaceTest::testPressingHelpPageSetsPageToHelpPage()
     // Test that pressing help page sets page to help page
     QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
     QPushButton* helpButton = interface->findChild<QPushButton*>("helpButton");
-    QSignalSpy spyHelp(interface, &Interface::accessHelp);
+    
     QVERIFY(helpButton != nullptr);
     QCOMPARE(stackedWidget->currentIndex(), 0); // Start at main window
     
     helpButton->click();
-    QVERIFY(QTest::qWaitFor([&spyHelp]() { return spyHelp.count() > 0; }, 1000));
-
+    
     QCOMPARE(stackedWidget->currentIndex(), 3); // Help page index
     QVERIFY(qobject_cast<HelpPage*>(stackedWidget->currentWidget()) != nullptr);
 }
@@ -328,6 +327,8 @@ void InterfaceTest::testQuitSignalQuitsApplication()
     quitButton->clicked();
 
     QCoreApplication::processEvents();
+    QTest::qWait(100);
+
     QCOMPARE(spy.count(), 1);
 }
 
