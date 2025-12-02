@@ -1,0 +1,15 @@
+QT.multimedia_private.VERSION = 6.9.2
+QT.multimedia_private.name = QtMultimedia
+QT.multimedia_private.module =
+QT.multimedia_private.libs = $$QT_MODULE_LIB_BASE
+QT.multimedia_private.includes = $$QT_MODULE_INCLUDE_BASE/QtMultimedia/6.9.2 $$QT_MODULE_INCLUDE_BASE/QtMultimedia/6.9.2/QtMultimedia
+QT.multimedia_private.frameworks = 
+QT.multimedia_private.depends = core_private gui_private multimedia
+QT.multimedia_private.uses = 
+QT.multimedia_private.module_config = v2 internal_module
+QT.multimedia_private.enabled_features = ffmpeg linux_v4l linux_dmabuf pulseaudio spatialaudio spatialaudio_quick3d
+QT.multimedia_private.disabled_features = pipewire pipewire_screencapture alsa avfoundation coreaudio videotoolbox gstreamer gstreamer_photography gstreamer_gl gstreamer_gl_wayland gstreamer_gl_egl gstreamer_gl_x11 gpu_vivante vaapi mmrenderer native_android_backend opensles wasm wmf ffmpeg_stubs
+QMAKE_LIBS_ALSA = -lasound
+QMAKE_LIBS_PULSEAUDIO = -lpulse
+QMAKE_LIBDIR_FFMPEG = /usr/lib/x86_64-linux-gnu
+QMAKE_LIBS_FFMPEG = -lswscale -lswresample -lavutil -lavformat -lavcodec
