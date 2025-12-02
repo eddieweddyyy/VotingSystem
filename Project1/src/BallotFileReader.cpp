@@ -1,9 +1,12 @@
 #include "BallotFileReader.h"
 #include "Ballot.h"
 #include "Candidate.h"
+#include <iostream>
 
 BallotFileReader::BallotFileReader(std::string ballotFileName) {
     this->ballotFileName = ballotFileName;
+    this->numSeats = 0;
+    this->electionType = "";
 }
 
 std::vector<Ballot*> BallotFileReader::getBallots() {
@@ -14,12 +17,28 @@ std::vector<Candidate*> BallotFileReader::getCandidates() {
     return candidates;
 }
 
+std::string BallotFileReader::getElectionType() {
+    return electionType;
+}
+
+int BallotFileReader::getNumSeats() {
+    return numSeats;
+}
+
 int BallotFileReader::read(int ballotId) {
     std::ifstream ballotFile(ballotFileName);
-
     std::string line;
-    getline(ballotFile, line);
 
+    // 1. Read election type
+    getline(ballotFile, line);
+    this->electionType = line;
+
+    // 2. Read number of seats
+    getline(ballotFile, line);
+    this->numSeats = stoi(line);
+
+    // 3. Read candidates
+    getline(ballotFile, line);
     for (size_t i = 0; i < line.length(); i++) {
         std::string name = "";
         std::string party = "";
@@ -43,6 +62,7 @@ int BallotFileReader::read(int ballotId) {
         i += 1; 
     }
 
+    // 4. Read ballots
     while (getline(ballotFile, line)) {
         std::vector<Candidate*> ballotCandidates {};
         ballotCandidates.assign(candidates.size(), nullptr);

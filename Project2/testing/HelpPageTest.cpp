@@ -46,7 +46,7 @@ void HelpPageTest::testHelpTextContent()
     
     QString actualText = helpText->toPlainText();
     
-    QString expectedText = "";
+    QString expectedText = "Seat Number. This drop-down menu is used to select the number of seats candidates are competing for. Ballot File(s): Before entering anything in this text box, ensure that all files containing ballots are in the same directory as the executable binary used to run this program. For each file containing ballots to be inputted, in the text box to the right of \"Ballot File(s):\", type the full name of each file containing ballots to be counted for this election. Ensure that this ends with \".csv\"! (For example, a ballot file in the correct csv format with the name \"BALLOTS\" would be entered as \"BALLOTS.csv\"). Once you have inputted an individual ballot file name, press the \"+\" icon to the right of the text box to submit it. Then, repeat this process (writing the name of the next ballot file and then pressing \"+\" again) until all ballot files are listed in the display below this text box. Plurality and STV Voting: To run an election, select \"Plurality Voting\" or \"STV Voting\" to run the corresponding election. To shuffle the ballots for STV, ensure the \"Shuffle Enabled\" checkbox is enabled (checked) before clicking \"STV Voting\" to run the election. If \"Shuffle Enabled\" is not checked, then the ballots will not be shuffled.";
         
     QVERIFY(!actualText.isEmpty());
     
