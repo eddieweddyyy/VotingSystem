@@ -91,7 +91,8 @@ Project1/src/Ballot.cpp
 Project1/src/AuditLogWriter.cpp
 Project1/src/Input.cpp
 Project1/src/BallotFileReader.cpp
-Project1/src/STVVoting.cpp)
+Project1/src/STVVoting.cpp
+Project1/src/MunicipalVoting.cpp)
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
@@ -123,7 +124,8 @@ Project1/src/Ballot.cpp
 Project1/src/AuditLogWriter.cpp
 Project1/src/Input.cpp
 Project1/src/BallotFileReader.cpp
-Project1/src/STVVoting.cpp)
+Project1/src/STVVoting.cpp
+Project1/src/MunicipalVoting.cpp)
 target_link_libraries(SystemTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 
@@ -146,6 +148,7 @@ add_library(Election
   Project1/src/Input.cpp
   Project1/src/BallotFileReader.cpp
   Project1/src/STVVoting.cpp
+  Project1/src/MunicipalVoting.cpp
 )
 
 set(TESTING
@@ -156,6 +159,7 @@ Project1/testing/STVVotingTest.cpp
 Project1/testing/AuditLogWriterTest.cpp
 Project1/testing/InputTest.cpp
 Project1/testing/PluralityVotingTest.cpp
+Project1/testing/MunicipalVotingTest.cpp
 )
 
 target_include_directories(Election
