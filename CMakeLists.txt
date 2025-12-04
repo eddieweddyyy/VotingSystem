@@ -1,10 +1,34 @@
 # Make sure that the build folder does not exist
-# Run: cmake -S . -B build -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH="C:\Qt\6.9.2\mingw_64"
+# Run: cmake -S . -B build
 # Run cmake --build build
 
+# On CSE Lab Machine:  
+# In build folder: cmake .. -DCMAKE_PREFIX_PATH="$HOME/repo-Team5/Lib/qt_linux/qt_install" -DQt6_DIR="$HOME/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6"
+# In repo folder: cmake --build build
+
+# If failed due to : Test run of "moc" executable "/home/krame965/repo-Team5/Lib/qt_linux/qt_install/libexec/moc" failed.
+# ls -l $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
 # This will correctly set up the CMake environment
 
-# Before able to run the .exe, need to open the "Qt 6.9.2 (MinGW 13.1.0 64-bit)" terminal and run "windeployqt VotingSystem.exe" in order for the .\VotingSystem.exe to open windows.
+# Build Steps:
+# 1. If build folder exists, delete it. Create a new build folder
+# 2. cd into the build folder and run: cmake .. -DCMAKE_PREFIX_PATH="$HOME/repo-Team5/Lib/qt_linux/qt_install" -DQt6_DIR="$HOME/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6"
+#    May need to change $HOME if it does not match the actual path
+#    If not on CSE Lab machine, may just be able to run cmake ..
+# 3. cd out of build folder in to repo-Team5 main folder and run: cmake --build build
+#    If this failed due to: 'Test run of "moc" executable "/home/krame965/repo-Team5/Lib/qt_linux/qt_install/libexec/moc" failed.' or something similar:
+#    Run: chmod +x $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/*
+#    Verify with (should show that it is executable): ls -l $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+
+# Force Qt lookup inside the repo only
+# Use the Qt built inside the repo
+set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}\\Lib\\qt_linux\\qt_install")
+set(Project Project1)
+
+# Prevent fallback to system Qt
+set(Qt6_NO_SYSTEM_PATHS ON)
+
+
 
 cmake_minimum_required(VERSION 3.16)
 project(VotingSystem LANGUAGES CXX)
@@ -16,10 +40,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-# Find Qt
-set(CMAKE_PREFIX_PATH "Project1/Include/cmake")
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets Test)
-# find_package(GTest REQUIRED)
 
 # Add executable
 set(SOURCES
@@ -37,11 +58,11 @@ set(SOURCES
     Project1/src/VotingPage.cpp
     Project1/src/HelpPage.cpp
     Project1/src/Input.cpp
-    Project1/src/Interface.ui
-    Project1/src/HelpPage.ui
-    Project1/src/MainWindow.ui
-    Project1/src/ResultsPage.ui
-    Project1/src/VotingPage.ui
+    Project1/src/interface.ui
+    Project1/src/helppage.ui
+    Project1/src/mainwindow.ui
+    Project1/src/resultspage.ui
+    Project1/src/votingpage.ui
 )
 qt_add_executable(VotingSystem 
 ${CMAKE_SOURCE_DIR}/${SOURCES})
@@ -53,8 +74,8 @@ target_link_libraries(VotingSystem
 
 # Each QT Test has its own main, so it has to have its own executable
 qt_add_executable(HelpPageTest
-Project1/testing/HelpPageTest.cpp
-Project1/src/HelpPage.cpp)
+${Project}/testing/HelpPageTest.cpp
+${Project}/src/HelpPage.cpp)
 target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(InterfaceTest
@@ -71,22 +92,24 @@ Project1/src/Ballot.cpp
 Project1/src/AuditLogWriter.cpp
 Project1/src/Input.cpp
 Project1/src/BallotFileReader.cpp
-Project1/src/STVVoting.cpp)
+Project1/src/STVVoting.cpp
+Project1/src/MunicipalVoting.cpp)
+
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
-Project1/testing/MainWindowTest.cpp
-Project1/src/MainWindow.cpp)
+${Project}/testing/MainWindowTest.cpp
+${Project}/src/MainWindow.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
-Project1/testing/ResultsPageTest.cpp
-Project1/src/ResultsPage.cpp)
+${Project}/testing/ResultsPageTest.cpp
+${Project}/src/ResultsPage.cpp)
 target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(VotingPageTest
-Project1/testing/VotingPageTest.cpp
-Project1/src/VotingPage.cpp)
+${Project}/testing/VotingPageTest.cpp
+${Project}/src/VotingPage.cpp)
 target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(SystemTest
@@ -103,7 +126,8 @@ Project1/src/Ballot.cpp
 Project1/src/AuditLogWriter.cpp
 Project1/src/Input.cpp
 Project1/src/BallotFileReader.cpp
-Project1/src/STVVoting.cpp)
+Project1/src/STVVoting.cpp
+Project1/src/MunicipalVoting.cpp)
 target_link_libraries(SystemTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 
@@ -126,20 +150,22 @@ add_library(Election
   Project1/src/Input.cpp
   Project1/src/BallotFileReader.cpp
   Project1/src/STVVoting.cpp
+  Project1/src/MunicipalVoting.cpp
 )
 
 set(TESTING
-# Project1/testing/CandidateTest.cpp
+Project1/testing/CandidateTest.cpp
 Project1/testing/BallotTest.cpp
 Project1/testing/BallotFileReaderTest.cpp
 Project1/testing/STVVotingTest.cpp
 Project1/testing/AuditLogWriterTest.cpp
 Project1/testing/InputTest.cpp
 Project1/testing/PluralityVotingTest.cpp
+Project1/testing/MunicipalVotingTest.cpp
 )
 
 target_include_directories(Election
-  PUBLIC Project1/src
+  PUBLIC ${Project}/src
 )
 
 qt_add_executable(Test

@@ -59,6 +59,13 @@ class Ballot {
          * @return Candidate* 
          */
         Candidate* popCandidate();
+
+        /**
+         * @brief Get the candidates object
+         * 
+         * @return std::vector<Candidate*>
+         */
+        std::vector<Candidate*> getCandidates();
 };
 
 #endif

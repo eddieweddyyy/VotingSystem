@@ -2,11 +2,6 @@
 #include "Candidate.h"
 #include "Ballot.h"
 
-/**
- * @brief Construct a new Plurality Voting:: Plurality Voting object
- * 
- * @param numSeats 
- */
 PluralityVoting::PluralityVoting(int numSeats) : VotingAlgorithm(numSeats, 0) {
     //call parent constructor with numSeats from VotingAlgorithm
     this->seats = numSeats;

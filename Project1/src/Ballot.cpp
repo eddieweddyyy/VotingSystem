@@ -33,3 +33,7 @@ Candidate* Ballot::popCandidate() {
     candidates.erase(candidates.begin());
     return popped;
 }
+
+std::vector<Candidate*> Ballot::getCandidates() {
+    return candidates;
+}
