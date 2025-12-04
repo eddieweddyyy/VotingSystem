@@ -15,6 +15,7 @@ class Ballot;
 class Candidate;
 
 class MunicipalVoting : public VotingAlgorithm {
+    public:
     /**
          * @brief Construct a new Municipal Voting object
          * 
