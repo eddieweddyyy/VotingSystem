@@ -46,7 +46,26 @@ void HelpPageTest::testHelpTextContent()
     
     QString actualText = helpText->toPlainText();
     
-    QString expectedText = "Seat Number. This drop-down menu is used to select the number of seats candidates are competing for. Ballot File(s): Before entering anything in this text box, ensure that all files containing ballots are in the same directory as the executable binary used to run this program. For each file containing ballots to be inputted, in the text box to the right of \"Ballot File(s):\", type the full name of each file containing ballots to be counted for this election. Ensure that this ends with \".csv\"! (For example, a ballot file in the correct csv format with the name \"BALLOTS\" would be entered as \"BALLOTS.csv\"). Once you have inputted an individual ballot file name, press the \"+\" icon to the right of the text box to submit it. Then, repeat this process (writing the name of the next ballot file and then pressing \"+\" again) until all ballot files are listed in the display below this text box. Plurality and STV Voting: To run an election, select \"Plurality Voting\" or \"STV Voting\" to run the corresponding election. To shuffle the ballots for STV, ensure the \"Shuffle Enabled\" checkbox is enabled (checked) before clicking \"STV Voting\" to run the election. If \"Shuffle Enabled\" is not checked, then the ballots will not be shuffled.";
+    QString expectedText = "Main Window:"+
+"Ballot File(s): Input relative path to Ballot file. The ballot file must include:"+
+"	Voting Algorithm (STV, PV, or MV)"+
+"	Number of Seats"+
+"	Candidates ([Name, Party])"+
+"	Ballots (at least 1)"+
+"The \"+\" button is to add the ballot file inputted (if the given file is not a valid csv file it will not input)."+
+"If you want to remove a ballot file from the list, select the ballot file in the list and click the \"-\" button."+
+"Once all of the wanted ballot files have been inputted, select Begin Voting to begin voting.\n"+
+"VotingPage:"+
+"Is open when the voting algorithm is running.\n"+
+"ResultsPage:"+
+"Shows the results of the given voting algorithm. It lists the:"+
+"	Election type"+
+"	Candidates in election"+
+"	Winning candidates"+
+"	Eliminated candidates"+
+"	Statistics on the election"+
+"Able to Vote Again to return to the main page and run another election."+
+"Able to Quit to close the application";
         
     QVERIFY(!actualText.isEmpty());
     

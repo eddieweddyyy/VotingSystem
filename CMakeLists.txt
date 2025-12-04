@@ -23,6 +23,7 @@
 # Force Qt lookup inside the repo only
 # Use the Qt built inside the repo
 set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}\\Lib\\qt_linux\\qt_install")
+set(Project Project1)
 
 # Prevent fallback to system Qt
 set(Qt6_NO_SYSTEM_PATHS ON)
@@ -73,8 +74,8 @@ target_link_libraries(VotingSystem
 
 # Each QT Test has its own main, so it has to have its own executable
 qt_add_executable(HelpPageTest
-Project1/testing/HelpPageTest.cpp
-Project1/src/HelpPage.cpp)
+${Project}/testing/HelpPageTest.cpp
+${Project}/src/HelpPage.cpp)
 target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(InterfaceTest
@@ -93,21 +94,22 @@ Project1/src/Input.cpp
 Project1/src/BallotFileReader.cpp
 Project1/src/STVVoting.cpp
 Project1/src/MunicipalVoting.cpp)
+
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
-Project1/testing/MainWindowTest.cpp
-Project1/src/MainWindow.cpp)
+${Project}/testing/MainWindowTest.cpp
+${Project}/src/MainWindow.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
-Project1/testing/ResultsPageTest.cpp
-Project1/src/ResultsPage.cpp)
+${Project}/testing/ResultsPageTest.cpp
+${Project}/src/ResultsPage.cpp)
 target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(VotingPageTest
-Project1/testing/VotingPageTest.cpp
-Project1/src/VotingPage.cpp)
+${Project}/testing/VotingPageTest.cpp
+${Project}/src/VotingPage.cpp)
 target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(SystemTest
@@ -163,7 +165,7 @@ Project1/testing/MunicipalVotingTest.cpp
 )
 
 target_include_directories(Election
-  PUBLIC Project1/src
+  PUBLIC ${Project}/src
 )
 
 qt_add_executable(Test

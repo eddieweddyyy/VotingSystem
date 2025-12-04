@@ -9,6 +9,9 @@
 #ifndef INPUT_H
 #define INPUT_H
 
+/**
+ * @brief Connects UI to background logic to perform voting 
+ */
 class Input
 {
     
@@ -18,7 +21,7 @@ public:
  */
     Input();
     /**
-     * @brief Determine if chosen election is STVVoting or Plurality election
+     * @brief Determine if chosen election is STVVoting, Plurality, or MVVoting election
      */
     void chooseElectionType(std::string type);
     /**
@@ -28,7 +31,7 @@ public:
     void loadBallots(std::vector<std::string> ballotFiles);
     /**
      * @brief Set up the number of seats in the election
-     * @param seatNum number of seats given by UI
+     * @param seatNum number of seats given by the ballot file
      */
     void inputSeats(int seatNum);
     /**

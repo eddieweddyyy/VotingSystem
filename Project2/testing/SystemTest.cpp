@@ -81,6 +81,10 @@ private slots:
      */
     void testCompleteVotingWorkflowSTVWithShuffle();
     /**
+     * @brief Test: Runs system from End-to-End using MV voting
+     */
+    void testCompleteVotingWorkflowMV();
+    /**
      * @brief Test: Ensures that user can switch between pages freely
      */
     void testHelpPageAccessibleFromAllPages();
@@ -92,6 +96,10 @@ private slots:
      * @brief Test: Ensures user can recover from errors (input 0 seats, input no ballots, input nonexistant ballot, able to remove ballot)
      */
     void testErrorRecoveryWorkflow();
+    /**
+     * @brief Test: Ensures STV ballots with less than 60% of ballot filled out act correctly
+     */
+    void test60PercentBallots();
 
 private:
     Interface* interface;
@@ -123,9 +131,6 @@ void SystemTest::testCompleteVotingWorkflowPlurality()
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
     QVERIFY(mainWindow != nullptr);
 
-    QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
-    seatInput->setValue(1);
-
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_plurality_ballot.csv");
@@ -137,8 +142,8 @@ void SystemTest::testCompleteVotingWorkflowPlurality()
     QSignalSpy spyv(interface, &Interface::finishedVoting);
 
 
-    QPushButton *pluralityButton = mainWindow->findChild<QPushButton*>("pluralityButton");
-    QTest::mouseClick(pluralityButton, Qt::LeftButton);
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
@@ -174,9 +179,6 @@ void SystemTest::testCompleteVotingWorkflowSTV()
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
     QVERIFY(mainWindow != nullptr);
 
-    QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
-    seatInput->setValue(1);
-
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_stv_ballot.csv");
@@ -186,8 +188,8 @@ void SystemTest::testCompleteVotingWorkflowSTV()
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     QSignalSpy spyv(interface, &Interface::finishedVoting);
 
-    QPushButton *stvButton = mainWindow->findChild<QPushButton*>("stvVotingButton");
-    QTest::mouseClick(stvButton, Qt::LeftButton);
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
@@ -213,6 +215,7 @@ void SystemTest::testCompleteVotingWorkflowSTV()
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
+    //TODO: Add check that file was written for this stv
 }
 
 
@@ -224,9 +227,6 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
     QVERIFY(stack != nullptr);
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
     QVERIFY(mainWindow != nullptr);
-
-    QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
-    seatInput->setValue(1);
 
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
@@ -240,8 +240,8 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
     QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
     shuffleCheck->setChecked(true);
 
-    QPushButton *stvButton = mainWindow->findChild<QPushButton*>("stvVotingButton");
-    QTest::mouseClick(stvButton, Qt::LeftButton);
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
@@ -267,6 +267,11 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
+    //TODO: Add check that file was written for this stv
+}
+
+void SystemTest::testCompleteVotingWorkflowMV(){
+
 }
 
 void SystemTest::testHelpPageAccessibleFromAllPages(){
@@ -305,9 +310,6 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
              qPrintable(QString("Expected to return to page %1, got %2").arg(startPage1).arg(returnPage1)));
 
     // Test 2: Start voting
-    QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
-    seatInput->setValue(1);
-
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_stv_ballot.csv");
@@ -319,8 +321,8 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QSignalSpy spyBeginVoting(mainWindow, &MainWindow::beginVotingSignal);
     QSignalSpy spyFinishedVoting(interface, &Interface::finishedVoting);
 
-    QPushButton *stvButton = mainWindow->findChild<QPushButton*>("stvVotingButton");
-    QTest::mouseClick(stvButton, Qt::LeftButton);
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyBeginVoting]() { return spyBeginVoting.count() > 0; }, 1000));
     QCOMPARE(stack->currentIndex(), 2);
@@ -397,9 +399,6 @@ void SystemTest::testMultipleVotingRounds(){
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
     QVERIFY(mainWindow != nullptr);
 
-    QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
-    seatInput->setValue(1);
-
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_plurality_ballot.csv");
@@ -408,8 +407,8 @@ void SystemTest::testMultipleVotingRounds(){
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     QSignalSpy spyv(interface, &Interface::finishedVoting);
 
-    QPushButton *pluralityButton = mainWindow->findChild<QPushButton*>("pluralityButton");
-    QTest::mouseClick(pluralityButton, Qt::LeftButton);
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
@@ -433,15 +432,12 @@ void SystemTest::testMultipleVotingRounds(){
 
     QCOMPARE(stack->currentIndex(), 0);
 
-    QCOMPARE(seatInput->value(), 0);
     QVERIFY(ballotInput->text().isEmpty());
-    seatInput->setValue(1);
     ballotInput->setText("test_stv_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     QSignalSpy spy2(mainWindow, &MainWindow::beginVotingSignal);
 
-    QPushButton *stvButton = mainWindow->findChild<QPushButton*>("stvVotingButton");
-    QTest::mouseClick(stvButton, Qt::LeftButton);
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy2]() { return spy2.count() > 0; }, 1000));
 
@@ -470,41 +466,28 @@ void SystemTest::testErrorRecoveryWorkflow(){
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
     QVERIFY(mainWindow != nullptr);
 
-    QSpinBox *seatInput = mainWindow->findChild<QSpinBox*>("seatInput");
-    seatInput->setValue(0);
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
-    ballotInput->setText("test_plurality_ballot.csv");
+    ballotInput->setText("test_plurality_ballot_seat0.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     QVERIFY(ballotInput->text().isEmpty());
 
-    QPushButton *pluralityButton = mainWindow->findChild<QPushButton*>("pluralityButton");
-    QTest::mouseClick(pluralityButton, Qt::LeftButton);
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
 
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
     QVERIFY(boxSpy->lastText.contains("seats"));
 
-    seatInput->setValue(1);
-
     QListView *ballotList = mainWindow->findChild<QListView*>("ballotFileList");
     QStringListModel *model = qobject_cast<QStringListModel*>(ballotList->model());
     model->setStringList({});
 
-    QTest::mouseClick(pluralityButton, Qt::LeftButton);
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
 
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
     QVERIFY(boxSpy->lastText.contains("ballot"));
-
-    seatInput->setValue(0);
-
-    QTest::mouseClick(pluralityButton, Qt::LeftButton);
-    
-
-    QVERIFY(boxSpy->shown);
-    QCOMPARE(boxSpy->lastTitle, QString("Error"));
-    QVERIFY(boxSpy->lastText.contains("seats") && boxSpy->lastText.contains("ballot"));
 
     ballotInput->setText("nonexistant_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
@@ -534,12 +517,10 @@ void SystemTest::testErrorRecoveryWorkflow(){
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
     QVERIFY(boxSpy->lastText.contains("already"));
 
-    seatInput->setValue(1);
-
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     QSignalSpy spyv(interface, &Interface::finishedVoting);
 
-    QTest::mouseClick(pluralityButton, Qt::LeftButton);
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
@@ -563,6 +544,10 @@ void SystemTest::testErrorRecoveryWorkflow(){
     quitButton->clicked();
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
+}
+
+void SystemTest::test60PercentBallots(){
+
 }
 
 QTEST_MAIN(SystemTest)

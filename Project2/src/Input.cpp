@@ -10,8 +10,11 @@ void Input::chooseElectionType(std::string type){
         int numCandidates = candidates.size();
         election = new STVVoting(numSeats, numCandidates);
     }
-    else{
+    else if(type.compare("PV") == 0){
         election = new PluralityVoting(numSeats);
+    }
+    else{
+        election = new MVVoting(numSeats);
     }
 }
 
@@ -26,6 +29,10 @@ void Input::loadBallots(std::vector<std::string> ballotFiles){
             candidates = fileReader.getCandidates();
         }
     }
+    BallotFileReader reader = BallotFileReader(ballotFiles[0]);
+    
+    inputSeats(reader.getNumSeats());
+    chooseElectionType(reader.getElectionType());
 }
 
 void Input::inputSeats(int seatNum){
