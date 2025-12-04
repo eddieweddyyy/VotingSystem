@@ -11,7 +11,54 @@
 class BallotFileReaderTest : public ::testing::Test {};
 
 /**
+ * @brief Test we get the correct election type strings from ballot files on line 1.
+ * 
+ * Uses test files:
+ * bfr_header_test_mv_3.csv     (MV, 3 seats)
+ * bfr_header_test_stv_2.csv    (STV, 2 seats)
+ * bfr_header_test_pv_1.csv     (PV, 1 seat)
+ */
+TEST_F(BallotFileReaderTest, HeaderElectionType) {
+    // Create readers for each election type.
+    BallotFileReader* mv = new BallotFileReader("bfr_header_test_mv_3.csv");
+    BallotFileReader* stv = new BallotFileReader("bfr_header_test_stv_2.csv");
+    BallotFileReader* pv = new BallotFileReader("bfr_header_test_pv_1.csv");
+    // Read in each election type.
+    mv->read(0);
+    stv->read(0);
+    pv->read(0);
+    // Check we have the correct election types.
+    ASSERT_EQ(mv->getElectionType(), "MV");
+    ASSERT_EQ(stv->getElectionType(), "STV");
+    ASSERT_EQ(pv->getElectionType(), "PV");
+}
+
+/**
+ * @brief Test we get the correct number of seats from ballot files on line 2.
+ * 
+ * Uses test files:
+ * bfr_header_test_mv_3.csv     (MV, 3 seats)
+ * bfr_header_test_stv_2.csv    (STV, 2 seats)
+ * bfr_header_test_pv_1.csv     (PV, 1 seat)
+ */
+TEST_F(BallotFileReaderTest, HeaderNumSeats) {
+    // Create readers for files with 3, 2, 1 seats, respectively.
+    BallotFileReader* seats3 = new BallotFileReader("bfr_header_test_mv_3.csv");
+    BallotFileReader* seats2 = new BallotFileReader("bfr_header_test_stv_2.csv");
+    BallotFileReader* seats1 = new BallotFileReader("bfr_header_test_pv_1.csv");
+    // Read in each file.
+    seats3->read(0);
+    seats2->read(0);
+    seats1->read(0);
+    // Check we have the correct number of seats.
+    ASSERT_EQ(seats3->getNumSeats(), 3);
+    ASSERT_EQ(seats2->getNumSeats(), 2);
+    ASSERT_EQ(seats1->getNumSeats(), 1);
+}
+
+/**
  * @brief Test no ballots before read
+ * 
  */
 TEST_F(BallotFileReaderTest, TestNoBallotsBeforeRead) {
     // Create bfr with arbitrary name.
@@ -24,6 +71,7 @@ TEST_F(BallotFileReaderTest, TestNoBallotsBeforeRead) {
 
 /**
  * @brief Test no candidates before read
+ * 
  */
 TEST_F(BallotFileReaderTest, TestNoCandidatesBeforeRead) {
     // Create bfr with arbitrary file name.
@@ -36,6 +84,7 @@ TEST_F(BallotFileReaderTest, TestNoCandidatesBeforeRead) {
 
 /**
  * @brief Test we get the right candidate from read
+ * 
  */
 TEST_F(BallotFileReaderTest, RightCandidatesRead) {
     // Create bfr with a real file.
@@ -49,9 +98,9 @@ TEST_F(BallotFileReaderTest, RightCandidatesRead) {
     ASSERT_EQ(cands[0]->getParty(), "Republican");
 }
 
-
 /**
  * @brief Test we get the right ballot from read
+ * 
  */
 TEST_F(BallotFileReaderTest, RightBallotsRead) {
     // Create bfr with real file.
@@ -62,4 +111,11 @@ TEST_F(BallotFileReaderTest, RightBallotsRead) {
     std::vector<Ballot*> ballots = bfr->getBallots();
     // Test we got the right first ballot candidate.
     ASSERT_EQ(ballots[0]->getCandidate()->getName(), "Mai");
+}
+
+// Main for individual file testing
+// g++ BallotFileReaderTest.cpp ../src/Ballot.cpp ../src/Candidate.cpp ../src/BallotFileReader.cpp -lgtest -g -o bfr; ./bfr; rm bfr
+int main(int argc, char **argv) {
+  testing::InitGoogleTest(&argc, argv);
+  return RUN_ALL_TESTS();
 }

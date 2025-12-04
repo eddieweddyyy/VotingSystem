@@ -1,0 +1,377 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtconnectivity-6.9.2
+DocumentNamespace: https://qt.io/spdxdocs/qtconnectivity-+HEAD+dirty
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 3.28.3, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2025-11-20T05:30:44Z
+ExternalDocumentRef: DocumentRef-qtbase https://qt.io/spdxdocs/qtbase-+HEAD+dirty SHA1: 2b52028c032efbffc6ac3d74ef11d7a6ddab982f
+
+PackageName: GNU
+SPDXID: SPDXRef-compiler
+PackageVersion: 13.3.0
+PackageDownloadLocation: NOASSERTION
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSupplier: Organization: Anonymous
+FilesAnalyzed: false
+PackageSummary: <text>The compiler as identified by CMake, running on Linux (x86_64)</text>
+PrimaryPackagePurpose: APPLICATION
+Relationship: SPDXRef-compiler BUILD_DEPENDENCY_OF SPDXRef-Package-qtconnectivity
+RelationshipComment: <text>SPDXRef-Package-qtconnectivity is built by compiler GNU version 13.3.0</text>
+
+PackageName: qtconnectivity
+SPDXID: SPDXRef-Package-qtconnectivity
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtconnectivity:6.9.2:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtconnectivity@+HEAD+dirty
+PackageVersion: +HEAD+dirty
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtconnectivity.git@HEAD
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 3.28.3 with Release configuration for Linux (x86_64)</text>
+PackageVerificationCode: cbf26466fe4842c18dcfb7ddadb6d3cdd876fda3
+BuiltDate: 2025-11-20T05:30:44Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtconnectivity
+
+PackageName: Connectivity
+SPDXID: SPDXRef-Package-qtconnectivity-qt-module-Connectivity
+PackageDownloadLocation: git://code.qt.io/qt/qtconnectivity.git@HEAD
+PackageVersion: 6.9.2
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtconnectivity?library_name=Connectivity#src/global
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtconnectivity-Connectivity?vcs_url=https://code.qt.io/qt/qtconnectivity.git&library_name=Connectivity#src/global
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: Connectivity
+CMake exported target name: Qt6::Connectivity
+Contained in CMake package: Qt6Connectivity
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.9.2:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtconnectivity:6.9.2:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtconnectivity CONTAINS SPDXRef-Package-qtconnectivity-qt-module-Connectivity
+
+PackageName: Bluetooth
+SPDXID: SPDXRef-Package-qtconnectivity-qt-module-Bluetooth
+PackageDownloadLocation: git://code.qt.io/qt/qtconnectivity.git@HEAD
+PackageVersion: 6.9.2
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtconnectivity?library_name=Bluetooth#src/bluetooth
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtconnectivity-Bluetooth?vcs_url=https://code.qt.io/qt/qtconnectivity.git&library_name=Bluetooth#src/bluetooth
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: Bluetooth
+CMake exported target name: Qt6::Bluetooth
+Contained in CMake package: Qt6Bluetooth
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.9.2:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtconnectivity:6.9.2:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Bluetooth DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Bluetooth DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Network
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Bluetooth DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal
+Relationship: SPDXRef-Package-qtconnectivity CONTAINS SPDXRef-Package-qtconnectivity-qt-module-Bluetooth
+
+FileName: ./lib/libQt6Bluetooth.so.6.9.2
+SPDXID: SPDXRef-PackagedFile-qt-module-Bluetooth
+FileType: BINARY
+FileChecksum: SHA1: fca01681c3ac9c665b8da9a1e34d12780079af79
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Bluetooth CONTAINS SPDXRef-PackagedFile-qt-module-Bluetooth
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/lib/qt_linux/qt_build/qtbase/include/QtBluetooth/qtbluetoothexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/lecmaccalculator_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/removed_api.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetooth.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetooth.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothaddress.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothaddress.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdevicediscoveryagent.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdevicediscoveryagent.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdevicediscoveryagent_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdeviceinfo.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdeviceinfo.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdeviceinfo_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothhostinfo.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothhostinfo.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothhostinfo_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothlocaldevice.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothlocaldevice.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothlocaldevice_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserver.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserver.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserver_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothservicediscoveryagent.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothservicediscoveryagent.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothservicediscoveryagent_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserviceinfo.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserviceinfo.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserviceinfo_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothsocket.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothsocket.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothsocketbase.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothsocketbase_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothuuid.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothuuid.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyadvertisingdata.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyadvertisingdata.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyadvertisingparameters.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyadvertisingparameters.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycharacteristic.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycharacteristic.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycharacteristicdata.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycharacteristicdata.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyconnectionparameters.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyconnectionparameters.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycontroller.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycontroller.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycontrollerbase.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycontrollerbase_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergydescriptor.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergydescriptor.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergydescriptordata.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergydescriptordata.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyservice.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyservice.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyservicedata.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyservicedata.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyserviceprivate.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergyserviceprivate_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qprivatelinearbuffer_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qtbluetoothglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qtbluetoothglobal_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/bluetooth/qtbluetooth-config.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/bluetooth/qtbluetooth-config_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/dummy/dummy_helper.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/dummy/dummy_helper_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothdevicediscoveryagent_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothlocaldevice_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserver_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothservicediscoveryagent_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothserviceinfo_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothsocket_dummy.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qbluetoothsocket_dummy_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycontroller_dummy.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Bluetooth GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/bluetooth/qlowenergycontroller_dummy_p.h
+
+PackageName: Nfc
+SPDXID: SPDXRef-Package-qtconnectivity-qt-module-Nfc
+PackageDownloadLocation: git://code.qt.io/qt/qtconnectivity.git@HEAD
+PackageVersion: 6.9.2
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtconnectivity?library_name=Nfc#src/nfc
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtconnectivity-Nfc?vcs_url=https://code.qt.io/qt/qtconnectivity.git&library_name=Nfc#src/nfc
+FilesAnalyzed: true
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: Nfc
+CMake exported target name: Qt6::Nfc
+Contained in CMake package: Qt6Nfc
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.9.2:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtconnectivity:6.9.2:*:*:*:*:*:*:*
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Nfc DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Nfc DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-DBus
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Nfc DEPENDS_ON DocumentRef-qtbase:SPDXRef-Package-qtbase-qt-module-Core
+Relationship: SPDXRef-Package-qtconnectivity CONTAINS SPDXRef-Package-qtconnectivity-qt-module-Nfc
+
+FileName: ./lib/libQt6Nfc.so.6.9.2
+SPDXID: SPDXRef-PackagedFile-qt-module-Nfc
+FileType: BINARY
+FileChecksum: SHA1: eecd7003b0c66437c636e76757ca9f577bb9bcec
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtconnectivity-qt-module-Nfc CONTAINS SPDXRef-PackagedFile-qt-module-Nfc
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/lib/qt_linux/qt_build/qtbase/include/QtNfc/qtnfcexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndeffilter.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndeffilter.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefmessage.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefmessage.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfcsmartposterrecord.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfcsmartposterrecord.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfcsmartposterrecord_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfctextrecord.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfctextrecord.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfcurirecord.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefnfcurirecord.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefrecord.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefrecord.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qndefrecord_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldmanager.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldmanager.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldmanager_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldtarget.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldtarget.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldtarget_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldtarget_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qtnfcglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qtnfcglobal_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/qtnfc-config.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/qtnfc-config_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/objectmanager_interface.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/objectmanager_interface.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/properties_interface.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/properties_interface.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/adapter_interface.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/adapter_interface.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/tag_interface.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtconnectivity/src/nfc/tag_interface.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldmanager_neard.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldmanager_neard_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldtarget_neard_p.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/qnearfieldtarget_neard_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/neard_helper.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/neard_helper_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/neard_dbus_types_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/org.freedesktop.dbus.objectmanager.xml
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/org.freedesktop.dbus.properties.xml
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/org.neard.Adapter.xml
+Relationship: SPDXRef-PackagedFile-qt-module-Nfc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtconnectivity/src/nfc/neard/org.neard.Tag.xml
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>
