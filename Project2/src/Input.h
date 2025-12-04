@@ -5,6 +5,7 @@
 #include "BallotFileReader.h"
 #include "STVVoting.h"
 #include "PluralityVoting.h"
+#include "MunicipalVoting.h"
 
 #ifndef INPUT_H
 #define INPUT_H
@@ -21,7 +22,7 @@ public:
  */
     Input();
     /**
-     * @brief Determine if chosen election is STVVoting, Plurality, or MVVoting election
+     * @brief Determine if chosen election is STVVoting, Plurality, or MunicipalVoting election
      */
     void chooseElectionType(std::string type);
     /**

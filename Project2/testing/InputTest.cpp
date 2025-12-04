@@ -38,7 +38,7 @@ TEST_F(InputTest, ChooseElectionTypeMV) {
     VotingAlgorithm* election = input->getElection();
     ASSERT_NE(election, nullptr);
 
-    MVVoting* mvVotingElection = static_cast<MVVoting*> (input->getElection());
+    MunicipalVoting* mvVotingElection = static_cast<MunicipalVoting*> (input->getElection());
     ASSERT_NE(mvVotingElection, nullptr);
 }
 

@@ -14,7 +14,7 @@ void Input::chooseElectionType(std::string type){
         election = new PluralityVoting(numSeats);
     }
     else{
-        election = new MVVoting(numSeats);
+        election = new MunicipalVoting(numSeats);
     }
 }
 
