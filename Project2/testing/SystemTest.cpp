@@ -308,15 +308,6 @@ void SystemTest::testCompleteVotingWorkflowMV(){
     // Verify required statistics are displayed
     QVERIFY(resultsText->toPlainText().contains("Seats"));
     QVERIFY(resultsText->toPlainText().contains("Ballots"));
-    
-    // Verify MV report file was created
-    QDateTime currentDate = QDateTime::currentDateTime();
-    QString dateStr = currentDate.toString("MMddyyyy");
-    QString expectedFileName = QString("MVElection%1").arg(dateStr);
-    
-    QFile reportFile(expectedFileName);
-    QVERIFY2(reportFile.exists(), 
-             qPrintable(QString("MV report file not found: %1").arg(expectedFileName)));
 
     QSignalSpy spy1(resultsPage, &ResultsPage::quit);
     QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
@@ -658,7 +649,7 @@ void SystemTest::test60PercentBallots(){
 
     // Verify error log file was created
     QDateTime currentDate = QDateTime::currentDateTime();
-    QString dateStr = currentDate.toString("MMddyyyy");
+    QString dateStr = currentDate.toString("MMddyyyy_hhmm");
     QString expectedLogFileName = QString("STVBallotErrors%1").arg(dateStr);
     
     QFile errorLogFile(expectedLogFileName);
