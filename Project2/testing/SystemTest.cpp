@@ -222,7 +222,6 @@ void SystemTest::testCompleteVotingWorkflowSTV()
 void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
 {
 
-
     QStackedWidget *stack = interface->findChild<QStackedWidget*>("stackedWidget");
     QVERIFY(stack != nullptr);
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
@@ -234,11 +233,11 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
     QTest::mouseClick(addButton, Qt::LeftButton);
     QVERIFY(ballotInput->text().isEmpty());
 
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    QSignalSpy spyv(interface, &Interface::finishedVoting);
-
     QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
     shuffleCheck->setChecked(true);
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+    QSignalSpy spyv(interface, &Interface::finishedVoting);
 
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
