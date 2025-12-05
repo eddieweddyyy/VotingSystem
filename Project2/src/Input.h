@@ -56,6 +56,11 @@ public:
      */
     std::vector<Candidate*> getCandidates();
 
+    /**
+     * @brief return the number of seats
+     */
+    int getSeats();
+
 private:
 /**
  * @brief list of the ballots read in from loadBallots
