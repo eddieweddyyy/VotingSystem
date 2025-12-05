@@ -30,7 +30,7 @@ void Input::loadBallots(std::vector<std::string> ballotFiles){
         }
     }
     BallotFileReader reader = BallotFileReader(ballotFiles[0]);
-    
+    reader.read(-1);
     inputSeats(reader.getNumSeats());
     chooseElectionType(reader.getElectionType());
 }
