@@ -9,9 +9,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "VotingPageTest_autogen/timestamp" "custom" "VotingPageTest_autogen/deps"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp" "CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o" "gcc" "CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/VotingPageTest.cpp" "CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o" "gcc" "CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp" "CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/VotingPage.cpp" "CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o" "gcc" "CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/testing/VotingPageTest.cpp" "CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o" "gcc" "CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o.d"
+  "/home/emily/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp" "CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/VotingPageTest.dir/depend.make
@@ -69,76 +69,76 @@ include CMakeFiles/VotingPageTest.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/VotingPageTest.dir/flags.make
 
-VotingPageTest_autogen/timestamp: /usr/lib/qt6/libexec/moc
-VotingPageTest_autogen/timestamp: /usr/lib/qt6/libexec/uic
+VotingPageTest_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+VotingPageTest_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 VotingPageTest_autogen/timestamp: CMakeFiles/VotingPageTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target VotingPageTest"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/VotingPageTest_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingPageTest_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target VotingPageTest"
+	/usr/bin/cmake -E cmake_autogen /home/emily/repo-Team5/build/CMakeFiles/VotingPageTest_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/emily/repo-Team5/build/VotingPageTest_autogen/timestamp
 
 CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o: CMakeFiles/VotingPageTest.dir/flags.make
 CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o: VotingPageTest_autogen/mocs_compilation.cpp
 CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o: CMakeFiles/VotingPageTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o -MF CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o -MF CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o -c /home/emily/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp
 
 CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp > CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp > CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp -o CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/build/VotingPageTest_autogen/mocs_compilation.cpp -o CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o: CMakeFiles/VotingPageTest.dir/flags.make
-CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/VotingPageTest.cpp
-CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o: CMakeFiles/VotingPageTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o -MF CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o.d -o CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/VotingPageTest.cpp
+CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o: CMakeFiles/VotingPageTest.dir/flags.make
+CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o: /home/emily/repo-Team5/Project2/testing/VotingPageTest.cpp
+CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o: CMakeFiles/VotingPageTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o -MF CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o.d -o CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/VotingPageTest.cpp
 
-CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/VotingPageTest.cpp > CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.i
+CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/VotingPageTest.cpp > CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.i
 
-CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/VotingPageTest.cpp -o CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.s
+CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/VotingPageTest.cpp -o CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.s
 
-CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o: CMakeFiles/VotingPageTest.dir/flags.make
-CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp
-CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o: CMakeFiles/VotingPageTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o -MF CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o.d -o CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp
+CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o: CMakeFiles/VotingPageTest.dir/flags.make
+CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o: /home/emily/repo-Team5/Project2/src/VotingPage.cpp
+CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o: CMakeFiles/VotingPageTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o -MF CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o.d -o CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o -c /home/emily/repo-Team5/Project2/src/VotingPage.cpp
 
-CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp > CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.i
+CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/VotingPage.cpp > CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.i
 
-CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp -o CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.s
+CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/VotingPage.cpp -o CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.s
 
 # Object files for target VotingPageTest
 VotingPageTest_OBJECTS = \
 "CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o" \
-"CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o"
+"CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o" \
+"CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o"
 
 # External object files for target VotingPageTest
 VotingPageTest_EXTERNAL_OBJECTS =
 
 VotingPageTest: CMakeFiles/VotingPageTest.dir/VotingPageTest_autogen/mocs_compilation.cpp.o
-VotingPageTest: CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o
-VotingPageTest: CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o
+VotingPageTest: CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o
+VotingPageTest: CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o
 VotingPageTest: CMakeFiles/VotingPageTest.dir/build.make
-VotingPageTest: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
-VotingPageTest: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
-VotingPageTest: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
-VotingPageTest: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+VotingPageTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Test.so.6.9.2
+VotingPageTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Widgets.so.6.9.2
+VotingPageTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Gui.so.6.9.2
 VotingPageTest: /usr/lib/x86_64-linux-gnu/libGLX.so
 VotingPageTest: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+VotingPageTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 VotingPageTest: CMakeFiles/VotingPageTest.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable VotingPageTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable VotingPageTest"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/VotingPageTest.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -150,6 +150,6 @@ CMakeFiles/VotingPageTest.dir/clean:
 .PHONY : CMakeFiles/VotingPageTest.dir/clean
 
 CMakeFiles/VotingPageTest.dir/depend: VotingPageTest_autogen/timestamp
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/VotingPageTest.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/emily/repo-Team5 /home/emily/repo-Team5 /home/emily/repo-Team5/build /home/emily/repo-Team5/build /home/emily/repo-Team5/build/CMakeFiles/VotingPageTest.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/VotingPageTest.dir/depend
 

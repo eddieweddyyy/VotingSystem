@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/MainWindowTest.dir/depend.make
@@ -69,76 +69,76 @@ include CMakeFiles/MainWindowTest.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/MainWindowTest.dir/flags.make
 
-MainWindowTest_autogen/timestamp: /usr/lib/qt6/libexec/moc
-MainWindowTest_autogen/timestamp: /usr/lib/qt6/libexec/uic
+MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 MainWindowTest_autogen/timestamp: CMakeFiles/MainWindowTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target MainWindowTest"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/MainWindowTest_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/MainWindowTest_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target MainWindowTest"
+	/usr/bin/cmake -E cmake_autogen /home/emily/repo-Team5/build/CMakeFiles/MainWindowTest_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/emily/repo-Team5/build/MainWindowTest_autogen/timestamp
 
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: CMakeFiles/MainWindowTest.dir/flags.make
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: MainWindowTest_autogen/mocs_compilation.cpp
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: CMakeFiles/MainWindowTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o -MF CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o -MF CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o -c /home/emily/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp
 
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp > CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp > CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp -o CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp -o CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o: CMakeFiles/MainWindowTest.dir/flags.make
-CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/MainWindowTest.cpp
-CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o: CMakeFiles/MainWindowTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o -MF CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o.d -o CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/MainWindowTest.cpp
+CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: CMakeFiles/MainWindowTest.dir/flags.make
+CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp
+CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: CMakeFiles/MainWindowTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o -MF CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o.d -o CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp
 
-CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/MainWindowTest.cpp > CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.i
+CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp > CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.i
 
-CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/MainWindowTest.cpp -o CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.s
+CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp -o CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.s
 
-CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o: CMakeFiles/MainWindowTest.dir/flags.make
-CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp
-CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o: CMakeFiles/MainWindowTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o -MF CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o.d -o CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp
+CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o: CMakeFiles/MainWindowTest.dir/flags.make
+CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o: /home/emily/repo-Team5/Project2/src/MainWindow.cpp
+CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o: CMakeFiles/MainWindowTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o -MF CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o.d -o CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o -c /home/emily/repo-Team5/Project2/src/MainWindow.cpp
 
-CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp > CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.i
+CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/MainWindow.cpp > CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.i
 
-CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp -o CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.s
+CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/MainWindow.cpp -o CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.s
 
 # Object files for target MainWindowTest
 MainWindowTest_OBJECTS = \
 "CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o" \
-"CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o"
+"CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o" \
+"CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o"
 
 # External object files for target MainWindowTest
 MainWindowTest_EXTERNAL_OBJECTS =
 
 MainWindowTest: CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o
-MainWindowTest: CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o
-MainWindowTest: CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o
+MainWindowTest: CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o
+MainWindowTest: CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o
 MainWindowTest: CMakeFiles/MainWindowTest.dir/build.make
-MainWindowTest: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
-MainWindowTest: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
-MainWindowTest: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
-MainWindowTest: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+MainWindowTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Test.so.6.9.2
+MainWindowTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Widgets.so.6.9.2
+MainWindowTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Gui.so.6.9.2
 MainWindowTest: /usr/lib/x86_64-linux-gnu/libGLX.so
 MainWindowTest: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+MainWindowTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 MainWindowTest: CMakeFiles/MainWindowTest.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable MainWindowTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable MainWindowTest"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/MainWindowTest.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -150,6 +150,6 @@ CMakeFiles/MainWindowTest.dir/clean:
 .PHONY : CMakeFiles/MainWindowTest.dir/clean
 
 CMakeFiles/MainWindowTest.dir/depend: MainWindowTest_autogen/timestamp
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/MainWindowTest.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/emily/repo-Team5 /home/emily/repo-Team5 /home/emily/repo-Team5/build /home/emily/repo-Team5/build /home/emily/repo-Team5/build/CMakeFiles/MainWindowTest.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/MainWindowTest.dir/depend
 

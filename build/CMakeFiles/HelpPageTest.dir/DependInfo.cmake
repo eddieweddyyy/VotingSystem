@@ -9,9 +9,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "HelpPageTest_autogen/timestamp" "custom" "HelpPageTest_autogen/deps"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/HelpPageTest_autogen/mocs_compilation.cpp" "CMakeFiles/HelpPageTest.dir/HelpPageTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/HelpPageTest.dir/HelpPageTest_autogen/mocs_compilation.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp" "CMakeFiles/HelpPageTest.dir/Project1/src/HelpPage.cpp.o" "gcc" "CMakeFiles/HelpPageTest.dir/Project1/src/HelpPage.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/HelpPageTest.cpp" "CMakeFiles/HelpPageTest.dir/Project1/testing/HelpPageTest.cpp.o" "gcc" "CMakeFiles/HelpPageTest.dir/Project1/testing/HelpPageTest.cpp.o.d"
+  "/home/emily/repo-Team5/build/HelpPageTest_autogen/mocs_compilation.cpp" "CMakeFiles/HelpPageTest.dir/HelpPageTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/HelpPageTest.dir/HelpPageTest_autogen/mocs_compilation.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/HelpPage.cpp" "CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.o" "gcc" "CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/testing/HelpPageTest.cpp" "CMakeFiles/HelpPageTest.dir/Project2/testing/HelpPageTest.cpp.o" "gcc" "CMakeFiles/HelpPageTest.dir/Project2/testing/HelpPageTest.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -9,9 +9,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "MainWindowTest_autogen/timestamp" "custom" "MainWindowTest_autogen/deps"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp" "CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp" "CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o" "gcc" "CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/MainWindowTest.cpp" "CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o" "gcc" "CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o.d"
+  "/home/emily/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp" "CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/MainWindow.cpp" "CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o" "gcc" "CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp" "CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o" "gcc" "CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

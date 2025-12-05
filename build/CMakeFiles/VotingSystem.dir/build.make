@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/VotingSystem.dir/depend.make
@@ -69,268 +69,284 @@ include CMakeFiles/VotingSystem.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/VotingSystem.dir/flags.make
 
-VotingSystem_autogen/timestamp: /usr/lib/qt6/libexec/moc
-VotingSystem_autogen/timestamp: /usr/lib/qt6/libexec/uic
+VotingSystem_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+VotingSystem_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 VotingSystem_autogen/timestamp: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target VotingSystem"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/VotingSystem_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingSystem_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target VotingSystem"
+	/usr/bin/cmake -E cmake_autogen /home/emily/repo-Team5/build/CMakeFiles/VotingSystem_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/emily/repo-Team5/build/VotingSystem_autogen/timestamp
 
 CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
 CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o: VotingSystem_autogen/mocs_compilation.cpp
 CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o -MF CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingSystem_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o -MF CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o -c /home/emily/repo-Team5/build/VotingSystem_autogen/mocs_compilation.cpp
 
 CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingSystem_autogen/mocs_compilation.cpp > CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/build/VotingSystem_autogen/mocs_compilation.cpp > CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/VotingSystem_autogen/mocs_compilation.cpp -o CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/build/VotingSystem_autogen/mocs_compilation.cpp -o CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o: /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o -c /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp > CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp > CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o: /home/emily/repo-Team5/Project2/src/Ballot.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o -c /home/emily/repo-Team5/Project2/src/Ballot.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp > CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Ballot.cpp > CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Ballot.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o: /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o -c /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp > CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp > CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o: /home/emily/repo-Team5/Project2/src/Candidate.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o -c /home/emily/repo-Team5/Project2/src/Candidate.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp > CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Candidate.cpp > CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Candidate.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o: /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp > CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp > CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o: /home/emily/repo-Team5/Project2/src/STVVoting.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/STVVoting.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp > CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/STVVoting.cpp > CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/STVVoting.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o: /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp > CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp > CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/main.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/main.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o: /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o -c /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/main.cpp > CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp > CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/main.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o: /home/emily/repo-Team5/Project2/src/main.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o -c /home/emily/repo-Team5/Project2/src/main.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp > CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/main.cpp > CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/main.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o: /home/emily/repo-Team5/Project2/src/Interface.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o -c /home/emily/repo-Team5/Project2/src/Interface.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp > CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Interface.cpp > CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Interface.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o: /home/emily/repo-Team5/Project2/src/MainWindow.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o -c /home/emily/repo-Team5/Project2/src/MainWindow.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp > CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/MainWindow.cpp > CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/MainWindow.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o: /home/emily/repo-Team5/Project2/src/ResultsPage.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o -c /home/emily/repo-Team5/Project2/src/ResultsPage.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp > CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/ResultsPage.cpp > CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/ResultsPage.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o: /home/emily/repo-Team5/Project2/src/VotingPage.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o -c /home/emily/repo-Team5/Project2/src/VotingPage.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp > CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/VotingPage.cpp > CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/VotingPage.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.s
 
-CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
-CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp
-CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o -MF CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o: /home/emily/repo-Team5/Project2/src/HelpPage.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o -c /home/emily/repo-Team5/Project2/src/HelpPage.cpp
 
-CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp > CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.i
+CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/HelpPage.cpp > CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.i
 
-CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp -o CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.s
+CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/HelpPage.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.s
+
+CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o: CMakeFiles/VotingSystem.dir/flags.make
+CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o: /home/emily/repo-Team5/Project2/src/Input.cpp
+CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o: CMakeFiles/VotingSystem.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o -MF CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o.d -o CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o -c /home/emily/repo-Team5/Project2/src/Input.cpp
+
+CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Input.cpp > CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.i
+
+CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Input.cpp -o CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.s
 
 # Object files for target VotingSystem
 VotingSystem_OBJECTS = \
 "CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o" \
-"CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o"
+"CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o" \
+"CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o"
 
 # External object files for target VotingSystem
 VotingSystem_EXTERNAL_OBJECTS =
 
 VotingSystem: CMakeFiles/VotingSystem.dir/VotingSystem_autogen/mocs_compilation.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o
-VotingSystem: CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o
+VotingSystem: CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o
 VotingSystem: CMakeFiles/VotingSystem.dir/build.make
-VotingSystem: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
-VotingSystem: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
-VotingSystem: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
+VotingSystem: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Widgets.so.6.9.2
+VotingSystem: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Test.so.6.9.2
+VotingSystem: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Gui.so.6.9.2
 VotingSystem: /usr/lib/x86_64-linux-gnu/libGLX.so
 VotingSystem: /usr/lib/x86_64-linux-gnu/libOpenGL.so
-VotingSystem: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+VotingSystem: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 VotingSystem: CMakeFiles/VotingSystem.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX executable VotingSystem"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX executable VotingSystem"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/VotingSystem.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -342,6 +358,6 @@ CMakeFiles/VotingSystem.dir/clean:
 .PHONY : CMakeFiles/VotingSystem.dir/clean
 
 CMakeFiles/VotingSystem.dir/depend: VotingSystem_autogen/timestamp
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/VotingSystem.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/emily/repo-Team5 /home/emily/repo-Team5 /home/emily/repo-Team5/build /home/emily/repo-Team5/build /home/emily/repo-Team5/build/CMakeFiles/VotingSystem.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/VotingSystem.dir/depend
 

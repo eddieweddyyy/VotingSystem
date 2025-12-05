@@ -1,17 +1,23 @@
 /****************************************************************************
 ** Meta object code from reading C++ file 'SystemTest.cpp'
 **
-** Created by: The Qt Meta Object Compiler version 68 (Qt 6.4.2)
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.9.2)
 **
 ** WARNING! All changes made in this file will be lost!
 *****************************************************************************/
 
-#include <memory>
 #include <QtCore/qmetatype.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
 #if !defined(Q_MOC_OUTPUT_REVISION)
 #error "The header file 'SystemTest.cpp' doesn't include <QObject>."
-#elif Q_MOC_OUTPUT_REVISION != 68
-#error "This file was generated using the moc from 6.4.2. It"
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.9.2. It"
 #error "cannot be used with the include files from this version of Qt."
 #error "(The moc has changed too much.)"
 #endif
@@ -20,59 +26,45 @@
 #define Q_CONSTINIT
 #endif
 
-QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
 namespace {
-struct qt_meta_stringdata_MessageBoxSpy_t {
-    uint offsetsAndSizes[2];
-    char stringdata0[14];
-};
-#define QT_MOC_LITERAL(ofs, len) \
-    uint(sizeof(qt_meta_stringdata_MessageBoxSpy_t::offsetsAndSizes) + ofs), len 
-Q_CONSTINIT static const qt_meta_stringdata_MessageBoxSpy_t qt_meta_stringdata_MessageBoxSpy = {
-    {
-        QT_MOC_LITERAL(0, 13)   // "MessageBoxSpy"
-    },
-    "MessageBoxSpy"
-};
-#undef QT_MOC_LITERAL
+struct qt_meta_tag_ZN13MessageBoxSpyE_t {};
 } // unnamed namespace
 
-Q_CONSTINIT static const uint qt_meta_data_MessageBoxSpy[] = {
+template <> constexpr inline auto MessageBoxSpy::qt_create_metaobjectdata<qt_meta_tag_ZN13MessageBoxSpyE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "MessageBoxSpy"
+    };
 
- // content:
-      10,       // revision
-       0,       // classname
-       0,    0, // classinfo
-       0,    0, // methods
-       0,    0, // properties
-       0,    0, // enums/sets
-       0,    0, // constructors
-       0,       // flags
-       0,       // signalCount
-
-       0        // eod
-};
-
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<MessageBoxSpy, qt_meta_tag_ZN13MessageBoxSpyE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
 Q_CONSTINIT const QMetaObject MessageBoxSpy::staticMetaObject = { {
     QMetaObject::SuperData::link<QObject::staticMetaObject>(),
-    qt_meta_stringdata_MessageBoxSpy.offsetsAndSizes,
-    qt_meta_data_MessageBoxSpy,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.data,
     qt_static_metacall,
     nullptr,
-    qt_incomplete_metaTypeArray<qt_meta_stringdata_MessageBoxSpy_t,
-        // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<MessageBoxSpy, std::true_type>
-    >,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.metaTypes,
     nullptr
 } };
 
 void MessageBoxSpy::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
-    (void)_o;
-    (void)_id;
+    auto *_t = static_cast<MessageBoxSpy *>(_o);
+    (void)_t;
     (void)_c;
+    (void)_id;
     (void)_a;
 }
 
@@ -84,7 +76,7 @@ const QMetaObject *MessageBoxSpy::metaObject() const
 void *MessageBoxSpy::qt_metacast(const char *_clname)
 {
     if (!_clname) return nullptr;
-    if (!strcmp(_clname, qt_meta_stringdata_MessageBoxSpy.stringdata0))
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.strings))
         return static_cast<void*>(this);
     return QObject::qt_metacast(_clname);
 }
@@ -95,127 +87,81 @@ int MessageBoxSpy::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     return _id;
 }
 namespace {
-struct qt_meta_stringdata_SystemTest_t {
-    uint offsetsAndSizes[20];
-    char stringdata0[11];
-    char stringdata1[13];
-    char stringdata2[1];
-    char stringdata3[16];
-    char stringdata4[36];
-    char stringdata5[30];
-    char stringdata6[41];
-    char stringdata7[35];
-    char stringdata8[25];
-    char stringdata9[26];
-};
-#define QT_MOC_LITERAL(ofs, len) \
-    uint(sizeof(qt_meta_stringdata_SystemTest_t::offsetsAndSizes) + ofs), len 
-Q_CONSTINIT static const qt_meta_stringdata_SystemTest_t qt_meta_stringdata_SystemTest = {
-    {
-        QT_MOC_LITERAL(0, 10),  // "SystemTest"
-        QT_MOC_LITERAL(11, 12),  // "initTestCase"
-        QT_MOC_LITERAL(24, 0),  // ""
-        QT_MOC_LITERAL(25, 15),  // "cleanupTestCase"
-        QT_MOC_LITERAL(41, 35),  // "testCompleteVotingWorkflowPlu..."
-        QT_MOC_LITERAL(77, 29),  // "testCompleteVotingWorkflowSTV"
-        QT_MOC_LITERAL(107, 40),  // "testCompleteVotingWorkflowSTV..."
-        QT_MOC_LITERAL(148, 34),  // "testHelpPageAccessibleFromAll..."
-        QT_MOC_LITERAL(183, 24),  // "testMultipleVotingRounds"
-        QT_MOC_LITERAL(208, 25)   // "testErrorRecoveryWorkflow"
-    },
-    "SystemTest",
-    "initTestCase",
-    "",
-    "cleanupTestCase",
-    "testCompleteVotingWorkflowPlurality",
-    "testCompleteVotingWorkflowSTV",
-    "testCompleteVotingWorkflowSTVWithShuffle",
-    "testHelpPageAccessibleFromAllPages",
-    "testMultipleVotingRounds",
-    "testErrorRecoveryWorkflow"
-};
-#undef QT_MOC_LITERAL
+struct qt_meta_tag_ZN10SystemTestE_t {};
 } // unnamed namespace
 
-Q_CONSTINIT static const uint qt_meta_data_SystemTest[] = {
+template <> constexpr inline auto SystemTest::qt_create_metaobjectdata<qt_meta_tag_ZN10SystemTestE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "SystemTest",
+        "initTestCase",
+        "",
+        "cleanupTestCase",
+        "testCompleteVotingWorkflowPlurality",
+        "testCompleteVotingWorkflowSTV",
+        "testCompleteVotingWorkflowSTVWithShuffle",
+        "testCompleteVotingWorkflowMV",
+        "testHelpPageAccessibleFromAllPages",
+        "testMultipleVotingRounds",
+        "testErrorRecoveryWorkflow",
+        "test60PercentBallots"
+    };
 
- // content:
-      10,       // revision
-       0,       // classname
-       0,    0, // classinfo
-       8,   14, // methods
-       0,    0, // properties
-       0,    0, // enums/sets
-       0,    0, // constructors
-       0,       // flags
-       0,       // signalCount
-
- // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,   62,    2, 0x08,    1 /* Private */,
-       3,    0,   63,    2, 0x08,    2 /* Private */,
-       4,    0,   64,    2, 0x08,    3 /* Private */,
-       5,    0,   65,    2, 0x08,    4 /* Private */,
-       6,    0,   66,    2, 0x08,    5 /* Private */,
-       7,    0,   67,    2, 0x08,    6 /* Private */,
-       8,    0,   68,    2, 0x08,    7 /* Private */,
-       9,    0,   69,    2, 0x08,    8 /* Private */,
-
- // slots: parameters
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-
-       0        // eod
-};
-
+    QtMocHelpers::UintData qt_methods {
+        // Slot 'initTestCase'
+        QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'cleanupTestCase'
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCompleteVotingWorkflowPlurality'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCompleteVotingWorkflowSTV'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCompleteVotingWorkflowSTVWithShuffle'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCompleteVotingWorkflowMV'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testHelpPageAccessibleFromAllPages'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testMultipleVotingRounds'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testErrorRecoveryWorkflow'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'test60PercentBallots'
+        QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<SystemTest, qt_meta_tag_ZN10SystemTestE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
 Q_CONSTINIT const QMetaObject SystemTest::staticMetaObject = { {
     QMetaObject::SuperData::link<QObject::staticMetaObject>(),
-    qt_meta_stringdata_SystemTest.offsetsAndSizes,
-    qt_meta_data_SystemTest,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN10SystemTestE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN10SystemTestE_t>.data,
     qt_static_metacall,
     nullptr,
-    qt_incomplete_metaTypeArray<qt_meta_stringdata_SystemTest_t,
-        // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<SystemTest, std::true_type>,
-        // method 'initTestCase'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'cleanupTestCase'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testCompleteVotingWorkflowPlurality'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testCompleteVotingWorkflowSTV'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testCompleteVotingWorkflowSTVWithShuffle'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testHelpPageAccessibleFromAllPages'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testMultipleVotingRounds'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testErrorRecoveryWorkflow'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>
-    >,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN10SystemTestE_t>.metaTypes,
     nullptr
 } };
 
 void SystemTest::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
+    auto *_t = static_cast<SystemTest *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
-        auto *_t = static_cast<SystemTest *>(_o);
-        (void)_t;
         switch (_id) {
         case 0: _t->initTestCase(); break;
         case 1: _t->cleanupTestCase(); break;
         case 2: _t->testCompleteVotingWorkflowPlurality(); break;
         case 3: _t->testCompleteVotingWorkflowSTV(); break;
         case 4: _t->testCompleteVotingWorkflowSTVWithShuffle(); break;
-        case 5: _t->testHelpPageAccessibleFromAllPages(); break;
-        case 6: _t->testMultipleVotingRounds(); break;
-        case 7: _t->testErrorRecoveryWorkflow(); break;
+        case 5: _t->testCompleteVotingWorkflowMV(); break;
+        case 6: _t->testHelpPageAccessibleFromAllPages(); break;
+        case 7: _t->testMultipleVotingRounds(); break;
+        case 8: _t->testErrorRecoveryWorkflow(); break;
+        case 9: _t->test60PercentBallots(); break;
         default: ;
         }
     }
@@ -230,7 +176,7 @@ const QMetaObject *SystemTest::metaObject() const
 void *SystemTest::qt_metacast(const char *_clname)
 {
     if (!_clname) return nullptr;
-    if (!strcmp(_clname, qt_meta_stringdata_SystemTest.stringdata0))
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN10SystemTestE_t>.strings))
         return static_cast<void*>(this);
     return QObject::qt_metacast(_clname);
 }
@@ -241,15 +187,15 @@ int SystemTest::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 8)
+        if (_id < 10)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 8;
-    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 8)
+        _id -= 10;
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 10)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 8;
+        _id -= 10;
     }
     return _id;
 }
 QT_WARNING_POP
-QT_END_MOC_NAMESPACE

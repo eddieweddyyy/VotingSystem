@@ -390,7 +390,7 @@ void MainWindowTest::testSendingSignalClearsInputs()
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
 
     QVERIFY(ballotInput->text().isEmpty());
-    QCOMPARE(shuffleCheck->value(), false)
+    QCOMPARE(shuffleCheck->isChecked(), false);
     
     qDebug() << "Signal sending test completed";
     qDebug() << "  Ballot input:" << ballotInput->text();
@@ -509,7 +509,7 @@ void MainWindowTest::testRemoveBallot(){
 
     QVERIFY(model->stringList().contains("test_plurality_ballot.csv"));
 
-    ballotList->setCurrentIndex(0);
+    ballotList->setCurrentIndex(ballotList->model()->index(0, 0));
     QTest::mouseClick(removeButton, Qt::LeftButton);
     QVERIFY(!model->stringList().contains("test_plurality_ballot.csv"));
 }

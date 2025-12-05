@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/InterfaceTest.dir/depend.make
@@ -69,268 +69,284 @@ include CMakeFiles/InterfaceTest.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/InterfaceTest.dir/flags.make
 
-InterfaceTest_autogen/timestamp: /usr/lib/qt6/libexec/moc
-InterfaceTest_autogen/timestamp: /usr/lib/qt6/libexec/uic
+InterfaceTest_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+InterfaceTest_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 InterfaceTest_autogen/timestamp: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target InterfaceTest"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/InterfaceTest_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/InterfaceTest_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target InterfaceTest"
+	/usr/bin/cmake -E cmake_autogen /home/emily/repo-Team5/build/CMakeFiles/InterfaceTest_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/emily/repo-Team5/build/InterfaceTest_autogen/timestamp
 
 CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
 CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o: InterfaceTest_autogen/mocs_compilation.cpp
 CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o -MF CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/InterfaceTest_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o -MF CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o -c /home/emily/repo-Team5/build/InterfaceTest_autogen/mocs_compilation.cpp
 
 CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/InterfaceTest_autogen/mocs_compilation.cpp > CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/build/InterfaceTest_autogen/mocs_compilation.cpp > CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/InterfaceTest_autogen/mocs_compilation.cpp -o CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/build/InterfaceTest_autogen/mocs_compilation.cpp -o CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InterfaceTest.cpp
-CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InterfaceTest.cpp
+CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o: /home/emily/repo-Team5/Project2/testing/InterfaceTest.cpp
+CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/InterfaceTest.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InterfaceTest.cpp > CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/InterfaceTest.cpp > CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InterfaceTest.cpp -o CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/InterfaceTest.cpp -o CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o: /home/emily/repo-Team5/Project2/src/Interface.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o -c /home/emily/repo-Team5/Project2/src/Interface.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Interface.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Interface.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Interface.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o: /home/emily/repo-Team5/Project2/src/HelpPage.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o -c /home/emily/repo-Team5/Project2/src/HelpPage.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/HelpPage.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/HelpPage.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/HelpPage.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o: /home/emily/repo-Team5/Project2/src/MainWindow.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o -c /home/emily/repo-Team5/Project2/src/MainWindow.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/MainWindow.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/MainWindow.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/MainWindow.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o: /home/emily/repo-Team5/Project2/src/ResultsPage.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o -c /home/emily/repo-Team5/Project2/src/ResultsPage.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/ResultsPage.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/ResultsPage.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/ResultsPage.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o: /home/emily/repo-Team5/Project2/src/VotingPage.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o -c /home/emily/repo-Team5/Project2/src/VotingPage.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/VotingPage.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingPage.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/VotingPage.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o: /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o: /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o -c /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o: /home/emily/repo-Team5/Project2/src/Candidate.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o -c /home/emily/repo-Team5/Project2/src/Candidate.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Candidate.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Candidate.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o: /home/emily/repo-Team5/Project2/src/Ballot.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o -c /home/emily/repo-Team5/Project2/src/Ballot.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Ballot.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Ballot.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o: /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o -c /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o: /home/emily/repo-Team5/Project2/src/Input.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o -c /home/emily/repo-Team5/Project2/src/Input.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/Input.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/Input.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o: /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o -c /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.s
 
-CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
-CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp
-CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o: /home/emily/repo-Team5/Project2/src/STVVoting.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/STVVoting.cpp
 
-CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp > CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.i
+CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/STVVoting.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.i
 
-CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp -o CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.s
+CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/STVVoting.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.s
+
+CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o: /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
+
+CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.i
+
+CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.s
 
 # Object files for target InterfaceTest
 InterfaceTest_OBJECTS = \
 "CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o" \
-"CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o"
+"CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o"
 
 # External object files for target InterfaceTest
 InterfaceTest_EXTERNAL_OBJECTS =
 
 InterfaceTest: CMakeFiles/InterfaceTest.dir/InterfaceTest_autogen/mocs_compilation.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o
-InterfaceTest: CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/build.make
-InterfaceTest: /usr/lib/x86_64-linux-gnu/libQt6Test.so.6.4.2
-InterfaceTest: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
-InterfaceTest: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
-InterfaceTest: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+InterfaceTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Test.so.6.9.2
+InterfaceTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Widgets.so.6.9.2
+InterfaceTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Gui.so.6.9.2
 InterfaceTest: /usr/lib/x86_64-linux-gnu/libGLX.so
 InterfaceTest: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+InterfaceTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 InterfaceTest: CMakeFiles/InterfaceTest.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX executable InterfaceTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX executable InterfaceTest"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/InterfaceTest.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -342,6 +358,6 @@ CMakeFiles/InterfaceTest.dir/clean:
 .PHONY : CMakeFiles/InterfaceTest.dir/clean
 
 CMakeFiles/InterfaceTest.dir/depend: InterfaceTest_autogen/timestamp
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/InterfaceTest.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/emily/repo-Team5 /home/emily/repo-Team5 /home/emily/repo-Team5/build /home/emily/repo-Team5/build /home/emily/repo-Team5/build/CMakeFiles/InterfaceTest.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/InterfaceTest.dir/depend
 

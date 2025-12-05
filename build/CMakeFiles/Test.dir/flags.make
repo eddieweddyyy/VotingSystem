@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DQT_CORE_LIB -DQT_NO_DEBUG
 
-CXX_INCLUDES = -I/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test_autogen/include -I/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest/include -isystem /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest
+CXX_INCLUDES = -I/home/emily/repo-Team5/build/Test_autogen/include -I/home/emily/repo-Team5/Project2/src -isystem /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore -isystem /home/emily/repo-Team5/Lib/qt_linux/qt_install/include -isystem /home/emily/repo-Team5/Lib/qt_linux/qt_install/mkspecs/linux-g++ -isystem /home/emily/repo-Team5/build/_deps/googletest-src/googletest/include -isystem /home/emily/repo-Team5/build/_deps/googletest-src/googletest
 
 CXX_FLAGS = -std=gnu++17 -fPIC
 

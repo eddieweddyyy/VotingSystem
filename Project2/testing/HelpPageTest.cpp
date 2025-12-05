@@ -45,27 +45,7 @@ void HelpPageTest::testHelpTextContent()
     QVERIFY(helpText != nullptr);
     
     QString actualText = helpText->toPlainText();
-    
-    QString expectedText = "Main Window:"+
-"Ballot File(s): Input relative path to Ballot file. The ballot file must include:"+
-"	Voting Algorithm (STV, PV, or MV)"+
-"	Number of Seats"+
-"	Candidates ([Name, Party])"+
-"	Ballots (at least 1)"+
-"The \"+\" button is to add the ballot file inputted (if the given file is not a valid csv file it will not input)."+
-"If you want to remove a ballot file from the list, select the ballot file in the list and click the \"-\" button."+
-"Once all of the wanted ballot files have been inputted, select Begin Voting to begin voting.\n"+
-"VotingPage:"+
-"Is open when the voting algorithm is running.\n"+
-"ResultsPage:"+
-"Shows the results of the given voting algorithm. It lists the:"+
-"	Election type"+
-"	Candidates in election"+
-"	Winning candidates"+
-"	Eliminated candidates"+
-"	Statistics on the election"+
-"Able to Vote Again to return to the main page and run another election."+
-"Able to Quit to close the application";
+    QString expectedText = (QString)"Main Window:\nBallot File(s): Input relative path to Ballot file. The ballot file must include:\n\tVoting Algorithm (STV, PV, or MV)\n\tNumber of Seats\n\tCandidates ([Name, Party])\n\tBallots (at least 1)\nThe \"+\" button is to add the ballot file inputted (if the given file is not a valid csv file it will not input).\nIf you want to remove a ballot file from the list, select the ballot file in the list and click the \"-\" button.\nOnce all of the wanted ballot files have been inputted, select Begin Voting to begin voting.\n\nVotingPage:\nIs open when the voting algorithm is running.\n\nResultsPage:\nShows the results of the given voting algorithm. It lists the:\n\tElection type\n\tCandidates in election\n\tWinning candidates\n\tEliminated candidates\n\tStatistics on the election\nAble to Vote Again to return to the main page and run another election.\nAble to Quit to close the application";
         
     QVERIFY(!actualText.isEmpty());
     

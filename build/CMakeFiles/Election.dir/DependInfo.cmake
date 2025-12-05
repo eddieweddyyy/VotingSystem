@@ -9,15 +9,16 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "Election_autogen/timestamp" "custom" "Election_autogen/deps"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Election_autogen/mocs_compilation.cpp" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/AuditLogWriter.cpp" "CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Ballot.cpp" "CMakeFiles/Election.dir/Project1/src/Ballot.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/Ballot.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/BallotFileReader.cpp" "CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Candidate.cpp" "CMakeFiles/Election.dir/Project1/src/Candidate.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/Candidate.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/Input.cpp" "CMakeFiles/Election.dir/Project1/src/Input.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/Input.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/PluralityVoting.cpp" "CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/STVVoting.cpp" "CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.o.d"
-  "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src/VotingAlgorithm.cpp" "CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.o" "gcc" "CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.o.d"
+  "/home/emily/repo-Team5/build/Election_autogen/mocs_compilation.cpp" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/Election.dir/Election_autogen/mocs_compilation.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp" "CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/Ballot.cpp" "CMakeFiles/Election.dir/Project2/src/Ballot.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/Ballot.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/BallotFileReader.cpp" "CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/Candidate.cpp" "CMakeFiles/Election.dir/Project2/src/Candidate.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/Candidate.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/Input.cpp" "CMakeFiles/Election.dir/Project2/src/Input.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/Input.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp" "CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/PluralityVoting.cpp" "CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/STVVoting.cpp" "CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp" "CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.o" "gcc" "CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

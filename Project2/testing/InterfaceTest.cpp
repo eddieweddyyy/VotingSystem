@@ -212,7 +212,7 @@ void InterfaceTest::testBeforeRunningElectionChangesToVotingPage()
     
     // Manually emit the signal from MainWindow to trigger Interface's slot
     std::vector<std::string> ballotFiles = {"test_ballot.csv"};
-    emit mainWindow->beginVotingSignal("Plurality", 3, ballotFiles, false);
+    emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events to ensure signal is delivered
     QCoreApplication::processEvents();
@@ -233,7 +233,7 @@ void InterfaceTest::testAfterRunningElectionChangesToResultsPage()
     
     // Manually emit the signal from MainWindow to trigger Interface's slot
     std::vector<std::string> ballotFiles = {"test_ballot.csv"};
-    emit mainWindow->beginVotingSignal("Plurality", 3, ballotFiles, false);
+    emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events to handle immediate page change
     QCoreApplication::processEvents();
@@ -257,7 +257,7 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
     
     // Manually emit beginVotingSignal from MainWindow with STV type
     std::vector<std::string> ballotFiles = {"test_STV_ballot.csv"};
-    emit mainWindow->beginVotingSignal("STV", 3, ballotFiles, false);
+    emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events
     QCoreApplication::processEvents();
@@ -282,7 +282,7 @@ void InterfaceTest::testResultsPageReceivesPluralityResults()
     
     // Manually emit beginVotingSignal from MainWindow with Plurality type
     std::vector<std::string> ballotFiles = {"test_Plur_ballot.csv"};
-    emit mainWindow->beginVotingSignal("Plurality", 3, ballotFiles, false);
+    emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events
     QCoreApplication::processEvents();

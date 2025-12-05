@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Election_autogen/include -I/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/src
+CXX_INCLUDES = -I/home/emily/repo-Team5/build/Election_autogen/include -I/home/emily/repo-Team5/Project2/src
 
 CXX_FLAGS = -std=gnu++17
 
