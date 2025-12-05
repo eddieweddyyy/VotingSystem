@@ -6,11 +6,11 @@ Input::Input(){
 }
 
 void Input::chooseElectionType(std::string type){
-    if (type.compare("STV") == 0){
+    if (type.rfind("STV", 0) == 0){
         int numCandidates = candidates.size();
         election = new STVVoting(numSeats, numCandidates);
     }
-    else if(type.compare("PV") == 0){
+    else if(type.rfind("PV", 0) == 0){
         election = new PluralityVoting(numSeats);
     }
     else{
