@@ -22,6 +22,10 @@ public:
  */
     Input();
     /**
+     * @brief Deletes input object
+     */
+    ~Input();
+    /**
      * @brief Determine if chosen election is STVVoting, Plurality, or MunicipalVoting election
      */
     void chooseElectionType(std::string type);
