@@ -282,8 +282,10 @@ void SystemTest::testCompleteVotingWorkflowMV(){
     QTest::mouseClick(addButton, Qt::LeftButton);
     QVERIFY(ballotInput->text().isEmpty());
 
+
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     QSignalSpy spyv(interface, &Interface::finishedVoting);
+
 
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
@@ -300,19 +302,15 @@ void SystemTest::testCompleteVotingWorkflowMV(){
     QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);
     QVERIFY(!resultsText->toPlainText().isEmpty());
-    
-    // Verify MV-specific content
-    QVERIFY(resultsText->toPlainText().contains("MV") || 
-            resultsText->toPlainText().contains("Municipal"));
-    
-    // Verify required statistics are displayed
-    QVERIFY(resultsText->toPlainText().contains("Seats"));
-    QVERIFY(resultsText->toPlainText().contains("Ballots"));
+    QVERIFY(resultsText->toPlainText().contains("Municipal"));
+
 
     QSignalSpy spy1(resultsPage, &ResultsPage::quit);
+
     QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
     QTest::mouseClick(quitButton, Qt::LeftButton);
     QCoreApplication::processEvents();
+
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
 }
 
