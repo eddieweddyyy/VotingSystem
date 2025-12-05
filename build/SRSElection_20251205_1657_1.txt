@@ -1,0 +1,8 @@
+SRS Election
+2025-12-05
+Total number of candidates: 1
+Seats to be filled by election: 1
+Elected candidates:
+Eddie, Democrat
+Eliminated candidates:
+
