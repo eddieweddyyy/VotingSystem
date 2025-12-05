@@ -23,16 +23,23 @@ STVVoting::STVVoting(int seatNum, int candNum) : VotingAlgorithm(seatNum, 0) {
 }
 
 void STVVoting::eliminateCandidate() {
-    if (candidates.size() == 0) {
+    if (this->candidates.size() == 0) {
         return;
     }
     Candidate* minCand = this->candidates.front();
     for (Candidate* currCand : this->candidates) {
+        // Skip comparing canidate with itself
+        if (currCand == minCand) {
+            continue;
+        }
         if (currCand->getNumBallots() < minCand->getNumBallots()) {
             minCand = currCand;
         } else if (currCand->getNumBallots() == minCand->getNumBallots()) {
-            std::vector<Candidate*> tied = {minCand, currCand};
-            minCand = tieBreaker(tied);
+            // If there are no ballots for multiple candidates, just eliminate the first one in order (they'll all get eliminated so the order shouldn't matter)
+            if (minCand->getNumBallots() > 0) {
+                std::vector<Candidate*> tied = {minCand, currCand};
+                minCand = tieBreaker(tied);
+            }
         }
     }
 
@@ -41,16 +48,16 @@ void STVVoting::eliminateCandidate() {
     this->eliminated.push_back(minCand);
 
     // remove candidate from candidates
-    auto it = std::find(candidates.begin(), candidates.end(), minCand);
-    if (it != candidates.end()) {
-        candidates.erase(it);
+    auto it = std::find(this->candidates.begin(), this->candidates.end(), minCand);
+    if (it != this->candidates.end()) {
+        this->candidates.erase(it);
     }
 }
 
 std::string STVVoting::displayResults() {
     std::string display =   "---STV Election Results---\nTotal Ballots: " + std::to_string(this->numBallots) + "\n" +
                             "Number of Seats: " + std::to_string(this->seats) + "\n" +
-                            "Number of Candidates " + std::to_string(this->candidateCount) + "\n\n";
+                            "Number of Candidates: " + std::to_string(this->candidateCount) + "\n\n";
 
     display += "Elected Candidates:\n";
     int i = 1;
@@ -115,20 +122,21 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
 
     while (this->winners.size() + this->eliminated.size() < this->candidateCount) {
 
-        for (Ballot* currBallot : ballots) {
+        for (size_t i = 0; i < ballots.size(); i++) {
+            Ballot* currBallot = ballots[i];
             bool not_allowed = true;
 
             // ensure current highest ranked candidate on ballot is not already elected or eliminated
-            Candidate* cand = currBallot->getCandidate();
+            Candidate* cand;
             while (not_allowed) {
+                cand = currBallot->getCandidate();
                 // Check if the candidate is on the winners or eliminated list, if they are then remove them. 
-                // If the are not there are either no candiadtes left on the ballot (All candidates won/similar, cand = nullptr) or there is a candidate to assign this ballot to
+                // If the are not there are either no candidates left on the ballot (All candidates won/similar, cand = nullptr) or there is a candidate to assign this ballot to (cand != nullptr)
                 if (((std::find(this->winners.begin(), this->winners.end(), cand) != this->winners.end())) || (std::find(this->eliminated.begin(), this->eliminated.end(), cand) != this->eliminated.end())) {
                     currBallot->popCandidate();
                 } else {
                     not_allowed = false;
                 }
-                cand = currBallot->getCandidate();
             }
 
             int num_ballots_received = 0;
@@ -142,16 +150,23 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
                 // remove all ballots assigned to that candidate from the pool
                 for (Ballot* candCurrBallot : cand->getBallots()) {
                     // remove ballots assigned to new winner from pool
-                    ballots.erase(std::remove(ballots.begin(), ballots.end(), candCurrBallot), ballots.end());  //ballots.remove(candCurrBallot);
-                }
+                    ballots.erase(std::find(ballots.begin(), ballots.end(), candCurrBallot));
+                    i--;
+                }   
             }
         }
     
         // record current ballot distribution
-        audit.appendBallots(this->candidates);
+        audit.appendBallots(candidates);
 
         // eliminate Candidate with fewest votes
         eliminateCandidate();
+
+        // remove ballots for candidates that were not eliminated/elected
+        for (Candidate* remainCand : this->candidates) {
+            remainCand->removeBallots();
+        }
+
     }
     
     generateAuditLog(allballots);
@@ -163,6 +178,10 @@ STVVoting::calculateWinners(std::vector<Ballot*> ballots, std::vector<Candidate*
 Candidate* STVVoting::tieBreaker(std::vector<Candidate*> tiedCandidates) {
     Candidate* minCand = tiedCandidates.front();
     for (Candidate* currCand : tiedCandidates) {
+        // Skip first item in tiedCandidates since it will be minCand
+        if (minCand == currCand) {
+            continue;
+        }
         // If the current candidate in the loop received their first ballot later (greater shuffle ID = later ballot) they should be eliminated instead
         // Use normal ID if shuffle is disabled
         if (this->shuffleEnabled) {
