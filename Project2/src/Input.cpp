@@ -57,3 +57,7 @@ std::vector<Ballot*> Input::getBallots(){
 std::vector<Candidate*> Input::getCandidates(){
     return candidates;
 }
+
+int Input::getSeats(){
+    return numSeats;
+}

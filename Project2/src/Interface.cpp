@@ -61,6 +61,11 @@ void Interface::goToHelpPage(){
     }
 void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEnabled) {
     input->loadBallots(ballotFiles);
+    if (input->getSeats() == 0){
+        std::string message = "Enter a valid number of seats (1 or more)";
+        QMessageBox::warning(this, "Error",  QString::fromStdString(message));
+        return;
+    }
     goToVoting();
     STVVoting* voting = static_cast<STVVoting*>(input->getElection());
     if (voting != nullptr){

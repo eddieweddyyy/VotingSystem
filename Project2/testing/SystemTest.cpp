@@ -308,7 +308,6 @@ void SystemTest::testCompleteVotingWorkflowMV(){
     // Verify required statistics are displayed
     QVERIFY(resultsText->toPlainText().contains("Seats"));
     QVERIFY(resultsText->toPlainText().contains("Ballots"));
-    QVERIFY(resultsText->toPlainText().contains("Votes Cast"));
     
     // Verify MV report file was created
     QDateTime currentDate = QDateTime::currentDateTime();

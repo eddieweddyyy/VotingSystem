@@ -215,7 +215,7 @@ void InterfaceTest::testBeforeRunningElectionChangesToVotingPage()
     QCOMPARE(stackedWidget->currentIndex(), 0); // Start at main window
     
     // Manually emit the signal from MainWindow to trigger Interface's slot
-    std::vector<std::string> ballotFiles = {"test_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events to ensure signal is delivered
