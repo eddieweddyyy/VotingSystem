@@ -63,8 +63,3 @@ TEST_F(CandidateTest, GetNumBallots) {
     // Test ballots is 0
     ASSERT_EQ(cand->getNumBallots(), 0);
 }
-
-int main(int argc, char **argv) {
-  testing::InitGoogleTest(&argc, argv);
-  return RUN_ALL_TESTS();
-}
