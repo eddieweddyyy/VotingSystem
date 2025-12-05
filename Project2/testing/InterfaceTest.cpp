@@ -63,6 +63,10 @@ private slots:
      */
     void testResultsPageReceivesPluralityResults();
     /**
+     * @brief Tests that the Results Page will correctly receive Municipal results
+     */
+    void testResultsPageReceivesMVResults();
+    /**
      * @brief Tests that when receives the vote again signal from Results Page, that Main Window opens
      */
     void testVoteAgainSignalReturnsToMainWindow();
@@ -281,7 +285,31 @@ void InterfaceTest::testResultsPageReceivesPluralityResults()
     QVERIFY(resultsPage != nullptr);
     
     // Manually emit beginVotingSignal from MainWindow with Plurality type
-    std::vector<std::string> ballotFiles = {"test_Plur_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
+    emit mainWindow->beginVotingSignal(ballotFiles, false);
+    
+    // Process events
+    QCoreApplication::processEvents();
+    
+    // Wait for QTimer to complete
+    QTest::qWait(500);
+    
+    QTextEdit* resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
+    QVERIFY(resultsText != nullptr);
+    QVERIFY(!resultsText->toPlainText().isEmpty());
+}
+
+void InterfaceTest::testResultsPageReceivesMVResults(){
+    // Test that when Interface receives beginVotingSignal with "Plurality",
+    // the results page receives correct string value for Plurality voting
+    QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
+    MainWindow* mainWindow = qobject_cast<MainWindow*>(stackedWidget->widget(0));
+    ResultsPage* resultsPage = qobject_cast<ResultsPage*>(stackedWidget->widget(1));
+    QVERIFY(mainWindow != nullptr);
+    QVERIFY(resultsPage != nullptr);
+    
+    // Manually emit beginVotingSignal from MainWindow with mv type
+    std::vector<std::string> ballotFiles = {"test_mv_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events

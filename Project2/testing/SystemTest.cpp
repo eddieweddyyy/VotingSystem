@@ -271,7 +271,59 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
 }
 
 void SystemTest::testCompleteVotingWorkflowMV(){
+    QStackedWidget *stack = interface->findChild<QStackedWidget*>("stackedWidget");
+    QVERIFY(stack != nullptr);
+    MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
+    QVERIFY(mainWindow != nullptr);
 
+    QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
+    QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
+    ballotInput->setText("test_mv_ballot.csv");
+    QTest::mouseClick(addButton, Qt::LeftButton);
+    QVERIFY(ballotInput->text().isEmpty());
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+    QSignalSpy spyv(interface, &Interface::finishedVoting);
+
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
+    QCOMPARE(stack->currentIndex(), 2);
+    QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QCOMPARE(stack->currentIndex(), 1);
+
+    ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
+    QVERIFY(resultsPage != nullptr);
+    QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
+    QVERIFY(resultsText != nullptr);
+    QVERIFY(!resultsText->toPlainText().isEmpty());
+    
+    // Verify MV-specific content
+    QVERIFY(resultsText->toPlainText().contains("MV") || 
+            resultsText->toPlainText().contains("Municipal"));
+    
+    // Verify required statistics are displayed
+    QVERIFY(resultsText->toPlainText().contains("Seats"));
+    QVERIFY(resultsText->toPlainText().contains("Ballots"));
+    QVERIFY(resultsText->toPlainText().contains("Votes Cast"));
+    
+    // Verify MV report file was created
+    QDateTime currentDate = QDateTime::currentDateTime();
+    QString dateStr = currentDate.toString("MMddyyyy");
+    QString expectedFileName = QString("MVElection%1").arg(dateStr);
+    
+    QFile reportFile(expectedFileName);
+    QVERIFY2(reportFile.exists(), 
+             qPrintable(QString("MV report file not found: %1").arg(expectedFileName)));
+
+    QSignalSpy spy1(resultsPage, &ResultsPage::quit);
+    QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
+    QTest::mouseClick(quitButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
 }
 
 void SystemTest::testHelpPageAccessibleFromAllPages(){
@@ -547,7 +599,124 @@ void SystemTest::testErrorRecoveryWorkflow(){
 }
 
 void SystemTest::test60PercentBallots(){
+    QStackedWidget *stack = interface->findChild<QStackedWidget*>("stackedWidget");
+    QVERIFY(stack != nullptr);
+    MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
+    QVERIFY(mainWindow != nullptr);
 
+    // Test 1: Ballot with exactly 60% ranked (should pass)
+    QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
+    QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
+    
+    ballotInput->setText("test_stv_ballot_60percent.csv");
+    QTest::mouseClick(addButton, Qt::LeftButton);
+    QVERIFY(ballotInput->text().isEmpty());
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+    QSignalSpy spyv(interface, &Interface::finishedVoting);
+
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
+    QCOMPARE(stack->currentIndex(), 2);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QCOMPARE(stack->currentIndex(), 1);
+
+    ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
+    QVERIFY(resultsPage != nullptr);
+    QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
+    QVERIFY(resultsText != nullptr);
+    QVERIFY(!resultsText->toPlainText().isEmpty());
+
+    QSignalSpy spyQuit(resultsPage, &ResultsPage::quit);
+    QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
+    QTest::mouseClick(quitButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spyQuit]() { return spyQuit.count() > 0; }, 1000));
+
+    // Test 2: Ballot with less than 60% ranked (should create error log)
+    interface->goToMainWindow();
+    QCOMPARE(stack->currentIndex(), 0);
+    
+    ballotInput->setText("test_stv_ballot_invalid_59percent.csv");
+    QTest::mouseClick(addButton, Qt::LeftButton);
+    QVERIFY(ballotInput->text().isEmpty());
+
+    QSignalSpy spy2(mainWindow, &MainWindow::beginVotingSignal);
+    QSignalSpy spyv2(interface, &Interface::finishedVoting);
+
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spy2]() { return spy2.count() > 0; }, 1000));
+
+    QCOMPARE(stack->currentIndex(), 2);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spyv2]() { return spyv2.count() > 0; }, 1000));
+    QCOMPARE(stack->currentIndex(), 1);
+
+    // Verify error log file was created
+    QDateTime currentDate = QDateTime::currentDateTime();
+    QString dateStr = currentDate.toString("MMddyyyy");
+    QString expectedLogFileName = QString("STVBallotErrors%1").arg(dateStr);
+    
+    QFile errorLogFile(expectedLogFileName);
+    QVERIFY2(errorLogFile.exists(), 
+             qPrintable(QString("STV error log file not found: %1").arg(expectedLogFileName)));
+    
+    // Verify error log contains ballot information
+    if (errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        QTextStream in(&errorLogFile);
+        QString logContent = in.readAll();
+        errorLogFile.close();
+        
+        QVERIFY(!logContent.isEmpty());
+        QVERIFY(logContent.contains("Ballot") || logContent.contains("ballot"));
+        QVERIFY(logContent.contains("60%") || logContent.contains("ranked"));
+    }
+    
+    // Verify ballot count was adjusted in results
+    QVERIFY(!resultsText->toPlainText().isEmpty());
+    QVERIFY(resultsText->toPlainText().contains("STV"));
+
+    QSignalSpy spyQuit2(resultsPage, &ResultsPage::quit);
+    QTest::mouseClick(quitButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spyQuit2]() { return spyQuit2.count() > 0; }, 1000));
+
+    // Test 3: Mixed valid and invalid ballots
+    interface->goToMainWindow();
+    QCOMPARE(stack->currentIndex(), 0);
+    
+    ballotInput->setText("test_stv_ballot_mixed_validity.csv");
+    QTest::mouseClick(addButton, Qt::LeftButton);
+
+    QSignalSpy spy3(mainWindow, &MainWindow::beginVotingSignal);
+    QSignalSpy spyv3(interface, &Interface::finishedVoting);
+
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spy3]() { return spy3.count() > 0; }, 1000));
+    QVERIFY(QTest::qWaitFor([&spyv3]() { return spyv3.count() > 0; }, 1000));
+
+    // Verify error log lists specific invalid ballots
+    QFile errorLogFile2(expectedLogFileName);
+    if (errorLogFile2.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        QTextStream in(&errorLogFile2);
+        QString logContent = in.readAll();
+        errorLogFile2.close();
+        
+        // Should contain multiple ballot entries
+        int ballotCount = logContent.count("Ballot", Qt::CaseInsensitive);
+        QVERIFY2(ballotCount > 0, "Error log should contain ballot information");
+    }
+
+    QSignalSpy spyQuit3(resultsPage, &ResultsPage::quit);
+    QTest::mouseClick(quitButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spyQuit3]() { return spyQuit3.count() > 0; }, 1000));
 }
 
 QTEST_MAIN(SystemTest)
