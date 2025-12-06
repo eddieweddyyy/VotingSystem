@@ -10,6 +10,9 @@
 #include <QFile>
 #include <QDir>
 #include "../src/MainWindow.h"
+#include "../src/MunicipalVoting.h"
+#include "../src/PluralityVoting.h"
+#include "../src/STVVoting.h"
 
 /**
  * @brief used to test that message box warnings are correct
@@ -274,7 +277,7 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
 
     
     PluralityVoting* votingElection = static_cast<PluralityVoting*> (input->getElection());
-    ASSERT_NE(votingElection, nullptr);
+    QVERIFY(votingElection != nullptr);
     
     qDebug() << "Plurality voting signal correct";
     
@@ -298,7 +301,7 @@ void MainWindowTest::testSTVVotingSignalCorrect()
     
     // Check signal parameters
     STVVoting* votingElection = static_cast<STVVoting*> (input->getElection());
-    ASSERT_NE(votingElection, nullptr);
+    QVERIFY(votingElection != nullptr);
     
     qDebug() << "STV voting signal correct";
     
@@ -321,7 +324,8 @@ void MainWindowTest::testMVVotingSignalCorrect()
     
     // Check signal parameters
     MunicipalVoting* votingElection = static_cast<MunicipalVoting*> (input->getElection());
-    ASSERT_NE(votingElection, nullptr);
+    QVERIFY(votingElection != nullptr);
+    
     
     qDebug() << "MV voting signal correct";
     
