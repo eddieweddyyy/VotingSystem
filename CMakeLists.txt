@@ -102,7 +102,12 @@ target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
 ${Project}/testing/MainWindowTest.cpp
-${Project}/src/MainWindow.cpp)
+${Project}/src/MainWindow.cpp
+${Project}/src/Interface.cpp
+${Project}/src/Input.cpp
+${Project}/src/PluralityVoting.cpp
+${Project}/src/STVVoting.cpp
+${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
