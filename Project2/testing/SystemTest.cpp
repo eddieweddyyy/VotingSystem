@@ -711,14 +711,14 @@ void SystemTest::test60PercentBallots(){
     errorLogFileName = errorLogs.first();
     qDebug() << "Found error log:" << errorLogFileName;
     
-    errorLogFile(errorLogFileName);
+    errorLogFile.setFileName(errorLogFileName);
     QVERIFY2(errorLogFile.exists(), 
              qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
     
     QVERIFY2(errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text),
              "Error log file should be readable");
     
-    in(&errorLogFile);
+    in.setDevice(&errorLogFile);
     logContent = in.readAll();
     errorLogFile.close();
 
