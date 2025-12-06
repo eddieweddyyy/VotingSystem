@@ -626,7 +626,8 @@ void SystemTest::test60PercentBallots(){
 
     // Test 2: Ballot with less than 60% ranked (should create error log)
 
-    oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    QDir dir(".");
+    QStringList oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
     for (const QString &oldLog : oldLogs) {
         QFile::remove(oldLog);
     }
@@ -658,10 +659,10 @@ void SystemTest::test60PercentBallots(){
     QVERIFY2(!errorLogs.isEmpty(), 
              "STV error log file should be created with prefix 'STVBallotErrors'");
     
-    errorLogFileName = errorLogs.first();
+    QString errorLogFileName = errorLogs.first();
     qDebug() << "Found error log:" << errorLogFileName;
     
-    errorLogFile(errorLogFileName);
+    QFile errorLogFile(errorLogFileName);
     QVERIFY2(errorLogFile.exists(), 
              qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
     
@@ -684,8 +685,7 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyQuit2]() { return spyQuit2.count() > 0; }, 1000));
 
     // Test 3: Mixed valid and invalid ballots
-    QDir dir(".");
-    QStringList oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
     for (const QString &oldLog : oldLogs) {
         QFile::remove(oldLog);
     }
@@ -704,14 +704,14 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyv3]() { return spyv3.count() > 0; }, 1000));
 
     // Verify error log lists specific invalid ballots
-    QStringList errorLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    errorLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
     QVERIFY2(!errorLogs.isEmpty(), 
              "STV error log file should be created with prefix 'STVBallotErrors'");
     
-    QString errorLogFileName = errorLogs.first();
+    errorLogFileName = errorLogs.first();
     qDebug() << "Found error log:" << errorLogFileName;
     
-    QFile errorLogFile(errorLogFileName);
+    errorLogFile(errorLogFileName);
     QVERIFY2(errorLogFile.exists(), 
              qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
     
