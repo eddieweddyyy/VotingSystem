@@ -309,6 +309,8 @@ void MainWindowTest::testSTVVotingSignalCorrect()
 
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
+    Input* input = interface->getInput();
+
     // Check signal parameters
     STVVoting* votingElection = static_cast<STVVoting*> (input->getElection());
     QVERIFY(votingElection != nullptr);
@@ -332,6 +334,8 @@ void MainWindowTest::testMVVotingSignalCorrect()
 
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
+    Input* input = interface->getInput();
+
     // Check signal parameters
     MunicipalVoting* votingElection = static_cast<MunicipalVoting*> (input->getElection());
     QVERIFY(votingElection != nullptr);
