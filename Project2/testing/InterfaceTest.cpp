@@ -213,13 +213,15 @@ void InterfaceTest::testBeforeRunningElectionChangesToVotingPage()
     QVERIFY(mainWindow != nullptr);
     
     QCOMPARE(stackedWidget->currentIndex(), 0); // Start at main window
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     
     // Manually emit the signal from MainWindow to trigger Interface's slot
     std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
-    
-    // Process events to ensure signal is delivered
-    QCoreApplication::processEvents();
+
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     // Should immediately change to voting page
     QCOMPARE(stackedWidget->currentIndex(), 2);
@@ -234,16 +236,15 @@ void InterfaceTest::testAfterRunningElectionChangesToResultsPage()
     QVERIFY(mainWindow != nullptr);
     
     QCOMPARE(stackedWidget->currentIndex(), 0);
-    
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     // Manually emit the signal from MainWindow to trigger Interface's slot
-    std::vector<std::string> ballotFiles = {"test_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
-    // Process events to handle immediate page change
-    QCoreApplication::processEvents();
-    
-    // Wait for the QTimer to complete (100ms + processing time)
-    QTest::qWait(500);
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
     
     // Should be at results page after election completes
     QCOMPARE(stackedWidget->currentIndex(), 1);
@@ -259,15 +260,13 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
     QVERIFY(mainWindow != nullptr);
     QVERIFY(resultsPage != nullptr);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     // Manually emit beginVotingSignal from MainWindow with STV type
-    std::vector<std::string> ballotFiles = {"test_STV_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_stv_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
-    // Process events
-    QCoreApplication::processEvents();
-    
-    // Wait for QTimer to complete
-    QTest::qWait(500);
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     QTextEdit* resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);

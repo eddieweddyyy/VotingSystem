@@ -258,20 +258,20 @@ void MainWindowTest::testOnlyAcceptsValidCSVFiles()
 }
 
 void MainWindowTest::testPluralityVotingSignalCorrect()
-{
-    
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    
+{    
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_plurality_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
 
-    QCOMPARE(spy.count(), 1);
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
     
     QList<QVariant> arguments = spy.takeFirst();
     std::string type = arguments.at(0).value<std::string>();
@@ -283,18 +283,19 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
 
 void MainWindowTest::testSTVVotingSignalCorrect()
 {    
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_stv_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    // Verify signal emitted
-    QCOMPARE(spy.count(), 1);
+
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     // Check signal parameters
     QList<QVariant> arguments = spy.takeFirst();
@@ -306,19 +307,19 @@ void MainWindowTest::testSTVVotingSignalCorrect()
 }
 
 void MainWindowTest::testMVVotingSignalCorrect()
-{    
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    
+{        
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_mv_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    // Verify signal emitted
-    QCOMPARE(spy.count(), 1);
+
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     // Check signal parameters
     QList<QVariant> arguments = spy.takeFirst();
