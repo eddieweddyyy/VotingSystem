@@ -6,6 +6,7 @@
 #include "STVVoting.h"
 #include "PluralityVoting.h"
 #include "MunicipalVoting.h"
+#include "STVBallotErrorWriter.h"
 
 #ifndef INPUT_H
 #define INPUT_H

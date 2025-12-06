@@ -33,8 +33,9 @@ void Input::chooseElectionType(std::string type){
 
 void Input::loadBallots(std::vector<std::string> ballotFiles){
     int i = -1;
+    BallotFileReader fileReader = BallotFileReader(ballotFiles[0]);
     for(std::string ballotFile : ballotFiles){
-        BallotFileReader fileReader = BallotFileReader(ballotFile);
+        fileReader.setBallotFileName(ballotFile);
         i = fileReader.read(i);
         std::vector<Ballot*> newBallots = fileReader.getBallots();
         ballots.insert(ballots.end(), newBallots.begin(), newBallots.end());
@@ -42,10 +43,12 @@ void Input::loadBallots(std::vector<std::string> ballotFiles){
             candidates = fileReader.getCandidates();
         }
     }
-    BallotFileReader reader = BallotFileReader(ballotFiles[0]);
-    reader.read(-1);
-    inputSeats(reader.getNumSeats());
-    chooseElectionType(reader.getElectionType());
+    inputSeats(fileReader.getNumSeats());
+    chooseElectionType(fileReader.getElectionType());
+    std::vector<Ballot*> invalidBallots = fileReader.getInvalidBallots();
+
+    STVBallotErrorWriter errorWriter = STVBallotErrorWriter();
+    errorWriter.writeLog(invalidBallots, candidates.size());
 }
 
 void Input::inputSeats(int seatNum){
