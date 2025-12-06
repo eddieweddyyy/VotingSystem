@@ -103,11 +103,21 @@ target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 qt_add_executable(MainWindowTest
 ${Project}/testing/MainWindowTest.cpp
 ${Project}/src/MainWindow.cpp
-${Project}/src/Interface.cpp
-${Project}/src/Input.cpp
-${Project}/src/PluralityVoting.cpp
-${Project}/src/STVVoting.cpp
-${Project}/src/MunicipalVoting.cpp)
+Project2/src/Interface.cpp
+Project2/src/HelpPage.cpp
+Project2/src/MainWindow.cpp
+Project2/src/ResultsPage.cpp
+Project2/src/VotingPage.cpp
+Project2/src/PluralityVoting.cpp
+Project2/src/VotingAlgorithm.cpp
+Project2/src/Candidate.cpp
+Project2/src/Ballot.cpp
+Project2/src/AuditLogWriter.cpp
+Project2/src/STVBallotErrorWriter.cpp
+Project2/src/Input.cpp
+Project2/src/BallotFileReader.cpp
+Project2/src/STVVoting.cpp
+Project2/src/MunicipalVoting.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
