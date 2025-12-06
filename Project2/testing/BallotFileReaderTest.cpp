@@ -153,12 +153,6 @@ TEST_F(BallotFileReaderTest, SimpleSixtyPercentTest) {
     // Get ballots
     std::vector<Ballot*> ballots = bfr->getBallots();
     std::vector<Ballot*> invalidBallots = bfr->getInvalidBallots();
-    // for (Ballot* currb : ballots) {
-    //     std::cout << "Bal: " + currb->getCandidate()->getName() + "\n";
-    // }
-    // for (Ballot* currb : invalidBallots) {
-    //     std::cout << "InvBal: " + currb->getCandidate()->getName() + "\n";
-    // }
 
     // Test the correct number of ballots are recognized as invalid
     ASSERT_EQ(ballots.size(), 1);
