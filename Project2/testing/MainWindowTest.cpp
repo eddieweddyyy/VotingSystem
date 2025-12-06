@@ -133,7 +133,6 @@ private slots:
 private:
     Interface *interface;
     MainWindow *mainWindow;
-    Input *input;
     MessageBoxSpy *boxSpy;
 };
 
@@ -147,9 +146,6 @@ void MainWindowTest::initTestCase()
     
     mainWindow = interface->findChild<MainWindow*>();
     QVERIFY(mainWindow != nullptr);
-    
-    input = interface->getInput();  // Get reference to input
-    QVERIFY(input != nullptr);
 }
 
 void MainWindowTest::cleanupTestCase()
@@ -288,6 +284,7 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
 
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
+    Input* input = interface->getInput();
     
     PluralityVoting* votingElection = static_cast<PluralityVoting*> (input->getElection());
     QVERIFY(votingElection != nullptr);
