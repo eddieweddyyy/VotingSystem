@@ -230,7 +230,7 @@ void InterfaceTest::testBeforeRunningElectionChangesToVotingPage()
 void InterfaceTest::testAfterRunningElectionChangesToResultsPage()
 {
     // Test that when Interface receives beginVotingSignal from MainWindow,
-    // after running election (via QTimer), it changes page to results page
+    // after running election, it changes page to results page
     QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
     MainWindow* mainWindow = qobject_cast<MainWindow*>(stackedWidget->widget(0));
     QVERIFY(mainWindow != nullptr);
@@ -247,6 +247,8 @@ void InterfaceTest::testAfterRunningElectionChangesToResultsPage()
 
     
     // Should be at results page after election completes
+    QCOMPARE(stackedWidget->currentIndex(), 2);
+    QTest::qWait(500);
     QCOMPARE(stackedWidget->currentIndex(), 1);
 }
 

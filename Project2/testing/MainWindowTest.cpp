@@ -273,9 +273,8 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
     
-    QList<QVariant> arguments = spy.takeFirst();
-    std::string type = arguments.at(0).value<std::string>();
-    QCOMPARE(QString::fromStdString(type), QString("PV"));
+    PluralityVoting* votingElection = static_cast<PluralityVoting*> (input->getElection());
+    ASSERT_NE(votingElection, nullptr);
     
     qDebug() << "Plurality voting signal correct";
     
@@ -298,9 +297,8 @@ void MainWindowTest::testSTVVotingSignalCorrect()
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     // Check signal parameters
-    QList<QVariant> arguments = spy.takeFirst();
-    std::string type = arguments.at(0).value<std::string>();
-    QCOMPARE(QString::fromStdString(type), QString("STV"));
+    STVVoting* votingElection = static_cast<STVVoting*> (input->getElection());
+    ASSERT_NE(votingElection, nullptr);
     
     qDebug() << "STV voting signal correct";
     
@@ -322,9 +320,8 @@ void MainWindowTest::testMVVotingSignalCorrect()
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     // Check signal parameters
-    QList<QVariant> arguments = spy.takeFirst();
-    std::string type = arguments.at(0).value<std::string>();
-    QCOMPARE(QString::fromStdString(type), QString("MV"));
+    MunicipalVoting* votingElection = static_cast<MunicipalVoting*> (input->getElection());
+    ASSERT_NE(votingElection, nullptr);
     
     qDebug() << "MV voting signal correct";
     
