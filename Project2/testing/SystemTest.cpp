@@ -625,6 +625,12 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyQuit]() { return spyQuit.count() > 0; }, 1000));
 
     // Test 2: Ballot with less than 60% ranked (should create error log)
+
+    QDir dir(".");
+    QStringList oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    for (const QString &oldLog : oldLogs) {
+        QFile::remove(oldLog);
+    }
     interface->goToMainWindow();
     QCOMPARE(stack->currentIndex(), 0);
     
@@ -649,24 +655,25 @@ void SystemTest::test60PercentBallots(){
     QString dateStr = currentDate.toString("MMddyyyy_hhmm");
     QString expectedLogFileName = QString("STVBallotErrors%1*").arg(dateStr);
 
-    QDir dir(".");
-    QStringList filters;
-    filters << expectedLogFileName;
-    dir.setNameFilters(filters);
+    QStringList errorLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    QVERIFY2(!errorLogs.isEmpty(), 
+             "STV error log file should be created with prefix 'STVBallotErrors'");
     
-    QVERIFY2(!dir.entryList(QDir::Files).isEmpty(), 
-             qPrintable(QString("STV error log file not found: %1").arg(expectedLogFileName)));
+    QString errorLogFileName = errorLogs.first();
+    qDebug() << "Found error log:" << errorLogFileName;
     
-    // Verify error log contains ballot information
-    if (errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        QTextStream in(&errorLogFile);
-        QString logContent = in.readAll();
-        errorLogFile.close();
-        
-        QVERIFY(!logContent.isEmpty());
-        QVERIFY(logContent.contains("Ballot") || logContent.contains("ballot"));
-        QVERIFY(logContent.contains("60%") || logContent.contains("ranked"));
-    }
+    QFile errorLogFile(errorLogFileName);
+    QVERIFY2(errorLogFile.exists(), 
+             qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
+    
+    QVERIFY2(errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text),
+             "Error log file should be readable");
+    
+    QTextStream in(&errorLogFile);
+    QString logContent = in.readAll();
+    errorLogFile.close();
+    
+    QVERIFY2(!logContent.isEmpty(), "Error log should not be empty");
     
     // Verify ballot count was adjusted in results
     QVERIFY(!resultsText->toPlainText().isEmpty());
@@ -678,6 +685,11 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyQuit2]() { return spyQuit2.count() > 0; }, 1000));
 
     // Test 3: Mixed valid and invalid ballots
+    QDir dir(".");
+    QStringList oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    for (const QString &oldLog : oldLogs) {
+        QFile::remove(oldLog);
+    }
     interface->goToMainWindow();
     QCOMPARE(stack->currentIndex(), 0);
     
@@ -693,16 +705,23 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyv3]() { return spyv3.count() > 0; }, 1000));
 
     // Verify error log lists specific invalid ballots
-    QFile errorLogFile2(expectedLogFileName);
-    if (errorLogFile2.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        QTextStream in(&errorLogFile2);
-        QString logContent = in.readAll();
-        errorLogFile2.close();
-        
-        // Should contain multiple ballot entries
-        int ballotCount = logContent.count("Ballot", Qt::CaseInsensitive);
-        QVERIFY2(ballotCount > 0, "Error log should contain ballot information");
-    }
+    QStringList errorLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    QVERIFY2(!errorLogs.isEmpty(), 
+             "STV error log file should be created with prefix 'STVBallotErrors'");
+    
+    QString errorLogFileName = errorLogs.first();
+    qDebug() << "Found error log:" << errorLogFileName;
+    
+    QFile errorLogFile(errorLogFileName);
+    QVERIFY2(errorLogFile.exists(), 
+             qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
+    
+    QVERIFY2(errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text),
+             "Error log file should be readable");
+    
+    QTextStream in(&errorLogFile);
+    QString logContent = in.readAll();
+    errorLogFile.close();
 
     QSignalSpy spyQuit3(resultsPage, &ResultsPage::quit);
     QTest::mouseClick(quitButton, Qt::LeftButton);

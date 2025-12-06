@@ -45,6 +45,7 @@ find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets Test)
 # Add executable
 set(SOURCES
     Project2/src/AuditLogWriter.cpp
+    Project2/src/STVBallotErrorWriter.cpp
     Project2/src/Ballot.cpp
     Project2/src/BallotFileReader.cpp
     Project2/src/Candidate.cpp
@@ -91,6 +92,7 @@ Project2/src/VotingAlgorithm.cpp
 Project2/src/Candidate.cpp
 Project2/src/Ballot.cpp
 Project2/src/AuditLogWriter.cpp
+Project2/src/STVBallotErrorWriter.cpp
 Project2/src/Input.cpp
 Project2/src/BallotFileReader.cpp
 Project2/src/STVVoting.cpp
@@ -125,6 +127,7 @@ Project2/src/VotingAlgorithm.cpp
 Project2/src/Candidate.cpp
 Project2/src/Ballot.cpp
 Project2/src/AuditLogWriter.cpp
+Project2/src/STVBallotErrorWriter.cpp
 Project2/src/Input.cpp
 Project2/src/BallotFileReader.cpp
 Project2/src/STVVoting.cpp
@@ -148,6 +151,7 @@ add_library(Election
   Project2/src/Candidate.cpp
   Project2/src/Ballot.cpp
   Project2/src/AuditLogWriter.cpp
+  Project2/src/STVBallotErrorWriter.cpp
   Project2/src/Input.cpp
   Project2/src/BallotFileReader.cpp
   Project2/src/STVVoting.cpp
@@ -160,6 +164,7 @@ Project2/testing/BallotTest.cpp
 Project2/testing/BallotFileReaderTest.cpp
 Project2/testing/STVVotingTest.cpp
 Project2/testing/AuditLogWriterTest.cpp
+Project2/testing/STVBallotErrorWriterTest.cpp
 Project2/testing/InputTest.cpp
 Project2/testing/PluralityVotingTest.cpp
 Project2/testing/MunicipalVotingTest.cpp
