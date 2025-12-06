@@ -13,6 +13,8 @@
 #include "../src/MunicipalVoting.h"
 #include "../src/PluralityVoting.h"
 #include "../src/STVVoting.h"
+#include "../src/Interface.h"
+#include "../src/Input.h"
 
 /**
  * @brief used to test that message box warnings are correct
@@ -129,7 +131,9 @@ private slots:
     void testRemoveBallot();
 
 private:
+    Interface *interface;
     MainWindow *mainWindow;
+    Input *input;
     MessageBoxSpy *boxSpy;
 };
 
@@ -137,6 +141,15 @@ void MainWindowTest::initTestCase()
 {
     qDebug() << "=== Starting MainWindow Tests ===";
     qDebug() << "Current directory:" << QDir::currentPath();
+
+    interface = new Interface();
+    interface->show();
+    
+    mainWindow = interface->findChild<MainWindow*>();
+    QVERIFY(mainWindow != nullptr);
+    
+    input = interface->getInput();  // Get reference to input
+    QVERIFY(input != nullptr);
 }
 
 void MainWindowTest::cleanupTestCase()

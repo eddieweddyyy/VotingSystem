@@ -81,6 +81,10 @@ public slots:
      * @brief Return to the page that was open before opening the help page
      */
     void returnFromHelpPage();
+    /**
+     * @brief Get Input class for testing
+     */
+    Input* getInput();
 
 private:
     /**

@@ -88,3 +88,7 @@ void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEn
 void Interface::returnFromHelpPage(){
     ui->stackedWidget->setCurrentIndex(lastPage);
 }
+
+Input* Interface::getInput(){
+    return input;
+}
