@@ -244,10 +244,24 @@ CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s
 
+CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
+CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o: /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp
+CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o -c /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp
+
+CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp > CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+
+CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp -o CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+
 CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
 CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o: /home/emily/repo-Team5/Project2/src/Input.cpp
 CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o -c /home/emily/repo-Team5/Project2/src/Input.cpp
 
 CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.i: cmake_force
@@ -261,7 +275,7 @@ CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.s: cmake_force
 CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
 CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o: /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
 CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o -c /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
 
 CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.i: cmake_force
@@ -275,7 +289,7 @@ CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.s: cmake_force
 CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
 CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o: /home/emily/repo-Team5/Project2/src/STVVoting.cpp
 CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/STVVoting.cpp
 
 CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.i: cmake_force
@@ -289,7 +303,7 @@ CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.s: cmake_force
 CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o: CMakeFiles/InterfaceTest.dir/flags.make
 CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o: /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
 CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o: CMakeFiles/InterfaceTest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o -MF CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o.d -o CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o -c /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
 
 CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.i: cmake_force
@@ -314,6 +328,7 @@ InterfaceTest_OBJECTS = \
 "CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o" \
 "CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o" \
 "CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o" \
+"CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o" \
 "CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o" \
 "CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o" \
 "CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o" \
@@ -334,6 +349,7 @@ InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o
+InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o
 InterfaceTest: CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o
@@ -346,7 +362,7 @@ InterfaceTest: /usr/lib/x86_64-linux-gnu/libGLX.so
 InterfaceTest: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 InterfaceTest: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 InterfaceTest: CMakeFiles/InterfaceTest.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX executable InterfaceTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking CXX executable InterfaceTest"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/InterfaceTest.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

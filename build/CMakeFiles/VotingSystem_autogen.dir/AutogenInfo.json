@@ -574,6 +574,12 @@
 			null
 		],
 		[
+			"/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h",
+			"MU",
+			"HY3EVO4IVP/moc_STVBallotErrorWriter.cpp",
+			null
+		],
+		[
 			"/home/emily/repo-Team5/Project2/src/STVVoting.h",
 			"MU",
 			"HY3EVO4IVP/moc_STVVoting.cpp",
@@ -676,6 +682,11 @@
 		[ "/home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp", "MU", null ],
 		[ "/home/emily/repo-Team5/Project2/src/PluralityVoting.cpp", "MU", null ],
 		[ "/home/emily/repo-Team5/Project2/src/ResultsPage.cpp", "MU", null ],
+		[
+			"/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp",
+			"MU",
+			null
+		],
 		[ "/home/emily/repo-Team5/Project2/src/STVVoting.cpp", "MU", null ],
 		[ "/home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp", "MU", null ],
 		[ "/home/emily/repo-Team5/Project2/src/VotingPage.cpp", "MU", null ],

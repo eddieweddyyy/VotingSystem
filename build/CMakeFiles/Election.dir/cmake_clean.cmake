@@ -18,6 +18,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.o.d"
   "CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.o"
   "CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.o.d"
+  "CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.o"
+  "CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.o.d"
   "CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.o"
   "CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.o.d"
   "CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.o"

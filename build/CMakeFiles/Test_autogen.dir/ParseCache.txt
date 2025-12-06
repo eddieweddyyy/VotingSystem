@@ -5,5 +5,6 @@
 /home/emily/repo-Team5/Project2/testing/InputTest.cpp
 /home/emily/repo-Team5/Project2/testing/CandidateTest.cpp
 /home/emily/repo-Team5/Project2/testing/BallotTest.cpp
+/home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp
 /home/emily/repo-Team5/Project2/testing/BallotFileReaderTest.cpp
 /home/emily/repo-Team5/Project2/testing/AuditLogWriterTest.cpp

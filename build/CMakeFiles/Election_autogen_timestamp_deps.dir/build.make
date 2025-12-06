@@ -66,8 +66,8 @@ include CMakeFiles/Election_autogen_timestamp_deps.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/Election_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/Election_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 CMakeFiles/Election_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+CMakeFiles/Election_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 
 Election_autogen_timestamp_deps: CMakeFiles/Election_autogen_timestamp_deps
 Election_autogen_timestamp_deps: CMakeFiles/Election_autogen_timestamp_deps.dir/build.make

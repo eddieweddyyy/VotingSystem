@@ -1134,6 +1134,39 @@ Project2/src/ResultsPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.s
 .PHONY : Project2/src/ResultsPage.cpp.s
 
+Project2/src/STVBallotErrorWriter.o: Project2/src/STVBallotErrorWriter.cpp.o
+.PHONY : Project2/src/STVBallotErrorWriter.o
+
+# target to build an object file
+Project2/src/STVBallotErrorWriter.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.o
+.PHONY : Project2/src/STVBallotErrorWriter.cpp.o
+
+Project2/src/STVBallotErrorWriter.i: Project2/src/STVBallotErrorWriter.cpp.i
+.PHONY : Project2/src/STVBallotErrorWriter.i
+
+# target to preprocess a source file
+Project2/src/STVBallotErrorWriter.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.i
+.PHONY : Project2/src/STVBallotErrorWriter.cpp.i
+
+Project2/src/STVBallotErrorWriter.s: Project2/src/STVBallotErrorWriter.cpp.s
+.PHONY : Project2/src/STVBallotErrorWriter.s
+
+# target to generate assembly for a file
+Project2/src/STVBallotErrorWriter.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.s
+.PHONY : Project2/src/STVBallotErrorWriter.cpp.s
+
 Project2/src/STVVoting.o: Project2/src/STVVoting.cpp.o
 .PHONY : Project2/src/STVVoting.o
 
@@ -1521,6 +1554,30 @@ Project2/testing/ResultsPageTest.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/testing/ResultsPageTest.cpp.s
 .PHONY : Project2/testing/ResultsPageTest.cpp.s
 
+Project2/testing/STVBallotErrorWriterTest.o: Project2/testing/STVBallotErrorWriterTest.cpp.o
+.PHONY : Project2/testing/STVBallotErrorWriterTest.o
+
+# target to build an object file
+Project2/testing/STVBallotErrorWriterTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o
+.PHONY : Project2/testing/STVBallotErrorWriterTest.cpp.o
+
+Project2/testing/STVBallotErrorWriterTest.i: Project2/testing/STVBallotErrorWriterTest.cpp.i
+.PHONY : Project2/testing/STVBallotErrorWriterTest.i
+
+# target to preprocess a source file
+Project2/testing/STVBallotErrorWriterTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i
+.PHONY : Project2/testing/STVBallotErrorWriterTest.cpp.i
+
+Project2/testing/STVBallotErrorWriterTest.s: Project2/testing/STVBallotErrorWriterTest.cpp.s
+.PHONY : Project2/testing/STVBallotErrorWriterTest.s
+
+# target to generate assembly for a file
+Project2/testing/STVBallotErrorWriterTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s
+.PHONY : Project2/testing/STVBallotErrorWriterTest.cpp.s
+
 Project2/testing/STVVotingTest.o: Project2/testing/STVVotingTest.cpp.o
 .PHONY : Project2/testing/STVVotingTest.o
 
@@ -1810,6 +1867,9 @@ help:
 	@echo "... Project2/src/ResultsPage.o"
 	@echo "... Project2/src/ResultsPage.i"
 	@echo "... Project2/src/ResultsPage.s"
+	@echo "... Project2/src/STVBallotErrorWriter.o"
+	@echo "... Project2/src/STVBallotErrorWriter.i"
+	@echo "... Project2/src/STVBallotErrorWriter.s"
 	@echo "... Project2/src/STVVoting.o"
 	@echo "... Project2/src/STVVoting.i"
 	@echo "... Project2/src/STVVoting.s"
@@ -1855,6 +1915,9 @@ help:
 	@echo "... Project2/testing/ResultsPageTest.o"
 	@echo "... Project2/testing/ResultsPageTest.i"
 	@echo "... Project2/testing/ResultsPageTest.s"
+	@echo "... Project2/testing/STVBallotErrorWriterTest.o"
+	@echo "... Project2/testing/STVBallotErrorWriterTest.i"
+	@echo "... Project2/testing/STVBallotErrorWriterTest.s"
 	@echo "... Project2/testing/STVVotingTest.o"
 	@echo "... Project2/testing/STVVotingTest.i"
 	@echo "... Project2/testing/STVVotingTest.s"

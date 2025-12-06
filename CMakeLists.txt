@@ -22,7 +22,7 @@
 
 # Force Qt lookup inside the repo only
 # Use the Qt built inside the repo
-set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}\\Lib\\qt_linux\\qt_install")
+set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}/Lib/qt_linux/qt_install")
 set(Project Project2)
 
 # Prevent fallback to system Qt
@@ -176,7 +176,7 @@ target_include_directories(Election
 
 qt_add_executable(Test
 ${CMAKE_SOURCE_DIR}/${TESTING}
-${CMAKE_SOURCE_DIR}/${Election}
+${CMAKE_SOURCE_DIR}/${ELECTION}
 )
 
 target_link_libraries(

@@ -292,6 +292,7 @@ Test_autogen/timestamp: \
 	/home/emily/repo-Team5/Project2/testing/InputTest.cpp \
 	/home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp \
 	/home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp \
+	/home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp \
 	/home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp \
 	/home/emily/repo-Team5/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
 	/home/emily/repo-Team5/build/CMakeFiles/3.28.3/CMakeSystem.cmake \

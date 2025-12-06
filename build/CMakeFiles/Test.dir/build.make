@@ -160,10 +160,24 @@ CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/AuditLogWriterTest.cpp -o CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s
 
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o: /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp
+
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp > CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i
+
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp -o CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s
+
 CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: CMakeFiles/Test.dir/flags.make
 CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: /home/emily/repo-Team5/Project2/testing/InputTest.cpp
 CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/InputTest.cpp
 
 CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.i: cmake_force
@@ -177,7 +191,7 @@ CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.s: cmake_force
 CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
 CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o: /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp
 CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp
 
 CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.i: cmake_force
@@ -191,7 +205,7 @@ CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.s: cmake_force
 CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
 CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o: /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp
 CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp
 
 CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.i: cmake_force
@@ -210,6 +224,7 @@ Test_OBJECTS = \
 "CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o" \
 "CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o" \
 "CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o" \
 "CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o" \
 "CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o" \
 "CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o"
@@ -223,6 +238,7 @@ Test: CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o
 Test: CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o
 Test: CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o
 Test: CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o
 Test: CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o
 Test: CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o
 Test: CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o
@@ -232,7 +248,7 @@ Test: libElection.a
 Test: lib/libgtest_main.a
 Test: lib/libgtest.a
 Test: CMakeFiles/Test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable Test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable Test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Test.dir/link.txt --verbose=$(VERBOSE)
 	/usr/bin/cmake -D TEST_TARGET=Test -D TEST_EXECUTABLE=/home/emily/repo-Team5/build/Test -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/home/emily/repo-Team5/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=Test_TESTS -D CTEST_FILE=/home/emily/repo-Team5/build/Test[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake-3.28/Modules/GoogleTestAddTests.cmake
 

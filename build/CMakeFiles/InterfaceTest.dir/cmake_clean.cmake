@@ -26,6 +26,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o.d"
   "CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o"
   "CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o.d"
+  "CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o"
+  "CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o.d"
   "CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o"
   "CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o.d"
   "CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o"
