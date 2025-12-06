@@ -647,7 +647,7 @@ void SystemTest::test60PercentBallots(){
     // Verify error log file was created
     QDateTime currentDate = QDateTime::currentDateTime();
     QString dateStr = currentDate.toString("MMddyyyy_hhmm");
-    QString expectedLogFileName = QString("STVBallotErrors%1").arg(dateStr);
+    QString expectedLogFileName = QString("STVBallotErrors%1*").arg(dateStr);
     
     QFile errorLogFile(expectedLogFileName);
     QVERIFY2(errorLogFile.exists(), 

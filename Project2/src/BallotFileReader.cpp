@@ -25,32 +25,18 @@ int BallotFileReader::getNumSeats() {
     return numSeats;
 }
 
-std::string cleanLine(std::string line) {
-    // Remove ALL types of whitespace from end, including \r\n
-    while (!line.empty() && (line.back() == '\r' || line.back() == '\n' || 
-           line.back() == ' ' || line.back() == '\t')) {
-        line.pop_back();
-    }
-    return line;
-}
-
 int BallotFileReader::read(int ballotId) {
     std::ifstream ballotFile(ballotFileName);
     std::string line;
 
     // 1. Read election type
     getline(ballotFile, line);
-    line = cleanLine(line);
     this->electionType = line;
 
     // 2. Read number of seats
     getline(ballotFile, line);
-    line = cleanLine(line);
-    try {
-        this->numSeats = stoi(line);
-    } catch (const std::invalid_argument& e) {
-        throw std::invalid_argument("Invalid number format: '" + line + "'");
-    }
+    this->numSeats = stoi(line);
+    
     
 
     // 3. Read candidates
