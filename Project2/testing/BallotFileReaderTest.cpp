@@ -113,6 +113,36 @@ TEST_F(BallotFileReaderTest, RightBallotsRead) {
     ASSERT_EQ(ballots[0]->getCandidate()->getName(), "Mai");
 }
 
+TEST_F(BallotFileReaderTest, CorrectBallotCandidatesOrder) {
+    // Get ballots from test.csv
+    BallotFileReader* bfr = new BallotFileReader("bfr_correct_order_test.csv");
+    bfr->read(0);
+    std::vector<Ballot*> ballots = bfr->getBallots();
+    // First ballot candidate names: C, B, A
+    ASSERT_EQ(ballots[0]->popCandidate()->getName(), "C");
+    ASSERT_EQ(ballots[0]->popCandidate()->getName(), "B");
+    ASSERT_EQ(ballots[0]->popCandidate()->getName(), "A");
+    ASSERT_EQ(ballots[0]->popCandidate(), nullptr);
+}
+
+TEST_F(BallotFileReaderTest, SimpleSixtyPercentTest) {
+    // Create bfr with real file.
+    BallotFileReader* bfr = new BallotFileReader("stv_sixtypercent_test_2.csv");
+    // Read file.
+    bfr->read(0);
+    // Get ballots
+    std::vector<Ballot*> ballots = bfr->getBallots();
+    std::vector<Ballot*> invalidBallots = bfr->getInvalidBallots();
+
+    // Test the correct number of ballots are recognized as invalid
+    ASSERT_EQ(ballots.size(), 1);
+    ASSERT_EQ(invalidBallots.size(), 1);
+
+    // Test we got the right first ballot candidate.
+    ASSERT_EQ(ballots[0]->getCandidate()->getName(), "Shana");
+    ASSERT_EQ(invalidBallots[0]->getCandidate()->getName(), "Shana");
+}
+
 // Main for individual file testing
 // g++ BallotFileReaderTest.cpp ../src/Ballot.cpp ../src/Candidate.cpp ../src/BallotFileReader.cpp -lgtest -g -o bfr; ./bfr; rm bfr
 int main(int argc, char **argv) {
