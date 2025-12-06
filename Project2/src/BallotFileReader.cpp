@@ -35,7 +35,14 @@ int BallotFileReader::read(int ballotId) {
 
     // 2. Read number of seats
     getline(ballotFile, line);
-    this->numSeats = stoi(line);
+    line.erase(0, line.find_first_not_of(" \t\n\r"));
+    line.erase(line.find_last_not_of(" \t\n\r") + 1);
+    try {
+        this->numSeats = stoi(line);
+    } catch (const std::invalid_argument& e) {
+        throw std::invalid_argument("Invalid number format: '" + line + "'");
+    }
+    
 
     // 3. Read candidates
     getline(ballotFile, line);
