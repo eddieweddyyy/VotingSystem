@@ -648,9 +648,13 @@ void SystemTest::test60PercentBallots(){
     QDateTime currentDate = QDateTime::currentDateTime();
     QString dateStr = currentDate.toString("MMddyyyy_hhmm");
     QString expectedLogFileName = QString("STVBallotErrors%1*").arg(dateStr);
+
+    QDir dir(".");
+    QStringList filters;
+    filters << expectedLogFileName;
+    dir.setNameFilters(filters);
     
-    QFile errorLogFile(expectedLogFileName);
-    QVERIFY2(errorLogFile.exists(), 
+    QVERIFY2(!dir.entryList(QDir::Files).isEmpty(), 
              qPrintable(QString("STV error log file not found: %1").arg(expectedLogFileName)));
     
     // Verify error log contains ballot information
