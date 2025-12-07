@@ -5,19 +5,7 @@ Input::Input(){
     candidates = {};
 }
 
-Input::~Input(){
-    if (election != nullptr) {
-        delete election;
-        election = nullptr;
-    }
-}
-
 void Input::chooseElectionType(std::string type){
-
-    if (election != nullptr) {
-        delete election;
-        election = nullptr;
-    }
 
     if (type.rfind("STV", 0) == 0){
         int numCandidates = candidates.size();
