@@ -174,6 +174,14 @@ void SystemTest::testCompleteVotingWorkflowPlurality()
 
 void SystemTest::testCompleteVotingWorkflowSTV()
 {
+
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
+
     QStackedWidget *stack = interface->findChild<QStackedWidget*>("stackedWidget");
     QVERIFY(stack != nullptr);
     MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
@@ -215,12 +223,27 @@ void SystemTest::testCompleteVotingWorkflowSTV()
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
-    //TODO: Add check that file was written for this stv
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 }
 
 
 void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
 {
+
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
 
     QStackedWidget *stack = interface->findChild<QStackedWidget*>("stackedWidget");
     QVERIFY(stack != nullptr);
@@ -266,7 +289,15 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
-    //TODO: Add check that file was written for this stv
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 }
 
 void SystemTest::testCompleteVotingWorkflowMV(){
@@ -351,7 +382,7 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     // Test 2: Start voting
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
-    ballotInput->setText("test_stv_ballot.csv");
+    ballotInput->setText("test_plurality_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
 
     QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
@@ -469,9 +500,17 @@ void SystemTest::testMultipleVotingRounds(){
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
 
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
+
     QCOMPARE(stack->currentIndex(), 0);
 
     QVERIFY(ballotInput->text().isEmpty());
+    
     ballotInput->setText("test_stv_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     QSignalSpy spy2(mainWindow, &MainWindow::beginVotingSignal);
@@ -487,6 +526,16 @@ void SystemTest::testMultipleVotingRounds(){
 
     QVERIFY(!resultsText->toPlainText().isEmpty());
     QVERIFY(resultsText->toPlainText().contains("STV"));
+
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 
     
     QSignalSpy spy3(resultsPage, &ResultsPage::quit);

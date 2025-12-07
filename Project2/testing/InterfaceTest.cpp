@@ -257,6 +257,12 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
 {
     // Test that when Interface receives beginVotingSignal with "STV",
     // the results page receives correct string value for STV voting
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
     QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
     MainWindow* mainWindow = qobject_cast<MainWindow*>(stackedWidget->widget(0));
     ResultsPage* resultsPage = qobject_cast<ResultsPage*>(stackedWidget->widget(1));
@@ -278,6 +284,16 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
     QTextEdit* resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);
     QVERIFY(!resultsText->toPlainText().isEmpty());
+
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 }
 
 void InterfaceTest::testResultsPageReceivesPluralityResults()
