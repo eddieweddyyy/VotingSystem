@@ -54,6 +54,8 @@ protected:
     std::vector<Candidate*> candidates;
     std::vector<Ballot*> invalidBallots;
     std::vector<std::string> createdFiles;
+    static std::set<std::string> preExistingFiles;
+
 
     // helper function to create candidates
 
@@ -120,7 +122,8 @@ protected:
     }
 };
 
-static std::set<std::string> preExistingFiles;
+std::set<std::string> STVBallotErrorWriterTest::preExistingFiles;
+
 
 
 /**
