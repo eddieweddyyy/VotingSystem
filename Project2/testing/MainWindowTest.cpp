@@ -366,7 +366,7 @@ void MainWindowTest::testEnableShuffleChangesSignal()
     QCoreApplication::processEvents();
     QCOMPARE(spy.count(), 1);
     QList<QVariant> arguments = spy.takeFirst();
-    bool shuffleEnabled = arguments.at(3).toBool();
+    bool shuffleEnabled = arguments.at(1).toBool();
     QCOMPARE(shuffleEnabled, true);
     
     qDebug() << "Enable shuffle changes signal to true";
@@ -389,7 +389,7 @@ void MainWindowTest::testDisableShuffleChangesSignal()
     QCoreApplication::processEvents();
     QCOMPARE(spy.count(), 1);
     QList<QVariant> arguments = spy.takeFirst();
-    bool shuffleEnabled = arguments.at(3).toBool();
+    bool shuffleEnabled = arguments.at(1).toBool();
     QCOMPARE(shuffleEnabled, false);
     
     qDebug() << "Disable shuffle changes signal to false";

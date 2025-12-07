@@ -76,11 +76,20 @@ void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEn
             voting->disableShuffle();
         }
     }
+
+    QPointer<ResultsPage> safeResultsPage = resultsPage;
+
     QTimer::singleShot(100, this, [this]() {
+
+         if (!safeResultsPage) {
+            qWarning() << "ResultsPage was deleted before timer fired";
+            return;
+        }
+
         input->runElection();
         emit finishedVoting();
         std::string results = input->displayResults();
-        resultsPage->setResults(results);
+        safeResultsPage->setResults(results);
         goToResultsPage();
     });
 }
