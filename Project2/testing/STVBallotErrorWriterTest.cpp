@@ -12,20 +12,15 @@
 
 class STVBallotErrorWriterTest : public ::testing::Test {
 public:
-
-    // Class-level setup (runs once for all tests)
-    static void SetUpTestSuite() {
-        // Record all existing STVBallotErrors files before tests run
+    void SetUp() override {
+        // code here will execute just before the test ensues 
+        writer = new STVBallotErrorWriter();
         for (const auto& entry : std::filesystem::directory_iterator(".")) {
             std::string filename = entry.path().filename().string();
             if (filename.find("STVBallotErrors") == 0 && filename.find(".txt") != std::string::npos) {
                 preExistingFiles.insert(filename);
             }
         }
-    }
-    void SetUp() override {
-        // code here will execute just before the test ensues 
-        writer = new STVBallotErrorWriter();
     }
     void TearDown() override {
         for (auto* candidate : candidates) {
