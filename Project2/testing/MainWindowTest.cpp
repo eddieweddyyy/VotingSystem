@@ -483,7 +483,7 @@ void MainWindowTest::testSignalContainsCorrectBallotFiles()
     QCoreApplication::processEvents();
     QCOMPARE(spy.count(), 1);
     QList<QVariant> arguments = spy.takeFirst();
-    std::vector<std::string> ballotFiles = arguments.at(2).value<std::vector<std::string>>();
+    std::vector<std::string> ballotFiles = arguments.at(0).value<std::vector<std::string>>();
     
     QCOMPARE(ballotFiles.size(), 1);
     QCOMPARE(QString::fromStdString(ballotFiles[0]), QString("test_plurality_ballot.csv"));
@@ -508,7 +508,7 @@ void MainWindowTest::testSignalContainsMultipleBallotFiles()
     QCoreApplication::processEvents();
     QCOMPARE(spy.count(), 1);
     QList<QVariant> arguments = spy.takeFirst();
-    std::vector<std::string> ballotFiles = arguments.at(2).value<std::vector<std::string>>();
+    std::vector<std::string> ballotFiles = arguments.at(0).value<std::vector<std::string>>();
     
     QCOMPARE(ballotFiles.size(), 2);
     QCOMPARE(QString::fromStdString(ballotFiles[0]), QString("test_plurality_ballot.csv"));
