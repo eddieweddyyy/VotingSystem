@@ -164,7 +164,7 @@ void MainWindowTest::testCannotInput0Seats(){
 
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
-    ballotInput->setText("test_plurality_ballot_0seats.csv");
+    ballotInput->setText("test_plurality_ballot_seat0.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     QCoreApplication::processEvents();
 
