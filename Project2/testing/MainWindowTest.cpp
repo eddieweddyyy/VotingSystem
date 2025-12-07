@@ -286,6 +286,7 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
     
     Input* input = interface->getInput();
     QCoreApplication::processEvents();
+    QTest::qWait(500);
         
     PluralityVoting* votingElection = static_cast<PluralityVoting*> (input->getElection());
     QVERIFY(votingElection != nullptr);
@@ -312,6 +313,7 @@ void MainWindowTest::testSTVVotingSignalCorrect()
     
     Input* input = interface->getInput();
     QCoreApplication::processEvents();
+    QTest::qWait(500);
 
     // Check signal parameters
     STVVoting* votingElection = static_cast<STVVoting*> (input->getElection());
@@ -338,6 +340,7 @@ void MainWindowTest::testMVVotingSignalCorrect()
     
     Input* input = interface->getInput();
     QCoreApplication::processEvents();
+    QTest::qWait(500);
 
     // Check signal parameters
     MunicipalVoting* votingElection = static_cast<MunicipalVoting*> (input->getElection());
@@ -438,6 +441,7 @@ void MainWindowTest::testSignalContainsCorrectSeats()
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
+    QTest::qWait(500);
 
     Input* input = interface->getInput();
     int seats = input->getSeats();
