@@ -594,6 +594,15 @@ void SystemTest::test60PercentBallots(){
     // Test 1: Ballot with exactly 60% ranked (should pass)
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
+
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
+    
+    QStringList createdLogs;
     
     ballotInput->setText("test_stv_ballot_60percent.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
@@ -625,12 +634,6 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyQuit]() { return spyQuit.count() > 0; }, 1000));
 
     // Test 2: Ballot with less than 60% ranked (should create error log)
-
-    QDir dir(".");
-    QStringList oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
-    for (const QString &oldLog : oldLogs) {
-        QFile::remove(oldLog);
-    }
     interface->goToMainWindow();
     QCOMPARE(stack->currentIndex(), 0);
     
@@ -650,21 +653,23 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyv2]() { return spyv2.count() > 0; }, 1000));
     QCOMPARE(stack->currentIndex(), 1);
 
-    // Verify error log file was created
-    QDateTime currentDate = QDateTime::currentDateTime();
-    QString dateStr = currentDate.toString("MMddyyyy_hhmm");
-    QString expectedLogFileName = QString("STVBallotErrors%1*").arg(dateStr);
-
-    QStringList errorLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
-    QVERIFY2(!errorLogs.isEmpty(), 
+    QStringList currentLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    QString newLogFile;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)) {
+            newLogFile = log;
+            createdLogs.append(log);
+            break;
+        }
+    }
+    QVERIFY2(!newLogFile.isEmpty(), 
              "STV error log file should be created with prefix 'STVBallotErrors'");
     
-    QString errorLogFileName = errorLogs.first();
-    qDebug() << "Found error log:" << errorLogFileName;
+    qDebug() << "Found error log:" << newLogFile;
     
-    QFile errorLogFile(errorLogFileName);
+    QFile errorLogFile(newLogFile);
     QVERIFY2(errorLogFile.exists(), 
-             qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
+             qPrintable(QString("Error log file should exist: %1").arg(newLogFile)));
     
     QVERIFY2(errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text),
              "Error log file should be readable");
@@ -685,10 +690,6 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyQuit2]() { return spyQuit2.count() > 0; }, 1000));
 
     // Test 3: Mixed valid and invalid ballots
-    oldLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
-    for (const QString &oldLog : oldLogs) {
-        QFile::remove(oldLog);
-    }
     interface->goToMainWindow();
     QCOMPARE(stack->currentIndex(), 0);
     
@@ -704,16 +705,20 @@ void SystemTest::test60PercentBallots(){
     QVERIFY(QTest::qWaitFor([&spyv3]() { return spyv3.count() > 0; }, 1000));
 
     // Verify error log lists specific invalid ballots
-    errorLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
-    QVERIFY2(!errorLogs.isEmpty(), 
-             "STV error log file should be created with prefix 'STVBallotErrors'");
+    currentLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log) && !createdLogs.contains(log)) {
+            newLogFile = log;
+            createdLogs.append(log);
+            break;
+        }
+    }
     
-    errorLogFileName = errorLogs.first();
-    qDebug() << "Found error log:" << errorLogFileName;
+    qDebug() << "Found error log:" << newLogFile;
     
-    errorLogFile.setFileName(errorLogFileName);
+    errorLogFile.setFileName(newLogFile);
     QVERIFY2(errorLogFile.exists(), 
-             qPrintable(QString("Error log file should exist: %1").arg(errorLogFileName)));
+             qPrintable(QString("Error log file should exist: %1").arg(newLogFile)));
     
     QVERIFY2(errorLogFile.open(QIODevice::ReadOnly | QIODevice::Text),
              "Error log file should be readable");
@@ -726,6 +731,11 @@ void SystemTest::test60PercentBallots(){
     QTest::mouseClick(quitButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyQuit3]() { return spyQuit3.count() > 0; }, 1000));
+
+    for (const QString &logFile : createdLogs) {
+        QFile::remove(logFile);
+        qDebug() << "Cleaned up test file:" << logFile;
+    }
 }
 
 QTEST_MAIN(SystemTest)
