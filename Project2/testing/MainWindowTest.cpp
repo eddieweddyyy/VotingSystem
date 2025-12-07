@@ -168,49 +168,72 @@ void MainWindowTest::init()
 }
 
 void MainWindowTest::cleanup()
-{
+{    
+    // 1. Stop any running timers/async operations
     QCoreApplication::processEvents();
-    QTest::qWait(50);
+    QTest::qWait(100);
     
-    // Clean up election resources BEFORE clearing UI
+    // 2. Delete MessageBoxSpy first (removes event filter)
+    if (boxSpy) {
+        delete boxSpy;
+        boxSpy = nullptr;
+    }
+    
+    // 3. Clear Input/Election state BEFORE UI cleanup
     if (interface) {
         Input* input = interface->getInput();
         if (input) {
-            // Allow election to complete fully
+            // Wait for any pending election operations to complete
             QTest::qWait(200);
             QCoreApplication::processEvents();
             
-            // If Input has a method to reset/clear the election, call it here
-            // input->reset(); // or similar
+            // If Input has a reset/clear method, call it:
+            // input->clear();
+            // input->resetElection();
         }
     }
     
-    // Clear UI elements
+    // 4. Clear UI elements
     if (mainWindow) {
         QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
         if (ballotInput) {
             ballotInput->clear();
+            QCoreApplication::processEvents();
         }
         
         QListView *ballotList = mainWindow->findChild<QListView*>("ballotFileList");
         if (ballotList) {
             QStringListModel *model = qobject_cast<QStringListModel*>(ballotList->model());
-            if (model) {
-                model->setStringList({});
+            if (model && model->rowCount() > 0) {
+                // Clear one item at a time to avoid issues
+                while (model->rowCount() > 0) {
+                    model->removeRow(0);
+                    QCoreApplication::processEvents();
+                }
             }
+        }
+        
+        // Reset any checkboxes or other state
+        QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
+        if (shuffleCheck) {
+            shuffleCheck->setChecked(false);
         }
     }
     
-    // Return to main window
+    // 5. Return to main window
     if (interface) {
         interface->goToMainWindow();
         QCoreApplication::processEvents();
-        QTest::qWait(100);  // Extra wait for page transition
+        QTest::qWait(150);
     }
     
-    // Delete MessageBoxSpy last
-    delete boxSpy;
-    boxSpy = nullptr;
+    // 6. Final event processing
+    for (int i = 0; i < 10; i++) {
+        QCoreApplication::processEvents();
+        QTest::qWait(10);
+    }
+    
+    qDebug() << "=== Cleanup complete ===";
 }
 
 void MainWindowTest::testCannotInput0Seats(){
