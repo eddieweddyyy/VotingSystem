@@ -147,6 +147,11 @@ void MainWindowTest::initTestCase()
 void MainWindowTest::cleanupTestCase()
 {
     qDebug() << "=== Finished MainWindow Tests ===";
+    if (interface) {
+        delete interface;
+        interface = nullptr;
+    }
+    mainWindow = nullptr;
 }
 
 void MainWindowTest::init()
