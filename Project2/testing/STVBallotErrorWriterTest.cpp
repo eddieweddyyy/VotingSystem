@@ -12,6 +12,17 @@
 
 class STVBallotErrorWriterTest : public ::testing::Test {
 public:
+
+    // Class-level setup (runs once for all tests)
+    static void SetUpTestSuite() {
+        // Record all existing STVBallotErrors files before tests run
+        for (const auto& entry : std::filesystem::directory_iterator(".")) {
+            std::string filename = entry.path().filename().string();
+            if (filename.find("STVBallotErrors") == 0 && filename.find(".txt") != std::string::npos) {
+                preExistingFiles.insert(filename);
+            }
+        }
+    }
     void SetUp() override {
         // code here will execute just before the test ensues 
         writer = new STVBallotErrorWriter();
@@ -30,7 +41,8 @@ public:
         delete writer;
 
         for (const auto& filename : createdFiles) {
-            if (std::filesystem::exists(filename)) {
+            if (std::filesystem::exists(filename) && 
+                preExistingFiles.find(filename) == preExistingFiles.end()) {
                 std::filesystem::remove(filename);
             }
         }
@@ -42,6 +54,7 @@ protected:
     std::vector<Candidate*> candidates;
     std::vector<Ballot*> invalidBallots;
     std::vector<std::string> createdFiles;
+    static std::set<std::string> preExistingFiles;
 
     // helper function to create candidates
 
@@ -90,10 +103,18 @@ protected:
             std::string filename = entry.path().filename().string();
             if (filename.find("STVBallotErrors") == 0 && filename.find(".txt") != std::string::npos) {
 
-                if (std::find(createdFiles.begin(), createdFiles.end(), filename) == createdFiles.end()) {
-                    createdFiles.push_back(filename);
-                    return filename;
+                if (preExistingFiles.find(filename) != preExistingFiles.end()) {
+                    continue;
                 }
+                
+                // Skip if already tracked in this test
+                if (std::find(createdFiles.begin(), createdFiles.end(), filename) != createdFiles.end()) {
+                    continue;
+                }
+                
+                // This is a new file created by the test!
+                createdFiles.push_back(filename);
+                return filename;
             }
         }
         return "";
