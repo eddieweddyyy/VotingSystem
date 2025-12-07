@@ -102,6 +102,12 @@ void InterfaceTest::cleanup()
         QTest::qWait(10);
     }
     
+    // Reset to main window
+    if (interface) {
+        interface->goToMainWindow();
+        QCoreApplication::processEvents();
+    }
+    
     // Wait for any async operations to complete
     QTest::qWait(200);  // Longer wait to ensure timers complete
     delete interface;
