@@ -152,10 +152,44 @@ void MainWindowTest::cleanupTestCase()
 void MainWindowTest::init()
 {
     boxSpy = new MessageBoxSpy();
+    QCoreApplication::processEvents();
+    QTest::qWait(10);
+    
+    // Ensure we're on main window
+    if (interface) {
+        interface->goToMainWindow();
+        QCoreApplication::processEvents();
+    }
 }
 
 void MainWindowTest::cleanup()
 {
+    // Run after EACH test
+    QCoreApplication::processEvents();
+    QTest::qWait(50);  // Give time for async operations to complete
+    
+    // Clear any ballot files from the list
+    if (mainWindow) {
+        QListView *ballotList = mainWindow->findChild<QListView*>("ballotFileList");
+        if (ballotList) {
+            QStringListModel *model = qobject_cast<QStringListModel*>(ballotList->model());
+            if (model) {
+                model->setStringList({});
+            }
+        }
+        
+        // Clear input field
+        QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
+        if (ballotInput) {
+            ballotInput->clear();
+        }
+    }
+    
+    // Return to main window if not already there
+    if (interface) {
+        interface->goToMainWindow();
+        QCoreApplication::processEvents();
+    }
     delete boxSpy;
 }
 
