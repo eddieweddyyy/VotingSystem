@@ -14,6 +14,7 @@ SystemTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
@@ -8797,6 +8798,8 @@ SystemTest_autogen/include/ui_interface.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/emmintrin.h:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/cmpccxaddintrin.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets-release.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake:
@@ -8832,10 +8835,6 @@ SystemTest_autogen/include/ui_interface.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsAdditionalTargetInfo.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersionImpl.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusVersionlessAliasTargets.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets-release.cmake:
 
@@ -8986,12 +8985,6 @@ SystemTest_autogen/include/ui_interface.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractitemdelegate.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake:
-
-/usr/include/c++/13/istream:
-
-/usr/include/c++/13/cmath:
 
 /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake:
 
@@ -9329,12 +9322,6 @@ SystemTest_autogen/include/ui_interface.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h:
 
-/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Targets.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h:
 
 /usr/include/c++/13/tr1/ell_integral.tcc:
@@ -9356,12 +9343,6 @@ SystemTest_autogen/include/ui_interface.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedvaluerollback.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h:
 
 /usr/include/c++/13/tr1/poly_laguerre.tcc:
 
@@ -9443,14 +9424,6 @@ SystemTest_autogen/include/ui_interface.h:
 
 /home/emily/repo-Team5/Project2/src/Input.cpp:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
-
-/usr/include/stdio.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h:
-
-/usr/include/errno.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurfaceformat.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuture_impl.h:
@@ -9474,20 +9447,6 @@ SystemTest_autogen/include/ui_interface.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpermissions.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCoreDepends:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmiintrin.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginAdditionalTargetInfo.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake:
-
-/usr/include/c++/13/bits/uses_allocator.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel:
 
@@ -9523,11 +9482,35 @@ SystemTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginConfig.cmake:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/ia32intrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize:
+
+/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Targets.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h:
+
+/usr/include/errno.h:
+
+/usr/include/stdio.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h:
 
 /usr/include/c++/13/bits/move.h:
 
@@ -9535,15 +9518,11 @@ SystemTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/ia32intrin.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusVersionlessAliasTargets.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtestsupport_core.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake:
 
@@ -9569,9 +9548,21 @@ SystemTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20map.h:
 
-/home/emily/repo-Team5/CMakeLists.txt:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstandardpaths.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmiintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h:
+
+/home/emily/repo-Team5/CMakeLists.txt:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtestsupport_core.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtFeature.cmake:
 
@@ -9699,6 +9690,16 @@ SystemTest_autogen/include/ui_helppage.h:
 
 /usr/include/c++/13/bits/utility.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginAdditionalTargetInfo.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake:
+
+/usr/include/c++/13/bits/uses_allocator.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcollator.h:
 
 /usr/include/c++/13/bits/stl_list.h:
@@ -9789,6 +9790,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20vector.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateVersionlessAliasTargets.cmake:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstreamwriter.h:
@@ -9851,13 +9854,7 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstorageinfo.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstandardpaths.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateVersionlessAliasTargets.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
 
@@ -10206,6 +10203,12 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabwidget.h:
 
 /usr/include/c++/13/tuple:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake:
+
+/usr/include/c++/13/istream:
+
+/usr/include/c++/13/cmath:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginConfig.cmake:
 
@@ -11140,5 +11143,3 @@ SystemTest_autogen/HY3EVO4IVP/moc_VotingPage.cpp:
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/clzerointrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/cmpccxaddintrin.h:
