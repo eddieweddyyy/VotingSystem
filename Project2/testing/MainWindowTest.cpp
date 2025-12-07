@@ -166,6 +166,7 @@ void MainWindowTest::testCannotInput0Seats(){
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_plurality_ballot_0seats.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
 
     boxSpy->shown = false;
     boxSpy->lastTitle.clear();
@@ -183,7 +184,8 @@ void MainWindowTest::testCannotInput0Seats(){
 
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
-	qDebug() << boxSpy->lastText;
+    qDebug() << boxSpy->lastText;
+
     QVERIFY(boxSpy->lastText.contains("seats"));
 
     QCOMPARE(spy.count(), 0);
