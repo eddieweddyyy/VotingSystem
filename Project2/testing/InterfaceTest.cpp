@@ -269,6 +269,10 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+    QCoreApplication::processEvents();
+    
+    // Wait for QTimer to complete
+    QTest::qWait(500);
     
     QTextEdit* resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);

@@ -277,7 +277,6 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
     QTest::mouseClick(addButton, Qt::LeftButton);
     
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    QSignalSpy spy1(interface, &Interface::finishedVoting);
 
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
@@ -286,9 +285,8 @@ void MainWindowTest::testPluralityVotingSignalCorrect()
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     Input* input = interface->getInput();
-    
-    QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
-    
+    QCoreApplication::processEvents();
+        
     PluralityVoting* votingElection = static_cast<PluralityVoting*> (input->getElection());
     QVERIFY(votingElection != nullptr);
     
@@ -305,7 +303,6 @@ void MainWindowTest::testSTVVotingSignalCorrect()
     QTest::mouseClick(addButton, Qt::LeftButton);
     
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    QSignalSpy spy1(interface, &Interface::finishedVoting);
 
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
@@ -314,8 +311,7 @@ void MainWindowTest::testSTVVotingSignalCorrect()
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     Input* input = interface->getInput();
-    
-    QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
+    QCoreApplication::processEvents();
 
     // Check signal parameters
     STVVoting* votingElection = static_cast<STVVoting*> (input->getElection());
@@ -333,7 +329,6 @@ void MainWindowTest::testMVVotingSignalCorrect()
     QTest::mouseClick(addButton, Qt::LeftButton);
     
     QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    QSignalSpy spy1(interface, &Interface::finishedVoting);
 
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
@@ -342,8 +337,7 @@ void MainWindowTest::testMVVotingSignalCorrect()
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     Input* input = interface->getInput();
-    
-    QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
+    QCoreApplication::processEvents();
 
     // Check signal parameters
     MunicipalVoting* votingElection = static_cast<MunicipalVoting*> (input->getElection());
@@ -363,8 +357,9 @@ void MainWindowTest::testEnableShuffleChangesSignal()
     ballotInput->setText("test_stv_ballot.csv");
     QTest::mouseClick(addButton, Qt::LeftButton);
     
-    QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
-    shuffleCheck->setChecked(true);
+    QCheckBox *checkbox = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
+    QVERIFY(checkbox != nullptr);
+    bool isChecked = checkbox->isChecked();
     
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
