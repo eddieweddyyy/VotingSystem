@@ -90,6 +90,7 @@ void InterfaceTest::cleanupTestCase()
 void InterfaceTest::init()
 {
     interface = new Interface();
+    interface->show();
 }
 
 void InterfaceTest::cleanup()
