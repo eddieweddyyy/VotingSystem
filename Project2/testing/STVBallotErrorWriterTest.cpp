@@ -8,7 +8,7 @@
 #include <string>
 #include <filesystem>
 #include <ctime>
-
+#include <set>
 
 class STVBallotErrorWriterTest : public ::testing::Test {
 public:
@@ -54,7 +54,6 @@ protected:
     std::vector<Candidate*> candidates;
     std::vector<Ballot*> invalidBallots;
     std::vector<std::string> createdFiles;
-    static std::set<std::string> preExistingFiles;
 
     // helper function to create candidates
 
@@ -120,6 +119,9 @@ protected:
         return "";
     }
 };
+
+static std::set<std::string> preExistingFiles;
+
 
 /**
  * @brief Tests if the constructor properly initializes the object
