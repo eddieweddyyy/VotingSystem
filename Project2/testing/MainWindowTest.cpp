@@ -471,6 +471,7 @@ void MainWindowTest::testSignalContainsCorrectSeats()
 
 void MainWindowTest::testSignalContainsCorrectBallotFiles()
 {
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
