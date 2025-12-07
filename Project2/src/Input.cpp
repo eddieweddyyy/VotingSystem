@@ -35,8 +35,10 @@ void Input::loadBallots(std::vector<std::string> ballotFiles){
     chooseElectionType(fileReader.getElectionType());
     std::vector<Ballot*> invalidBallots = fileReader.getInvalidBallots();
 
+    if (invalidBallots.size() > 0){
     STVBallotErrorWriter errorWriter = STVBallotErrorWriter();
     errorWriter.writeLog(invalidBallots, candidates.size());
+    }
 }
 
 void Input::inputSeats(int seatNum){
