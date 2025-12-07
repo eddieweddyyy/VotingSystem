@@ -156,9 +156,7 @@ void MainWindowTest::init()
 
 void MainWindowTest::cleanup()
 {
-    delete mainWindow;
     delete boxSpy;
-    mainWindow = nullptr;
 }
 
 void MainWindowTest::testCannotInput0Seats(){
