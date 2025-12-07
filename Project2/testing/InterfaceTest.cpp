@@ -289,11 +289,14 @@ void InterfaceTest::testResultsPageReceivesPluralityResults()
     QVERIFY(mainWindow != nullptr);
     QVERIFY(resultsPage != nullptr);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     // Manually emit beginVotingSignal from MainWindow with Plurality type
     std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     QCoreApplication::processEvents();
     
     // Wait for QTimer to complete
@@ -312,12 +315,15 @@ void InterfaceTest::testResultsPageReceivesMVResults(){
     ResultsPage* resultsPage = qobject_cast<ResultsPage*>(stackedWidget->widget(1));
     QVERIFY(mainWindow != nullptr);
     QVERIFY(resultsPage != nullptr);
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     
     // Manually emit beginVotingSignal from MainWindow with mv type
     std::vector<std::string> ballotFiles = {"test_mv_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     QCoreApplication::processEvents();
     
     // Wait for QTimer to complete
