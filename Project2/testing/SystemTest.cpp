@@ -433,7 +433,7 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);
     QVERIFY(!resultsText->toPlainText().isEmpty());
-    QVERIFY(resultsText->toPlainText().contains("STV"));
+    QVERIFY(resultsText->toPlainText().contains("Plurality"));
 
     int startPage3 = stack->currentIndex();
     QCOMPARE(startPage3, 1); // Verify we're on results page
