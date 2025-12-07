@@ -89,8 +89,11 @@ protected:
         for (const auto& entry : std::filesystem::directory_iterator(".")) {
             std::string filename = entry.path().filename().string();
             if (filename.find("STVBallotErrors") == 0 && filename.find(".txt") != std::string::npos) {
-                createdFiles.push_back(filename);
-                return filename;
+
+                if (std::find(createdFiles.begin(), createdFiles.end(), filename) == createdFiles.end()) {
+                    createdFiles.push_back(filename);
+                    return filename;
+                }
             }
         }
         return "";
