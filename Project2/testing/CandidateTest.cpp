@@ -35,7 +35,8 @@ TEST_F(CandidateTest, AddBallot) {
     cand->addBallot(ballot);
     // Remove ballots and test if the vector is the same size.
     std::vector<Ballot*> removed = cand->removeBallots();
-    ASSERT_EQ(removed.size(), ballotCandidates.size());
+    ASSERT_EQ(removed.size(), 1);
+    ASSERT_EQ(ballotCandidates.size(), 2);
     ASSERT_EQ(cand->getBallots().size(), 0);
 }
 
