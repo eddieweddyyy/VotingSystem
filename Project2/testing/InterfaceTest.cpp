@@ -91,10 +91,19 @@ void InterfaceTest::init()
 {
     interface = new Interface();
     interface->show();
+    QCoreApplication::processEvents();
+    QTest::qWait(100);
 }
 
 void InterfaceTest::cleanup()
 {
+    for (int i = 0; i < 10; i++) {
+        QCoreApplication::processEvents();
+        QTest::qWait(10);
+    }
+    
+    // Wait for any async operations to complete
+    QTest::qWait(200);  // Longer wait to ensure timers complete
     delete interface;
     interface = nullptr;
 }
