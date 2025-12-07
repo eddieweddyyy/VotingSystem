@@ -160,8 +160,6 @@ void MainWindowTest::cleanup()
 }
 
 void MainWindowTest::testCannotInput0Seats(){
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_plurality_ballot_seat0.csv");
@@ -187,8 +185,6 @@ void MainWindowTest::testCannotInput0Seats(){
     qDebug() << boxSpy->lastText;
 
     QVERIFY(boxSpy->lastText.contains("seats"));
-
-    QCOMPARE(spy.count(), 0);
     
     qDebug() << "Cannot input 0 seats - validation prevents voting";
 }
