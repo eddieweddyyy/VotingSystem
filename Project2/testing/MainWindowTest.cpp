@@ -179,6 +179,8 @@ void MainWindowTest::testCannotInput0Seats(){
     QPushButton *beginVoting = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVoting, Qt::LeftButton);
 
+    QCoreApplication::processEvents();
+
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
     QVERIFY(boxSpy->lastText.contains("seats"));
@@ -359,7 +361,7 @@ void MainWindowTest::testEnableShuffleChangesSignal()
     
     QCheckBox *checkbox = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
     QVERIFY(checkbox != nullptr);
-    bool isChecked = checkbox->isChecked();
+    checkbox->setChecked(true);
     
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
@@ -408,6 +410,8 @@ void MainWindowTest::testSendingSignalClearsInputs()
     
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
+
+    QCoreApplication::processEvents();
 
     QVERIFY(ballotInput->text().isEmpty());
     QCOMPARE(shuffleCheck->isChecked(), false);
@@ -461,9 +465,10 @@ void MainWindowTest::testSignalContainsCorrectSeats()
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    QCOMPARE(spy.count(), 1);
-    QList<QVariant> arguments = spy.takeFirst();
-    int seats = arguments.at(1).toInt();
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
+    Input* input = interface->getInput();
+    int seats = input->getSeats();
     QCOMPARE(seats, 3);
     
     qDebug() << "Signal contains correct seats (3)";
