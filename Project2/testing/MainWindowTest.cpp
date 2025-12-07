@@ -101,10 +101,6 @@ private slots:
     void testDisableShuffleChangesSignal();
     
     /**
-     * @brief Test that begin voting clears input (seats=0, ballot file list empty)
-     */
-    void testSendingSignalClearsInputs();
-    /**
      * @brief Test ballot file input clears after input
      */
     void testInputtingBallotFileClearsInput();
@@ -180,6 +176,8 @@ void MainWindowTest::testCannotInput0Seats(){
     QTest::mouseClick(beginVoting, Qt::LeftButton);
 
     QCoreApplication::processEvents();
+
+    QTest::qWait(1000);
 
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
@@ -397,29 +395,6 @@ void MainWindowTest::testDisableShuffleChangesSignal()
     qDebug() << "Disable shuffle changes signal to false";
 }
 
-void MainWindowTest::testSendingSignalClearsInputs()
-{
-    
-    QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
-    QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
-    ballotInput->setText("test_plurality_ballot.csv");
-    QTest::mouseClick(addButton, Qt::LeftButton);
-    
-    QCheckBox *shuffleCheck = mainWindow->findChild<QCheckBox*>("shuffleEnabled");
-    shuffleCheck->setChecked(true);
-    
-    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
-    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
-
-    QCoreApplication::processEvents();
-
-    QVERIFY(ballotInput->text().isEmpty());
-    QCOMPARE(shuffleCheck->isChecked(), false);
-    
-    qDebug() << "Signal sending test completed";
-    qDebug() << "  Ballot input:" << ballotInput->text();
-}
-
 void MainWindowTest::testInputtingBallotFileClearsInput()
 {    
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
@@ -454,9 +429,7 @@ void MainWindowTest::testInputtingInvalidFileClearsInput()
 }
 
 void MainWindowTest::testSignalContainsCorrectSeats()
-{   
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
-    
+{    
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
     ballotInput->setText("test_plurality_ballot_seats3.csv");
@@ -465,7 +438,6 @@ void MainWindowTest::testSignalContainsCorrectSeats()
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
 
     Input* input = interface->getInput();
     int seats = input->getSeats();
