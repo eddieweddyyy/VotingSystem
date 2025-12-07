@@ -169,12 +169,29 @@ void MainWindowTest::init()
 
 void MainWindowTest::cleanup()
 {
-    // Run after EACH test
     QCoreApplication::processEvents();
-    QTest::qWait(50);  // Give time for async operations to complete
+    QTest::qWait(50);
     
-    // Clear any ballot files from the list
+    // Clean up election resources BEFORE clearing UI
+    if (interface) {
+        Input* input = interface->getInput();
+        if (input) {
+            // Allow election to complete fully
+            QTest::qWait(200);
+            QCoreApplication::processEvents();
+            
+            // If Input has a method to reset/clear the election, call it here
+            // input->reset(); // or similar
+        }
+    }
+    
+    // Clear UI elements
     if (mainWindow) {
+        QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
+        if (ballotInput) {
+            ballotInput->clear();
+        }
+        
         QListView *ballotList = mainWindow->findChild<QListView*>("ballotFileList");
         if (ballotList) {
             QStringListModel *model = qobject_cast<QStringListModel*>(ballotList->model());
@@ -182,20 +199,18 @@ void MainWindowTest::cleanup()
                 model->setStringList({});
             }
         }
-        
-        // Clear input field
-        QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
-        if (ballotInput) {
-            ballotInput->clear();
-        }
     }
     
-    // Return to main window if not already there
+    // Return to main window
     if (interface) {
         interface->goToMainWindow();
         QCoreApplication::processEvents();
+        QTest::qWait(100);  // Extra wait for page transition
     }
+    
+    // Delete MessageBoxSpy last
     delete boxSpy;
+    boxSpy = nullptr;
 }
 
 void MainWindowTest::testCannotInput0Seats(){
