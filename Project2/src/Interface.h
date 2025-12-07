@@ -6,6 +6,7 @@
 #include <QApplication>
 #include <QPushButton>
 #include <QTimer>
+#include <QPointer>
 #include "HelpPage.h"
 #include "MainWindow.h"
 #include "ResultsPage.h"
