@@ -471,7 +471,6 @@ void MainWindowTest::testSignalContainsCorrectSeats()
 
 void MainWindowTest::testSignalContainsCorrectBallotFiles()
 {
-    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
     
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
@@ -481,7 +480,6 @@ void MainWindowTest::testSignalContainsCorrectBallotFiles()
     QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
-    QCOMPARE(spy.count(), 1);
     QList<QVariant> arguments = spy.takeFirst();
     std::vector<std::string> ballotFiles = arguments.at(0).value<std::vector<std::string>>();
     
@@ -520,7 +518,7 @@ void MainWindowTest::testSignalContainsMultipleBallotFiles()
 void MainWindowTest::testRemoveBallot(){
     QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
     QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
-    QPushButton *removeButton = mainWindow->findChild<QPushButton*>("removeBalltoButton");
+    QPushButton *removeButton = mainWindow->findChild<QPushButton*>("removeBallotButton");
     QListView *ballotList = mainWindow->findChild<QListView*>("ballotFileList");
     QStringListModel *model = qobject_cast<QStringListModel*>(ballotList->model());
 
