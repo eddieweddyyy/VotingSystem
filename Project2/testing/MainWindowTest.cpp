@@ -183,6 +183,7 @@ void MainWindowTest::testCannotInput0Seats(){
 
     QVERIFY(boxSpy->shown);
     QCOMPARE(boxSpy->lastTitle, QString("Error"));
+	qDebug() << boxSpy->lastText;
     QVERIFY(boxSpy->lastText.contains("seats"));
 
     QCOMPARE(spy.count(), 0);

@@ -12,6 +12,7 @@
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
@@ -429,6 +430,7 @@
   /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
   /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
   /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
   /home/emily/repo-Team5/Project2/src/STVVoting.h \
   /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
   /home/emily/repo-Team5/Project2/src/VotingPage.h \

@@ -781,6 +781,7 @@ Project2/src/AuditLogWriter.o: Project2/src/AuditLogWriter.cpp.o
 Project2/src/AuditLogWriter.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/AuditLogWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.o
 .PHONY : Project2/src/AuditLogWriter.cpp.o
@@ -792,6 +793,7 @@ Project2/src/AuditLogWriter.i: Project2/src/AuditLogWriter.cpp.i
 Project2/src/AuditLogWriter.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/AuditLogWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.i
 .PHONY : Project2/src/AuditLogWriter.cpp.i
@@ -803,6 +805,7 @@ Project2/src/AuditLogWriter.s: Project2/src/AuditLogWriter.cpp.s
 Project2/src/AuditLogWriter.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/AuditLogWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.s
 .PHONY : Project2/src/AuditLogWriter.cpp.s
@@ -814,6 +817,7 @@ Project2/src/Ballot.o: Project2/src/Ballot.cpp.o
 Project2/src/Ballot.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Ballot.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Ballot.cpp.o
 .PHONY : Project2/src/Ballot.cpp.o
@@ -825,6 +829,7 @@ Project2/src/Ballot.i: Project2/src/Ballot.cpp.i
 Project2/src/Ballot.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Ballot.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Ballot.cpp.i
 .PHONY : Project2/src/Ballot.cpp.i
@@ -836,6 +841,7 @@ Project2/src/Ballot.s: Project2/src/Ballot.cpp.s
 Project2/src/Ballot.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Ballot.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Ballot.cpp.s
 .PHONY : Project2/src/Ballot.cpp.s
@@ -847,6 +853,7 @@ Project2/src/BallotFileReader.o: Project2/src/BallotFileReader.cpp.o
 Project2/src/BallotFileReader.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/BallotFileReader.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.o
 .PHONY : Project2/src/BallotFileReader.cpp.o
@@ -858,6 +865,7 @@ Project2/src/BallotFileReader.i: Project2/src/BallotFileReader.cpp.i
 Project2/src/BallotFileReader.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/BallotFileReader.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.i
 .PHONY : Project2/src/BallotFileReader.cpp.i
@@ -869,6 +877,7 @@ Project2/src/BallotFileReader.s: Project2/src/BallotFileReader.cpp.s
 Project2/src/BallotFileReader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/BallotFileReader.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.s
 .PHONY : Project2/src/BallotFileReader.cpp.s
@@ -880,6 +889,7 @@ Project2/src/Candidate.o: Project2/src/Candidate.cpp.o
 Project2/src/Candidate.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Candidate.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Candidate.cpp.o
 .PHONY : Project2/src/Candidate.cpp.o
@@ -891,6 +901,7 @@ Project2/src/Candidate.i: Project2/src/Candidate.cpp.i
 Project2/src/Candidate.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Candidate.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Candidate.cpp.i
 .PHONY : Project2/src/Candidate.cpp.i
@@ -902,6 +913,7 @@ Project2/src/Candidate.s: Project2/src/Candidate.cpp.s
 Project2/src/Candidate.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Candidate.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Candidate.cpp.s
 .PHONY : Project2/src/Candidate.cpp.s
@@ -914,6 +926,7 @@ Project2/src/HelpPage.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/HelpPage.cpp.o
 .PHONY : Project2/src/HelpPage.cpp.o
 
@@ -925,6 +938,7 @@ Project2/src/HelpPage.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/HelpPage.cpp.i
 .PHONY : Project2/src/HelpPage.cpp.i
 
@@ -936,6 +950,7 @@ Project2/src/HelpPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/HelpPage.cpp.s
 .PHONY : Project2/src/HelpPage.cpp.s
 
@@ -946,6 +961,7 @@ Project2/src/Input.o: Project2/src/Input.cpp.o
 Project2/src/Input.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Input.cpp.o
 .PHONY : Project2/src/Input.cpp.o
@@ -957,6 +973,7 @@ Project2/src/Input.i: Project2/src/Input.cpp.i
 Project2/src/Input.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Input.cpp.i
 .PHONY : Project2/src/Input.cpp.i
@@ -968,6 +985,7 @@ Project2/src/Input.s: Project2/src/Input.cpp.s
 Project2/src/Input.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Input.cpp.s
 .PHONY : Project2/src/Input.cpp.s
@@ -979,6 +997,7 @@ Project2/src/Interface.o: Project2/src/Interface.cpp.o
 Project2/src/Interface.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.o
 .PHONY : Project2/src/Interface.cpp.o
 
@@ -989,6 +1008,7 @@ Project2/src/Interface.i: Project2/src/Interface.cpp.i
 Project2/src/Interface.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.i
 .PHONY : Project2/src/Interface.cpp.i
 
@@ -999,6 +1019,7 @@ Project2/src/Interface.s: Project2/src/Interface.cpp.s
 Project2/src/Interface.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.s
 .PHONY : Project2/src/Interface.cpp.s
 
@@ -1042,6 +1063,7 @@ Project2/src/MunicipalVoting.o: Project2/src/MunicipalVoting.cpp.o
 Project2/src/MunicipalVoting.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MunicipalVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.o
 .PHONY : Project2/src/MunicipalVoting.cpp.o
@@ -1053,6 +1075,7 @@ Project2/src/MunicipalVoting.i: Project2/src/MunicipalVoting.cpp.i
 Project2/src/MunicipalVoting.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MunicipalVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.i
 .PHONY : Project2/src/MunicipalVoting.cpp.i
@@ -1064,6 +1087,7 @@ Project2/src/MunicipalVoting.s: Project2/src/MunicipalVoting.cpp.s
 Project2/src/MunicipalVoting.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MunicipalVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.s
 .PHONY : Project2/src/MunicipalVoting.cpp.s
@@ -1075,6 +1099,7 @@ Project2/src/PluralityVoting.o: Project2/src/PluralityVoting.cpp.o
 Project2/src/PluralityVoting.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.o
 .PHONY : Project2/src/PluralityVoting.cpp.o
@@ -1086,6 +1111,7 @@ Project2/src/PluralityVoting.i: Project2/src/PluralityVoting.cpp.i
 Project2/src/PluralityVoting.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.i
 .PHONY : Project2/src/PluralityVoting.cpp.i
@@ -1097,6 +1123,7 @@ Project2/src/PluralityVoting.s: Project2/src/PluralityVoting.cpp.s
 Project2/src/PluralityVoting.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.s
 .PHONY : Project2/src/PluralityVoting.cpp.s
@@ -1108,6 +1135,7 @@ Project2/src/ResultsPage.o: Project2/src/ResultsPage.cpp.o
 Project2/src/ResultsPage.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/src/ResultsPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.o
 .PHONY : Project2/src/ResultsPage.cpp.o
@@ -1119,6 +1147,7 @@ Project2/src/ResultsPage.i: Project2/src/ResultsPage.cpp.i
 Project2/src/ResultsPage.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/src/ResultsPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.i
 .PHONY : Project2/src/ResultsPage.cpp.i
@@ -1130,6 +1159,7 @@ Project2/src/ResultsPage.s: Project2/src/ResultsPage.cpp.s
 Project2/src/ResultsPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/src/ResultsPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.s
 .PHONY : Project2/src/ResultsPage.cpp.s
@@ -1141,6 +1171,7 @@ Project2/src/STVBallotErrorWriter.o: Project2/src/STVBallotErrorWriter.cpp.o
 Project2/src/STVBallotErrorWriter.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.o
 .PHONY : Project2/src/STVBallotErrorWriter.cpp.o
@@ -1152,6 +1183,7 @@ Project2/src/STVBallotErrorWriter.i: Project2/src/STVBallotErrorWriter.cpp.i
 Project2/src/STVBallotErrorWriter.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.i
 .PHONY : Project2/src/STVBallotErrorWriter.cpp.i
@@ -1163,6 +1195,7 @@ Project2/src/STVBallotErrorWriter.s: Project2/src/STVBallotErrorWriter.cpp.s
 Project2/src/STVBallotErrorWriter.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.s
 .PHONY : Project2/src/STVBallotErrorWriter.cpp.s
@@ -1174,6 +1207,7 @@ Project2/src/STVVoting.o: Project2/src/STVVoting.cpp.o
 Project2/src/STVVoting.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.o
 .PHONY : Project2/src/STVVoting.cpp.o
@@ -1185,6 +1219,7 @@ Project2/src/STVVoting.i: Project2/src/STVVoting.cpp.i
 Project2/src/STVVoting.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.i
 .PHONY : Project2/src/STVVoting.cpp.i
@@ -1196,6 +1231,7 @@ Project2/src/STVVoting.s: Project2/src/STVVoting.cpp.s
 Project2/src/STVVoting.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.s
 .PHONY : Project2/src/STVVoting.cpp.s
@@ -1207,6 +1243,7 @@ Project2/src/VotingAlgorithm.o: Project2/src/VotingAlgorithm.cpp.o
 Project2/src/VotingAlgorithm.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.o
 .PHONY : Project2/src/VotingAlgorithm.cpp.o
@@ -1218,6 +1255,7 @@ Project2/src/VotingAlgorithm.i: Project2/src/VotingAlgorithm.cpp.i
 Project2/src/VotingAlgorithm.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.i
 .PHONY : Project2/src/VotingAlgorithm.cpp.i
@@ -1229,6 +1267,7 @@ Project2/src/VotingAlgorithm.s: Project2/src/VotingAlgorithm.cpp.s
 Project2/src/VotingAlgorithm.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.s
 .PHONY : Project2/src/VotingAlgorithm.cpp.s
@@ -1240,6 +1279,7 @@ Project2/src/VotingPage.o: Project2/src/VotingPage.cpp.o
 Project2/src/VotingPage.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingPage.cpp.o
 .PHONY : Project2/src/VotingPage.cpp.o
@@ -1251,6 +1291,7 @@ Project2/src/VotingPage.i: Project2/src/VotingPage.cpp.i
 Project2/src/VotingPage.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingPage.cpp.i
 .PHONY : Project2/src/VotingPage.cpp.i
@@ -1262,6 +1303,7 @@ Project2/src/VotingPage.s: Project2/src/VotingPage.cpp.s
 Project2/src/VotingPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingPage.cpp.s
 .PHONY : Project2/src/VotingPage.cpp.s

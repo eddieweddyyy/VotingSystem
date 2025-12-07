@@ -959,6 +959,7 @@ CMakeFiles/SystemTest.dir/Project2/testing/SystemTest.cpp.o: \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
  /home/emily/repo-Team5/Project2/testing/../src/HelpPage.h \
  /home/emily/repo-Team5/Project2/testing/../src/MainWindow.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
@@ -982,6 +983,7 @@ CMakeFiles/SystemTest.dir/Project2/testing/SystemTest.cpp.o: \
  /usr/include/c++/13/iostream \
  /home/emily/repo-Team5/Project2/testing/../src/PluralityVoting.h \
  /home/emily/repo-Team5/Project2/testing/../src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/STVBallotErrorWriter.h \
  /home/emily/repo-Team5/Project2/testing/../src/MainWindow.h \
  /home/emily/repo-Team5/Project2/testing/../src/ResultsPage.h \
  /home/emily/repo-Team5/Project2/testing/../src/VotingPage.h \

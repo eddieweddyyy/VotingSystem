@@ -2,6 +2,7 @@
   /home/emily/repo-Team5/build/VotingSystem_autogen/moc_predefs.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDir \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QFile \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
@@ -93,6 +94,7 @@
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
@@ -207,6 +209,7 @@
   /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
   /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
   /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
   /home/emily/repo-Team5/Project2/src/STVVoting.h \
   /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
   /home/emily/repo-Team5/Project2/src/VotingPage.h \

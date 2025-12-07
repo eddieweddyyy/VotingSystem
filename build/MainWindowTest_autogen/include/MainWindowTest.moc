@@ -109,7 +109,6 @@ template <> constexpr inline auto MainWindowTest::qt_create_metaobjectdata<qt_me
         "testMVVotingSignalCorrect",
         "testEnableShuffleChangesSignal",
         "testDisableShuffleChangesSignal",
-        "testSendingSignalClearsInputs",
         "testInputtingBallotFileClearsInput",
         "testInputtingInvalidFileClearsInput",
         "testSignalContainsCorrectSeats",
@@ -145,20 +144,18 @@ template <> constexpr inline auto MainWindowTest::qt_create_metaobjectdata<qt_me
         QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testDisableShuffleChangesSignal'
         QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'testSendingSignalClearsInputs'
-        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testInputtingBallotFileClearsInput'
-        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testInputtingInvalidFileClearsInput'
-        QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testSignalContainsCorrectSeats'
-        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testSignalContainsCorrectBallotFiles'
-        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testSignalContainsMultipleBallotFiles'
-        QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'testRemoveBallot'
-        QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -195,13 +192,12 @@ void MainWindowTest::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _
         case 10: _t->testMVVotingSignalCorrect(); break;
         case 11: _t->testEnableShuffleChangesSignal(); break;
         case 12: _t->testDisableShuffleChangesSignal(); break;
-        case 13: _t->testSendingSignalClearsInputs(); break;
-        case 14: _t->testInputtingBallotFileClearsInput(); break;
-        case 15: _t->testInputtingInvalidFileClearsInput(); break;
-        case 16: _t->testSignalContainsCorrectSeats(); break;
-        case 17: _t->testSignalContainsCorrectBallotFiles(); break;
-        case 18: _t->testSignalContainsMultipleBallotFiles(); break;
-        case 19: _t->testRemoveBallot(); break;
+        case 13: _t->testInputtingBallotFileClearsInput(); break;
+        case 14: _t->testInputtingInvalidFileClearsInput(); break;
+        case 15: _t->testSignalContainsCorrectSeats(); break;
+        case 16: _t->testSignalContainsCorrectBallotFiles(); break;
+        case 17: _t->testSignalContainsMultipleBallotFiles(); break;
+        case 18: _t->testRemoveBallot(); break;
         default: ;
         }
     }
@@ -227,14 +223,14 @@ int MainWindowTest::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 20)
+        if (_id < 19)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 20;
+        _id -= 19;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 20)
+        if (_id < 19)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 20;
+        _id -= 19;
     }
     return _id;
 }

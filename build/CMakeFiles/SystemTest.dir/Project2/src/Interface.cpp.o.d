@@ -408,6 +408,8 @@ CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.o: \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
  /home/emily/repo-Team5/Project2/src/HelpPage.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
@@ -471,6 +473,7 @@ CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.o: \
  /usr/include/c++/13/bits/random.tcc \
  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
  /home/emily/repo-Team5/build/SystemTest_autogen/include/ui_interface.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
