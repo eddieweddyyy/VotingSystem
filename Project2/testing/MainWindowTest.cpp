@@ -151,10 +151,7 @@ void MainWindowTest::cleanupTestCase()
 
 void MainWindowTest::init()
 {
-    mainWindow = new MainWindow();
-    mainWindow->show();
     boxSpy = new MessageBoxSpy();
-    QTest::qWaitForWindowExposed(mainWindow);
 }
 
 void MainWindowTest::cleanup()
