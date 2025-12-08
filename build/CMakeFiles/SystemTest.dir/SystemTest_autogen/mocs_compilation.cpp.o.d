@@ -417,6 +417,8 @@ CMakeFiles/SystemTest.dir/SystemTest_autogen/mocs_compilation.cpp.o: \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/../../../Project2/src/HelpPage.h \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/../../../Project2/src/MainWindow.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
@@ -478,6 +480,7 @@ CMakeFiles/SystemTest.dir/SystemTest_autogen/mocs_compilation.cpp.o: \
  /usr/include/c++/13/bits/random.tcc \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/../../../Project2/src/PluralityVoting.h \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/../../../Project2/src/MunicipalVoting.h \
+ /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/../../../Project2/src/STVBallotErrorWriter.h \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/moc_MainWindow.cpp \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/../../../Project2/src/MainWindow.h \
  /home/emily/repo-Team5/build/SystemTest_autogen/HY3EVO4IVP/moc_ResultsPage.cpp \

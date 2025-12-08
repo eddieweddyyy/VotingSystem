@@ -301,6 +301,8 @@ Election_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
   /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp \
   /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
   /home/emily/repo-Team5/Project2/src/STVVoting.cpp \
   /home/emily/repo-Team5/Project2/src/STVVoting.h \
   /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp \
@@ -510,6 +512,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp:
 
+/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp:
+
 /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake:
 
 /home/emily/repo-Team5/Project2/src/PluralityVoting.h:
@@ -673,6 +677,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets-release.cmake:
 
 /usr/share/cmake-3.28/Modules/Platform/Linux.cmake:
+
+/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusMacros.cmake:
 

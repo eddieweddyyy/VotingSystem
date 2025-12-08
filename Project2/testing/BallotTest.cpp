@@ -130,9 +130,3 @@ TEST_F(BallotTest, PopCandidateCorrectOrder) {
     // Test that there are no more remaining Candidates to pop.
     ASSERT_EQ(ballot->popCandidate(), nullptr);
 }
-
-
-int main(int argc, char **argv) {
-  testing::InitGoogleTest(&argc, argv);
-  return RUN_ALL_TESTS();
-}

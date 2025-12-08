@@ -68,10 +68,10 @@ include CMakeFiles/MainWindowTest_autogen_timestamp_deps.dir/progress.make
 
 CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Gui.so.6.9.2
+CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
 CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Widgets.so.6.9.2
 CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Test.so.6.9.2
-CMakeFiles/MainWindowTest_autogen_timestamp_deps: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 
 MainWindowTest_autogen_timestamp_deps: CMakeFiles/MainWindowTest_autogen_timestamp_deps
 MainWindowTest_autogen_timestamp_deps: CMakeFiles/MainWindowTest_autogen_timestamp_deps.dir/build.make

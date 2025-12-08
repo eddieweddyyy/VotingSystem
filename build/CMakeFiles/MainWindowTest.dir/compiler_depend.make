@@ -14,12 +14,14 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QString \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringList \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCore \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCoreDepends \
@@ -375,9 +377,11 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestlib-config.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QCheckBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLineEdit \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSizePolicy \
@@ -396,6 +400,7 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlineedit.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlistview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qrubberband.h \
@@ -696,9 +701,41 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-release.cmake \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.cpp \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/HelpPage.cpp \
+  /home/emily/repo-Team5/Project2/src/HelpPage.h \
+  /home/emily/repo-Team5/Project2/src/Input.cpp \
+  /home/emily/repo-Team5/Project2/src/Input.h \
+  /home/emily/repo-Team5/Project2/src/Interface.cpp \
+  /home/emily/repo-Team5/Project2/src/Interface.h \
   /home/emily/repo-Team5/Project2/src/MainWindow.cpp \
   /home/emily/repo-Team5/Project2/src/MainWindow.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.cpp \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.cpp \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /home/emily/repo-Team5/Project2/src/VotingPage.cpp \
+  /home/emily/repo-Team5/Project2/src/VotingPage.h \
+  /home/emily/repo-Team5/Project2/src/helppage.ui \
+  /home/emily/repo-Team5/Project2/src/interface.ui \
   /home/emily/repo-Team5/Project2/src/mainwindow.ui \
+  /home/emily/repo-Team5/Project2/src/resultspage.ui \
+  /home/emily/repo-Team5/Project2/src/votingpage.ui \
   /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp \
   CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
   CMakeFiles/3.28.3/CMakeSystem.cmake \
@@ -743,6 +780,7 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /usr/include/c++/13/bits/fs_fwd.h \
   /usr/include/c++/13/bits/fs_ops.h \
   /usr/include/c++/13/bits/fs_path.h \
+  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -853,12 +891,14 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
   /usr/include/c++/13/filesystem \
+  /usr/include/c++/13/fstream \
   /usr/include/c++/13/functional \
   /usr/include/c++/13/future \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/iomanip \
   /usr/include/c++/13/ios \
   /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
   /usr/include/c++/13/istream \
   /usr/include/c++/13/iterator \
   /usr/include/c++/13/limits \
@@ -997,2424 +1037,10 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
-  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
-  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
-  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
-  /usr/include/x86_64-linux-gnu/sys/select.h \
-  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
-  /usr/include/x86_64-linux-gnu/sys/types.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/adxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxbf16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxcomplexintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxfp16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxint8intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxtileintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx2intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx5124fmapsintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx5124vnniwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bf16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bf16vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bitalgintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512cdintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512dqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512erintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fp16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fp16vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmavlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512pfintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmi2intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmi2vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmiintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmivlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vlbwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vldqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vnniintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vnnivlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vp2intersectintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vp2intersectvlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vpopcntdqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vpopcntdqvlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxifmaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxneconvertintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxvnniint8intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxvnniintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/bmi2intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/bmiintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/cetintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/cldemoteintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/clflushoptintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/clwbintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/clzerointrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/cmpccxaddintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/emmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/enqcmdintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/f16cintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/fmaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/fxsrintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/gfniintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/hresetintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/ia32intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/immintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/keylockerintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/lwpintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/lzcntintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mm_malloc.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/movdirintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/pconfigintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/pkuintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/pmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/popcntintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/prfchiintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/prfchwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/raointintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/rdseedintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/rtmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/serializeintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/sgxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/tmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/tsxldtrkintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/uintrintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/vaesintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/vpclmulqdqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/waitpkgintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/wbnoinvdintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/wmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/x86gprintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsavecintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveoptintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsavesintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xtestintrin.h \
-  /usr/share/cmake-3.28/Modules/CMakeCXXCompiler.cmake.in \
-  /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp \
-  /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeCompilerIdDetection.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompileFeatures.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeFindBinUtils.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeParseImplicitIncludeInfo.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeParseImplicitLinkInfo.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeParseLibraryArchitecture.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeSystem.cmake.in \
-  /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeTestCompilerCommon.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeUnixFindMake.cmake \
-  /usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake \
-  /usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake \
-  /usr/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake \
-  /usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/ARMCC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/ARMClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/AppleClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Borland-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompilerInternal.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Cray-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/CrayClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Embarcadero-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Fujitsu-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GHS-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/HP-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IAR-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/MSVC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/NVHPC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/NVIDIA-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/OrangeC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/PGI-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/PathScale-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/SCO-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Tasking-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Watcom-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/XL-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/ExternalProject/shared_internal_commands.cmake \
-  /usr/share/cmake-3.28/Modules/FeatureSummary.cmake \
-  /usr/share/cmake-3.28/Modules/FetchContent.cmake \
-  /usr/share/cmake-3.28/Modules/FetchContent/CMakeLists.cmake.in \
-  /usr/share/cmake-3.28/Modules/FindOpenGL.cmake \
-  /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake \
-  /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake \
-  /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake \
-  /usr/share/cmake-3.28/Modules/FindThreads.cmake \
-  /usr/share/cmake-3.28/Modules/FindVulkan.cmake \
-  /usr/share/cmake-3.28/Modules/GNUInstallDirs.cmake \
-  /usr/share/cmake-3.28/Modules/GoogleTest.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/CheckFlagCommonConfig.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake \
-  /usr/share/cmake-3.28/Modules/MacroAddFileDependencies.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-Determine-CXX.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake \
-  /home/emily/repo-Team5/CMakeLists.txt \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QAbstractItemModel \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDeadlineTimer \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDir \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QEvent \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QFile \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QHash \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QList \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMap \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMargins \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QString \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringList \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCore \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCoreDepends \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20algorithm.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20chrono.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20map.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20vector.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23functional.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q26numeric.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractitemmodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractnativeeventfilter.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanimationgroup.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qapplicationstatic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydataops.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydatapointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassociativeiterable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomicscopedvaluerollback.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbitarray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbuffer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraymatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcache.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcalendar.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborarray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborcommon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcbormap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstreamreader.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstreamwriter.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborvalue.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchar.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchronotimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcollator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcommandlineoption.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcommandlineparser.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompilerdetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconcatenatetablesproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconfig.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerfwd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcryptographichash.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdir.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdiriterator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdirlisting.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeasingcurve.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexception.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfactoryinterface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfiledevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileselector.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfilesystemwatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qflags.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfloat16.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionaltools_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuture.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuture_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfutureinterface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuturesynchronizer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuturewatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qgenericatomic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobalstatic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhashfunctions.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qidentityproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qitemselectionmodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonarray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsondocument.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonobject.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonparseerror.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonvalue.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringmatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlibrary.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlibraryinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlockfile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlogging.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qloggingcategory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmalloc.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmargins.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmessageauthenticationcode.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetacontainer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetaobject.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimedata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimedatabase.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimetype.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmutex.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectcleanuphandler.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoperatingsystemversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qparallelanimationgroup.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpauseanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpermissions.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qplugin.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpluginloader.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocess.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpromise.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qproperty.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpropertyanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpropertyprivate.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qqueue.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrandom.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qreadwritelock.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qregularexpression.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qresource.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qresultstore.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrunnable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsavefile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedvaluerollback.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsemaphore.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsequentialanimationgroup.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsequentialiterable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qset.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsettings.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedmemory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsignalmapper.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsimd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsize.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsocketnotifier.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsortfilterproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstack.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstandardpaths.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstaticlatin1stringmatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstdlibdetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstorageinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringbuilder.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringfwd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlistmodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringliteral.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringmatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringtokenizer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsysinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemdetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemsemaphore.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtaggedpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtclasshelpermacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfigmacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationdefinitions.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtemporarydir.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtemporaryfile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtestsupport_core.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextboundaryfinder.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qthread.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qthreadpool.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qthreadstorage.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimeline.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtipccommon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtnoop.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtranslator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtransposeproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtsan_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtsymbolmacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttypetraits.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypeinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtyperevision.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypes.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurlquery.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/quuid.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariantanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarianthash.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariantlist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariantmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarlengtharray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvector.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversionnumber.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversiontagging.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qwaitcondition.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qwineventnotifier.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxmlstream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxpfunctional.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxptype_traits.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qyieldcpu.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QBrush \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QColor \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QFont \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QIcon \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QImage \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QPixmap \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QTransform \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qaction.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcolor.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qeventpoint.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfont.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputdevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpen.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixelformat.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpointingdevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qregion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qscreen.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qscreen_platform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurfaceformat.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtestsupport_gui.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextcursor.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextdocument.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextformat.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextoption.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvalidator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvector2d.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvector3d.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvector4d.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvectornd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindow.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/QSignalSpy \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/QtTest \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/QtTestDepends \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qabstractitemmodeltester.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qbenchmark.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qbenchmarkmetric.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qsignalspy.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest_gui.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest_widgets.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestassert.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestcase.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestdata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesteventloop.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestkeyboard.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestmouse.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestspontaneevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestsystem.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesttostring.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesttouch.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestwheel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestlib-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QCheckBox \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLineEdit \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSizePolicy \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSpinBox \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractitemdelegate.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractitemview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractslider.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractspinbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qcheckbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialog.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialogbuttonbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlineedit.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlistview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qrubberband.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qslider.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qspinbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstyle.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstyleoption.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabbar.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabwidget.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtestsupport_widgets.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/3rdparty/kwin/FindXKB.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/FindWrapAtomic.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/FindWrapOpenGL.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Config.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigExtras.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Dependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Targets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtFeature.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtFeatureCommon.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtInstallPaths.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicAndroidHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicAppleHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicExternalProjectHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicFindPackageHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicGitHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicPluginHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomAttributionHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomDepHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomFileHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomLicenseHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomPurlHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomPythonHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomQtEntityHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomSystemDepHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicTargetHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicTestHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreMacros.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusMacros.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/QtTestProperties.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsPlugins.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Project2/src/MainWindow.cpp \
-  /home/emily/repo-Team5/Project2/src/MainWindow.h \
-  /home/emily/repo-Team5/Project2/src/mainwindow.ui \
-  /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp \
-  CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
-  CMakeFiles/3.28.3/CMakeSystem.cmake \
-  MainWindowTest_autogen/moc_predefs.h \
-  /usr/bin/cmake \
-  /usr/include/alloca.h \
-  /usr/include/asm-generic/errno-base.h \
-  /usr/include/asm-generic/errno.h \
-  /usr/include/assert.h \
-  /usr/include/c++/13/algorithm \
-  /usr/include/c++/13/array \
-  /usr/include/c++/13/atomic \
-  /usr/include/c++/13/backward/auto_ptr.h \
-  /usr/include/c++/13/backward/binders.h \
-  /usr/include/c++/13/bit \
-  /usr/include/c++/13/bits/algorithmfwd.h \
-  /usr/include/c++/13/bits/align.h \
-  /usr/include/c++/13/bits/alloc_traits.h \
-  /usr/include/c++/13/bits/allocated_ptr.h \
-  /usr/include/c++/13/bits/allocator.h \
-  /usr/include/c++/13/bits/atomic_base.h \
-  /usr/include/c++/13/bits/atomic_futex.h \
-  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
-  /usr/include/c++/13/bits/basic_ios.h \
-  /usr/include/c++/13/bits/basic_ios.tcc \
-  /usr/include/c++/13/bits/basic_string.h \
-  /usr/include/c++/13/bits/basic_string.tcc \
-  /usr/include/c++/13/bits/char_traits.h \
-  /usr/include/c++/13/bits/charconv.h \
-  /usr/include/c++/13/bits/chrono.h \
-  /usr/include/c++/13/bits/codecvt.h \
-  /usr/include/c++/13/bits/concept_check.h \
-  /usr/include/c++/13/bits/cpp_type_traits.h \
-  /usr/include/c++/13/bits/cxxabi_forced.h \
-  /usr/include/c++/13/bits/cxxabi_init_exception.h \
-  /usr/include/c++/13/bits/enable_special_members.h \
-  /usr/include/c++/13/bits/erase_if.h \
-  /usr/include/c++/13/bits/exception.h \
-  /usr/include/c++/13/bits/exception_defines.h \
-  /usr/include/c++/13/bits/exception_ptr.h \
-  /usr/include/c++/13/bits/fs_dir.h \
-  /usr/include/c++/13/bits/fs_fwd.h \
-  /usr/include/c++/13/bits/fs_ops.h \
-  /usr/include/c++/13/bits/fs_path.h \
-  /usr/include/c++/13/bits/functexcept.h \
-  /usr/include/c++/13/bits/functional_hash.h \
-  /usr/include/c++/13/bits/hash_bytes.h \
-  /usr/include/c++/13/bits/hashtable.h \
-  /usr/include/c++/13/bits/hashtable_policy.h \
-  /usr/include/c++/13/bits/invoke.h \
-  /usr/include/c++/13/bits/ios_base.h \
-  /usr/include/c++/13/bits/istream.tcc \
-  /usr/include/c++/13/bits/list.tcc \
-  /usr/include/c++/13/bits/locale_classes.h \
-  /usr/include/c++/13/bits/locale_classes.tcc \
-  /usr/include/c++/13/bits/locale_conv.h \
-  /usr/include/c++/13/bits/locale_facets.h \
-  /usr/include/c++/13/bits/locale_facets.tcc \
-  /usr/include/c++/13/bits/locale_facets_nonio.h \
-  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
-  /usr/include/c++/13/bits/localefwd.h \
-  /usr/include/c++/13/bits/memory_resource.h \
-  /usr/include/c++/13/bits/memoryfwd.h \
-  /usr/include/c++/13/bits/move.h \
-  /usr/include/c++/13/bits/nested_exception.h \
-  /usr/include/c++/13/bits/new_allocator.h \
-  /usr/include/c++/13/bits/node_handle.h \
-  /usr/include/c++/13/bits/ostream.tcc \
-  /usr/include/c++/13/bits/ostream_insert.h \
-  /usr/include/c++/13/bits/parse_numbers.h \
-  /usr/include/c++/13/bits/postypes.h \
-  /usr/include/c++/13/bits/predefined_ops.h \
-  /usr/include/c++/13/bits/ptr_traits.h \
-  /usr/include/c++/13/bits/quoted_string.h \
-  /usr/include/c++/13/bits/random.h \
-  /usr/include/c++/13/bits/random.tcc \
-  /usr/include/c++/13/bits/range_access.h \
-  /usr/include/c++/13/bits/refwrap.h \
-  /usr/include/c++/13/bits/requires_hosted.h \
-  /usr/include/c++/13/bits/shared_ptr.h \
-  /usr/include/c++/13/bits/shared_ptr_atomic.h \
-  /usr/include/c++/13/bits/shared_ptr_base.h \
-  /usr/include/c++/13/bits/specfun.h \
-  /usr/include/c++/13/bits/sstream.tcc \
-  /usr/include/c++/13/bits/std_abs.h \
-  /usr/include/c++/13/bits/std_function.h \
-  /usr/include/c++/13/bits/std_mutex.h \
-  /usr/include/c++/13/bits/std_thread.h \
-  /usr/include/c++/13/bits/stl_algo.h \
-  /usr/include/c++/13/bits/stl_algobase.h \
-  /usr/include/c++/13/bits/stl_bvector.h \
-  /usr/include/c++/13/bits/stl_construct.h \
-  /usr/include/c++/13/bits/stl_function.h \
-  /usr/include/c++/13/bits/stl_heap.h \
-  /usr/include/c++/13/bits/stl_iterator.h \
-  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
-  /usr/include/c++/13/bits/stl_iterator_base_types.h \
-  /usr/include/c++/13/bits/stl_list.h \
-  /usr/include/c++/13/bits/stl_map.h \
-  /usr/include/c++/13/bits/stl_multimap.h \
-  /usr/include/c++/13/bits/stl_multiset.h \
-  /usr/include/c++/13/bits/stl_numeric.h \
-  /usr/include/c++/13/bits/stl_pair.h \
-  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
-  /usr/include/c++/13/bits/stl_relops.h \
-  /usr/include/c++/13/bits/stl_set.h \
-  /usr/include/c++/13/bits/stl_tempbuf.h \
-  /usr/include/c++/13/bits/stl_tree.h \
-  /usr/include/c++/13/bits/stl_uninitialized.h \
-  /usr/include/c++/13/bits/stl_vector.h \
-  /usr/include/c++/13/bits/stream_iterator.h \
-  /usr/include/c++/13/bits/streambuf.tcc \
-  /usr/include/c++/13/bits/streambuf_iterator.h \
-  /usr/include/c++/13/bits/string_view.tcc \
-  /usr/include/c++/13/bits/stringfwd.h \
-  /usr/include/c++/13/bits/uniform_int_dist.h \
-  /usr/include/c++/13/bits/unique_lock.h \
-  /usr/include/c++/13/bits/unique_ptr.h \
-  /usr/include/c++/13/bits/unordered_map.h \
-  /usr/include/c++/13/bits/unordered_set.h \
-  /usr/include/c++/13/bits/uses_allocator.h \
-  /usr/include/c++/13/bits/uses_allocator_args.h \
-  /usr/include/c++/13/bits/utility.h \
-  /usr/include/c++/13/bits/vector.tcc \
-  /usr/include/c++/13/cassert \
-  /usr/include/c++/13/cctype \
-  /usr/include/c++/13/cerrno \
-  /usr/include/c++/13/chrono \
-  /usr/include/c++/13/climits \
-  /usr/include/c++/13/clocale \
-  /usr/include/c++/13/cmath \
-  /usr/include/c++/13/codecvt \
-  /usr/include/c++/13/compare \
-  /usr/include/c++/13/condition_variable \
-  /usr/include/c++/13/cstddef \
-  /usr/include/c++/13/cstdint \
-  /usr/include/c++/13/cstdio \
-  /usr/include/c++/13/cstdlib \
-  /usr/include/c++/13/cstring \
-  /usr/include/c++/13/ctime \
-  /usr/include/c++/13/cwchar \
-  /usr/include/c++/13/cwctype \
-  /usr/include/c++/13/debug/assertions.h \
-  /usr/include/c++/13/debug/debug.h \
-  /usr/include/c++/13/exception \
-  /usr/include/c++/13/experimental/source_location \
-  /usr/include/c++/13/ext/aligned_buffer.h \
-  /usr/include/c++/13/ext/alloc_traits.h \
-  /usr/include/c++/13/ext/atomicity.h \
-  /usr/include/c++/13/ext/concurrence.h \
-  /usr/include/c++/13/ext/numeric_traits.h \
-  /usr/include/c++/13/ext/string_conversions.h \
-  /usr/include/c++/13/ext/type_traits.h \
-  /usr/include/c++/13/filesystem \
-  /usr/include/c++/13/functional \
-  /usr/include/c++/13/future \
-  /usr/include/c++/13/initializer_list \
-  /usr/include/c++/13/iomanip \
-  /usr/include/c++/13/ios \
-  /usr/include/c++/13/iosfwd \
-  /usr/include/c++/13/istream \
-  /usr/include/c++/13/iterator \
-  /usr/include/c++/13/limits \
-  /usr/include/c++/13/list \
-  /usr/include/c++/13/locale \
-  /usr/include/c++/13/map \
-  /usr/include/c++/13/memory \
-  /usr/include/c++/13/memory_resource \
-  /usr/include/c++/13/mutex \
-  /usr/include/c++/13/new \
-  /usr/include/c++/13/numeric \
-  /usr/include/c++/13/optional \
-  /usr/include/c++/13/ostream \
-  /usr/include/c++/13/pstl/execution_defs.h \
-  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
-  /usr/include/c++/13/pstl/glue_memory_defs.h \
-  /usr/include/c++/13/pstl/glue_numeric_defs.h \
-  /usr/include/c++/13/pstl/pstl_config.h \
-  /usr/include/c++/13/random \
-  /usr/include/c++/13/ratio \
-  /usr/include/c++/13/set \
-  /usr/include/c++/13/shared_mutex \
-  /usr/include/c++/13/sstream \
-  /usr/include/c++/13/stdexcept \
-  /usr/include/c++/13/streambuf \
-  /usr/include/c++/13/string \
-  /usr/include/c++/13/string_view \
-  /usr/include/c++/13/system_error \
-  /usr/include/c++/13/tr1/bessel_function.tcc \
-  /usr/include/c++/13/tr1/beta_function.tcc \
-  /usr/include/c++/13/tr1/ell_integral.tcc \
-  /usr/include/c++/13/tr1/exp_integral.tcc \
-  /usr/include/c++/13/tr1/gamma.tcc \
-  /usr/include/c++/13/tr1/hypergeometric.tcc \
-  /usr/include/c++/13/tr1/legendre_function.tcc \
-  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
-  /usr/include/c++/13/tr1/poly_hermite.tcc \
-  /usr/include/c++/13/tr1/poly_laguerre.tcc \
-  /usr/include/c++/13/tr1/riemann_zeta.tcc \
-  /usr/include/c++/13/tr1/special_function_util.h \
-  /usr/include/c++/13/tuple \
-  /usr/include/c++/13/type_traits \
-  /usr/include/c++/13/typeinfo \
-  /usr/include/c++/13/unordered_map \
-  /usr/include/c++/13/unordered_set \
-  /usr/include/c++/13/utility \
-  /usr/include/c++/13/variant \
-  /usr/include/c++/13/vector \
-  /usr/include/c++/13/version \
-  /usr/include/ctype.h \
-  /usr/include/endian.h \
-  /usr/include/errno.h \
-  /usr/include/features-time64.h \
-  /usr/include/features.h \
-  /usr/include/libintl.h \
-  /usr/include/limits.h \
-  /usr/include/linux/errno.h \
-  /usr/include/linux/limits.h \
-  /usr/include/locale.h \
-  /usr/include/pthread.h \
-  /usr/include/sched.h \
-  /usr/include/stdc-predef.h \
-  /usr/include/stdint.h \
-  /usr/include/stdio.h \
-  /usr/include/stdlib.h \
-  /usr/include/string.h \
-  /usr/include/strings.h \
-  /usr/include/time.h \
-  /usr/include/wchar.h \
-  /usr/include/wctype.h \
-  /usr/include/x86_64-linux-gnu/asm/errno.h \
-  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
-  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
-  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
-  /usr/include/x86_64-linux-gnu/bits/endian.h \
-  /usr/include/x86_64-linux-gnu/bits/endianness.h \
-  /usr/include/x86_64-linux-gnu/bits/errno.h \
-  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
-  /usr/include/x86_64-linux-gnu/bits/floatn.h \
-  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
-  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/locale.h \
-  /usr/include/x86_64-linux-gnu/bits/long-double.h \
-  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
-  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
-  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
-  /usr/include/x86_64-linux-gnu/bits/sched.h \
-  /usr/include/x86_64-linux-gnu/bits/select.h \
-  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
-  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
-  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
-  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
-  /usr/include/x86_64-linux-gnu/bits/time.h \
-  /usr/include/x86_64-linux-gnu/bits/time64.h \
-  /usr/include/x86_64-linux-gnu/bits/timesize.h \
-  /usr/include/x86_64-linux-gnu/bits/timex.h \
-  /usr/include/x86_64-linux-gnu/bits/types.h \
-  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
-  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
-  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
-  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
-  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
-  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
-  /usr/include/x86_64-linux-gnu/bits/wchar.h \
-  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
-  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
-  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
-  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
-  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
-  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
-  /usr/include/x86_64-linux-gnu/sys/select.h \
-  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
-  /usr/include/x86_64-linux-gnu/sys/types.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/adxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxbf16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxcomplexintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxfp16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxint8intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxtileintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx2intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx5124fmapsintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx5124vnniwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bf16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bf16vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bitalgintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512cdintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512dqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512erintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fp16intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fp16vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmavlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512pfintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmi2intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmi2vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmiintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmivlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vlbwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vldqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vnniintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vnnivlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vp2intersectintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vp2intersectvlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vpopcntdqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vpopcntdqvlintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxifmaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxneconvertintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxvnniint8intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/avxvnniintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/bmi2intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/bmiintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/cetintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/cldemoteintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/clflushoptintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/clwbintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/clzerointrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/cmpccxaddintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/emmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/enqcmdintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/f16cintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/fmaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/fxsrintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/gfniintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/hresetintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/ia32intrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/immintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/keylockerintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/lwpintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/lzcntintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mm_malloc.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/movdirintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/pconfigintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/pkuintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/pmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/popcntintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/prfchiintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/prfchwintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/raointintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/rdseedintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/rtmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/serializeintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/sgxintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/tmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/tsxldtrkintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/uintrintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/vaesintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/vpclmulqdqintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/waitpkgintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/wbnoinvdintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/wmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/x86gprintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsavecintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveoptintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xsavesintrin.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/xtestintrin.h \
-  /usr/share/cmake-3.28/Modules/CMakeCXXCompiler.cmake.in \
-  /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp \
-  /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeCompilerIdDetection.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompileFeatures.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeFindBinUtils.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeParseImplicitIncludeInfo.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeParseImplicitLinkInfo.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeParseLibraryArchitecture.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeSystem.cmake.in \
-  /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeTestCompilerCommon.cmake \
-  /usr/share/cmake-3.28/Modules/CMakeUnixFindMake.cmake \
-  /usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake \
-  /usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake \
-  /usr/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake \
-  /usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/ARMCC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/ARMClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/AppleClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Borland-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompilerInternal.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Cray-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/CrayClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Embarcadero-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Fujitsu-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GHS-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/HP-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IAR-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/MSVC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/NVHPC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/NVIDIA-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/OrangeC-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/PGI-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/PathScale-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/SCO-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Tasking-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/Watcom-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/XL-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake-3.28/Modules/ExternalProject/shared_internal_commands.cmake \
-  /usr/share/cmake-3.28/Modules/FeatureSummary.cmake \
-  /usr/share/cmake-3.28/Modules/FetchContent.cmake \
-  /usr/share/cmake-3.28/Modules/FetchContent/CMakeLists.cmake.in \
-  /usr/share/cmake-3.28/Modules/FindOpenGL.cmake \
-  /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake \
-  /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake \
-  /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake \
-  /usr/share/cmake-3.28/Modules/FindThreads.cmake \
-  /usr/share/cmake-3.28/Modules/FindVulkan.cmake \
-  /usr/share/cmake-3.28/Modules/GNUInstallDirs.cmake \
-  /usr/share/cmake-3.28/Modules/GoogleTest.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/CheckFlagCommonConfig.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake \
-  /usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake \
-  /usr/share/cmake-3.28/Modules/MacroAddFileDependencies.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-Determine-CXX.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/Linux.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake \
-  /home/emily/repo-Team5/CMakeLists.txt \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QAbstractItemModel \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDeadlineTimer \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDir \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QEvent \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QFile \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QHash \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QList \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMap \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMargins \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QString \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringList \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCore \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCoreDepends \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20algorithm.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20chrono.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20map.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20vector.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23functional.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q26numeric.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractitemmodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractnativeeventfilter.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanimationgroup.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qapplicationstatic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydataops.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydatapointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassociativeiterable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomicscopedvaluerollback.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbitarray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbuffer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraymatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcache.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcalendar.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborarray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborcommon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcbormap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstreamreader.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstreamwriter.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborvalue.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchar.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchronotimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcollator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcommandlineoption.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcommandlineparser.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompilerdetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconcatenatetablesproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconfig.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerfwd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcryptographichash.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdir.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdiriterator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdirlisting.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeasingcurve.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexception.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfactoryinterface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfiledevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileselector.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfilesystemwatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qflags.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfloat16.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionaltools_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuture.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuture_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfutureinterface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuturesynchronizer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuturewatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qgenericatomic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobalstatic.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhashfunctions.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qidentityproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qitemselectionmodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonarray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsondocument.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonobject.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonparseerror.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonvalue.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringmatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlibrary.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlibraryinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlockfile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlogging.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qloggingcategory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmalloc.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmargins.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmessageauthenticationcode.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetacontainer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetaobject.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimedata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimedatabase.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimetype.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmutex.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectcleanuphandler.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoperatingsystemversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qparallelanimationgroup.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpauseanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpermissions.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qplugin.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpluginloader.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocess.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpromise.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qproperty.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpropertyanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpropertyprivate.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qqueue.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrandom.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qreadwritelock.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qregularexpression.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qresource.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qresultstore.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrunnable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsavefile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedvaluerollback.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsemaphore.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsequentialanimationgroup.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsequentialiterable.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qset.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsettings.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedmemory.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsignalmapper.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsimd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsize.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsocketnotifier.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsortfilterproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstack.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstandardpaths.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstaticlatin1stringmatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstdlibdetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstorageinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringbuilder.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringfwd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlistmodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringliteral.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringmatcher.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringtokenizer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsysinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemdetection.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemsemaphore.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtaggedpointer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtclasshelpermacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfigmacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationdefinitions.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtemporarydir.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtemporaryfile.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtestsupport_core.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextboundaryfinder.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qthread.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qthreadpool.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qthreadstorage.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimeline.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtipccommon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtnoop.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtranslator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtransposeproxymodel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtsan_impl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtsymbolmacros.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttypetraits.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypeinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtyperevision.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypes.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurl.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurlquery.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/quuid.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariantanimation.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarianthash.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariantlist.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariantmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarlengtharray.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvector.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversionnumber.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversiontagging.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qwaitcondition.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qwineventnotifier.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxmlstream.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxpfunctional.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxptype_traits.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qyieldcpu.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QBrush \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QColor \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QFont \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QIcon \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QImage \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QPixmap \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QTransform \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qaction.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcolor.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qeventpoint.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfont.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputdevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpen.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixelformat.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixmap.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpointingdevice.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qregion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qscreen.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qscreen_platform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurface.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurfaceformat.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtestsupport_gui.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextcursor.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextdocument.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextformat.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextoption.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvalidator.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvector2d.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvector3d.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvector4d.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qvectornd.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindow.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/QSignalSpy \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/QtTest \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/QtTestDepends \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qabstractitemmodeltester.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qbenchmark.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qbenchmarkmetric.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qsignalspy.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest_gui.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest_widgets.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestassert.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestcase.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestdata.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesteventloop.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestkeyboard.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestmouse.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestspontaneevent.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestsystem.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesttostring.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesttouch.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestwheel.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestlib-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestversion.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QCheckBox \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLineEdit \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSizePolicy \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSpinBox \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractitemdelegate.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractitemview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractslider.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractspinbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qcheckbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialog.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialogbuttonbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlineedit.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlistview.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qrubberband.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qslider.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qspinbox.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstyle.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstyleoption.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabbar.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabwidget.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtestsupport_widgets.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/3rdparty/kwin/FindXKB.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/FindWrapAtomic.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/FindWrapOpenGL.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Config.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigExtras.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Dependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Targets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtFeature.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtFeatureCommon.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtInstallPaths.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicAndroidHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicAppleHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicExternalProjectHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicFindPackageHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicGitHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicPluginHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomAttributionHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomDepHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomFileHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomLicenseHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomPurlHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomPythonHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomQtEntityHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomSystemDepHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicTargetHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicTestHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreMacros.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusMacros.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QGifPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWebpPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/QtTestProperties.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsPlugins.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateVersionlessAliasTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsAdditionalTargetInfo.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersionImpl.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-release.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
-  /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-  /home/emily/repo-Team5/Project2/src/MainWindow.cpp \
-  /home/emily/repo-Team5/Project2/src/MainWindow.h \
-  /home/emily/repo-Team5/Project2/src/mainwindow.ui \
-  /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp \
-  CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
-  CMakeFiles/3.28.3/CMakeSystem.cmake \
-  MainWindowTest_autogen/moc_predefs.h \
-  /usr/bin/cmake \
-  /usr/include/alloca.h \
-  /usr/include/asm-generic/errno-base.h \
-  /usr/include/asm-generic/errno.h \
-  /usr/include/assert.h \
-  /usr/include/c++/13/algorithm \
-  /usr/include/c++/13/array \
-  /usr/include/c++/13/atomic \
-  /usr/include/c++/13/backward/auto_ptr.h \
-  /usr/include/c++/13/backward/binders.h \
-  /usr/include/c++/13/bit \
-  /usr/include/c++/13/bits/algorithmfwd.h \
-  /usr/include/c++/13/bits/align.h \
-  /usr/include/c++/13/bits/alloc_traits.h \
-  /usr/include/c++/13/bits/allocated_ptr.h \
-  /usr/include/c++/13/bits/allocator.h \
-  /usr/include/c++/13/bits/atomic_base.h \
-  /usr/include/c++/13/bits/atomic_futex.h \
-  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
-  /usr/include/c++/13/bits/basic_ios.h \
-  /usr/include/c++/13/bits/basic_ios.tcc \
-  /usr/include/c++/13/bits/basic_string.h \
-  /usr/include/c++/13/bits/basic_string.tcc \
-  /usr/include/c++/13/bits/char_traits.h \
-  /usr/include/c++/13/bits/charconv.h \
-  /usr/include/c++/13/bits/chrono.h \
-  /usr/include/c++/13/bits/codecvt.h \
-  /usr/include/c++/13/bits/concept_check.h \
-  /usr/include/c++/13/bits/cpp_type_traits.h \
-  /usr/include/c++/13/bits/cxxabi_forced.h \
-  /usr/include/c++/13/bits/cxxabi_init_exception.h \
-  /usr/include/c++/13/bits/enable_special_members.h \
-  /usr/include/c++/13/bits/erase_if.h \
-  /usr/include/c++/13/bits/exception.h \
-  /usr/include/c++/13/bits/exception_defines.h \
-  /usr/include/c++/13/bits/exception_ptr.h \
-  /usr/include/c++/13/bits/fs_dir.h \
-  /usr/include/c++/13/bits/fs_fwd.h \
-  /usr/include/c++/13/bits/fs_ops.h \
-  /usr/include/c++/13/bits/fs_path.h \
-  /usr/include/c++/13/bits/functexcept.h \
-  /usr/include/c++/13/bits/functional_hash.h \
-  /usr/include/c++/13/bits/hash_bytes.h \
-  /usr/include/c++/13/bits/hashtable.h \
-  /usr/include/c++/13/bits/hashtable_policy.h \
-  /usr/include/c++/13/bits/invoke.h \
-  /usr/include/c++/13/bits/ios_base.h \
-  /usr/include/c++/13/bits/istream.tcc \
-  /usr/include/c++/13/bits/list.tcc \
-  /usr/include/c++/13/bits/locale_classes.h \
-  /usr/include/c++/13/bits/locale_classes.tcc \
-  /usr/include/c++/13/bits/locale_conv.h \
-  /usr/include/c++/13/bits/locale_facets.h \
-  /usr/include/c++/13/bits/locale_facets.tcc \
-  /usr/include/c++/13/bits/locale_facets_nonio.h \
-  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
-  /usr/include/c++/13/bits/localefwd.h \
-  /usr/include/c++/13/bits/memory_resource.h \
-  /usr/include/c++/13/bits/memoryfwd.h \
-  /usr/include/c++/13/bits/move.h \
-  /usr/include/c++/13/bits/nested_exception.h \
-  /usr/include/c++/13/bits/new_allocator.h \
-  /usr/include/c++/13/bits/node_handle.h \
-  /usr/include/c++/13/bits/ostream.tcc \
-  /usr/include/c++/13/bits/ostream_insert.h \
-  /usr/include/c++/13/bits/parse_numbers.h \
-  /usr/include/c++/13/bits/postypes.h \
-  /usr/include/c++/13/bits/predefined_ops.h \
-  /usr/include/c++/13/bits/ptr_traits.h \
-  /usr/include/c++/13/bits/quoted_string.h \
-  /usr/include/c++/13/bits/random.h \
-  /usr/include/c++/13/bits/random.tcc \
-  /usr/include/c++/13/bits/range_access.h \
-  /usr/include/c++/13/bits/refwrap.h \
-  /usr/include/c++/13/bits/requires_hosted.h \
-  /usr/include/c++/13/bits/shared_ptr.h \
-  /usr/include/c++/13/bits/shared_ptr_atomic.h \
-  /usr/include/c++/13/bits/shared_ptr_base.h \
-  /usr/include/c++/13/bits/specfun.h \
-  /usr/include/c++/13/bits/sstream.tcc \
-  /usr/include/c++/13/bits/std_abs.h \
-  /usr/include/c++/13/bits/std_function.h \
-  /usr/include/c++/13/bits/std_mutex.h \
-  /usr/include/c++/13/bits/std_thread.h \
-  /usr/include/c++/13/bits/stl_algo.h \
-  /usr/include/c++/13/bits/stl_algobase.h \
-  /usr/include/c++/13/bits/stl_bvector.h \
-  /usr/include/c++/13/bits/stl_construct.h \
-  /usr/include/c++/13/bits/stl_function.h \
-  /usr/include/c++/13/bits/stl_heap.h \
-  /usr/include/c++/13/bits/stl_iterator.h \
-  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
-  /usr/include/c++/13/bits/stl_iterator_base_types.h \
-  /usr/include/c++/13/bits/stl_list.h \
-  /usr/include/c++/13/bits/stl_map.h \
-  /usr/include/c++/13/bits/stl_multimap.h \
-  /usr/include/c++/13/bits/stl_multiset.h \
-  /usr/include/c++/13/bits/stl_numeric.h \
-  /usr/include/c++/13/bits/stl_pair.h \
-  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
-  /usr/include/c++/13/bits/stl_relops.h \
-  /usr/include/c++/13/bits/stl_set.h \
-  /usr/include/c++/13/bits/stl_tempbuf.h \
-  /usr/include/c++/13/bits/stl_tree.h \
-  /usr/include/c++/13/bits/stl_uninitialized.h \
-  /usr/include/c++/13/bits/stl_vector.h \
-  /usr/include/c++/13/bits/stream_iterator.h \
-  /usr/include/c++/13/bits/streambuf.tcc \
-  /usr/include/c++/13/bits/streambuf_iterator.h \
-  /usr/include/c++/13/bits/string_view.tcc \
-  /usr/include/c++/13/bits/stringfwd.h \
-  /usr/include/c++/13/bits/uniform_int_dist.h \
-  /usr/include/c++/13/bits/unique_lock.h \
-  /usr/include/c++/13/bits/unique_ptr.h \
-  /usr/include/c++/13/bits/unordered_map.h \
-  /usr/include/c++/13/bits/unordered_set.h \
-  /usr/include/c++/13/bits/uses_allocator.h \
-  /usr/include/c++/13/bits/uses_allocator_args.h \
-  /usr/include/c++/13/bits/utility.h \
-  /usr/include/c++/13/bits/vector.tcc \
-  /usr/include/c++/13/cassert \
-  /usr/include/c++/13/cctype \
-  /usr/include/c++/13/cerrno \
-  /usr/include/c++/13/chrono \
-  /usr/include/c++/13/climits \
-  /usr/include/c++/13/clocale \
-  /usr/include/c++/13/cmath \
-  /usr/include/c++/13/codecvt \
-  /usr/include/c++/13/compare \
-  /usr/include/c++/13/condition_variable \
-  /usr/include/c++/13/cstddef \
-  /usr/include/c++/13/cstdint \
-  /usr/include/c++/13/cstdio \
-  /usr/include/c++/13/cstdlib \
-  /usr/include/c++/13/cstring \
-  /usr/include/c++/13/ctime \
-  /usr/include/c++/13/cwchar \
-  /usr/include/c++/13/cwctype \
-  /usr/include/c++/13/debug/assertions.h \
-  /usr/include/c++/13/debug/debug.h \
-  /usr/include/c++/13/exception \
-  /usr/include/c++/13/experimental/source_location \
-  /usr/include/c++/13/ext/aligned_buffer.h \
-  /usr/include/c++/13/ext/alloc_traits.h \
-  /usr/include/c++/13/ext/atomicity.h \
-  /usr/include/c++/13/ext/concurrence.h \
-  /usr/include/c++/13/ext/numeric_traits.h \
-  /usr/include/c++/13/ext/string_conversions.h \
-  /usr/include/c++/13/ext/type_traits.h \
-  /usr/include/c++/13/filesystem \
-  /usr/include/c++/13/functional \
-  /usr/include/c++/13/future \
-  /usr/include/c++/13/initializer_list \
-  /usr/include/c++/13/iomanip \
-  /usr/include/c++/13/ios \
-  /usr/include/c++/13/iosfwd \
-  /usr/include/c++/13/istream \
-  /usr/include/c++/13/iterator \
-  /usr/include/c++/13/limits \
-  /usr/include/c++/13/list \
-  /usr/include/c++/13/locale \
-  /usr/include/c++/13/map \
-  /usr/include/c++/13/memory \
-  /usr/include/c++/13/memory_resource \
-  /usr/include/c++/13/mutex \
-  /usr/include/c++/13/new \
-  /usr/include/c++/13/numeric \
-  /usr/include/c++/13/optional \
-  /usr/include/c++/13/ostream \
-  /usr/include/c++/13/pstl/execution_defs.h \
-  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
-  /usr/include/c++/13/pstl/glue_memory_defs.h \
-  /usr/include/c++/13/pstl/glue_numeric_defs.h \
-  /usr/include/c++/13/pstl/pstl_config.h \
-  /usr/include/c++/13/random \
-  /usr/include/c++/13/ratio \
-  /usr/include/c++/13/set \
-  /usr/include/c++/13/shared_mutex \
-  /usr/include/c++/13/sstream \
-  /usr/include/c++/13/stdexcept \
-  /usr/include/c++/13/streambuf \
-  /usr/include/c++/13/string \
-  /usr/include/c++/13/string_view \
-  /usr/include/c++/13/system_error \
-  /usr/include/c++/13/tr1/bessel_function.tcc \
-  /usr/include/c++/13/tr1/beta_function.tcc \
-  /usr/include/c++/13/tr1/ell_integral.tcc \
-  /usr/include/c++/13/tr1/exp_integral.tcc \
-  /usr/include/c++/13/tr1/gamma.tcc \
-  /usr/include/c++/13/tr1/hypergeometric.tcc \
-  /usr/include/c++/13/tr1/legendre_function.tcc \
-  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
-  /usr/include/c++/13/tr1/poly_hermite.tcc \
-  /usr/include/c++/13/tr1/poly_laguerre.tcc \
-  /usr/include/c++/13/tr1/riemann_zeta.tcc \
-  /usr/include/c++/13/tr1/special_function_util.h \
-  /usr/include/c++/13/tuple \
-  /usr/include/c++/13/type_traits \
-  /usr/include/c++/13/typeinfo \
-  /usr/include/c++/13/unordered_map \
-  /usr/include/c++/13/unordered_set \
-  /usr/include/c++/13/utility \
-  /usr/include/c++/13/variant \
-  /usr/include/c++/13/vector \
-  /usr/include/c++/13/version \
-  /usr/include/ctype.h \
-  /usr/include/endian.h \
-  /usr/include/errno.h \
-  /usr/include/features-time64.h \
-  /usr/include/features.h \
-  /usr/include/libintl.h \
-  /usr/include/limits.h \
-  /usr/include/linux/errno.h \
-  /usr/include/linux/limits.h \
-  /usr/include/locale.h \
-  /usr/include/pthread.h \
-  /usr/include/sched.h \
-  /usr/include/stdc-predef.h \
-  /usr/include/stdint.h \
-  /usr/include/stdio.h \
-  /usr/include/stdlib.h \
-  /usr/include/string.h \
-  /usr/include/strings.h \
-  /usr/include/time.h \
-  /usr/include/wchar.h \
-  /usr/include/wctype.h \
-  /usr/include/x86_64-linux-gnu/asm/errno.h \
-  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
-  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
-  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
-  /usr/include/x86_64-linux-gnu/bits/endian.h \
-  /usr/include/x86_64-linux-gnu/bits/endianness.h \
-  /usr/include/x86_64-linux-gnu/bits/errno.h \
-  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
-  /usr/include/x86_64-linux-gnu/bits/floatn.h \
-  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
-  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/locale.h \
-  /usr/include/x86_64-linux-gnu/bits/long-double.h \
-  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
-  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
-  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
-  /usr/include/x86_64-linux-gnu/bits/sched.h \
-  /usr/include/x86_64-linux-gnu/bits/select.h \
-  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
-  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
-  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
-  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
-  /usr/include/x86_64-linux-gnu/bits/time.h \
-  /usr/include/x86_64-linux-gnu/bits/time64.h \
-  /usr/include/x86_64-linux-gnu/bits/timesize.h \
-  /usr/include/x86_64-linux-gnu/bits/timex.h \
-  /usr/include/x86_64-linux-gnu/bits/types.h \
-  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
-  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
-  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
-  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
-  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
-  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
-  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
-  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
-  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
-  /usr/include/x86_64-linux-gnu/bits/wchar.h \
-  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
-  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
-  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
@@ -3629,7 +1255,9 @@ MainWindowTest_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: MainWindowTest_autogen/mocs_compilation.cpp \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDir \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QFile \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20algorithm.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
@@ -3639,6 +1267,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23type_traits.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractitemmodel.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
@@ -3649,6 +1278,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
@@ -3666,13 +1296,19 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdir.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdirlisting.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfile.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfiledevice.h \
@@ -3704,6 +1340,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
@@ -3712,6 +1349,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
@@ -3752,6 +1390,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \
@@ -3780,8 +1419,11 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
@@ -3796,21 +1438,44 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialog.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialogbuttonbox.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabwidget.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/HelpPage.h \
+  /home/emily/repo-Team5/Project2/src/Input.h \
+  /home/emily/repo-Team5/Project2/src/Interface.h \
   /home/emily/repo-Team5/Project2/src/MainWindow.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /home/emily/repo-Team5/Project2/src/VotingPage.h \
+  MainWindowTest_autogen/HY3EVO4IVP/moc_HelpPage.cpp \
+  MainWindowTest_autogen/HY3EVO4IVP/moc_Interface.cpp \
   MainWindowTest_autogen/HY3EVO4IVP/moc_MainWindow.cpp \
+  MainWindowTest_autogen/HY3EVO4IVP/moc_ResultsPage.cpp \
+  MainWindowTest_autogen/HY3EVO4IVP/moc_VotingPage.cpp \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
@@ -3849,6 +1514,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /usr/include/c++/13/bits/fs_fwd.h \
   /usr/include/c++/13/bits/fs_ops.h \
   /usr/include/c++/13/bits/fs_path.h \
+  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -3879,6 +1545,8 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /usr/include/c++/13/bits/predefined_ops.h \
   /usr/include/c++/13/bits/ptr_traits.h \
   /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/random.h \
+  /usr/include/c++/13/bits/random.tcc \
   /usr/include/c++/13/bits/range_access.h \
   /usr/include/c++/13/bits/refwrap.h \
   /usr/include/c++/13/bits/requires_hosted.h \
@@ -3952,11 +1620,13 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
   /usr/include/c++/13/filesystem \
+  /usr/include/c++/13/fstream \
   /usr/include/c++/13/functional \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/iomanip \
   /usr/include/c++/13/ios \
   /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
   /usr/include/c++/13/istream \
   /usr/include/c++/13/iterator \
   /usr/include/c++/13/limits \
@@ -3973,6 +1643,7 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /usr/include/c++/13/pstl/glue_memory_defs.h \
   /usr/include/c++/13/pstl/glue_numeric_defs.h \
   /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/random \
   /usr/include/c++/13/ratio \
   /usr/include/c++/13/set \
   /usr/include/c++/13/sstream \
@@ -4102,8 +1773,10 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
@@ -4112,6 +1785,2020 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: Mai
   /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.o: /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.o: /home/emily/repo-Team5/Project2/src/Ballot.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.o: /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.o: /home/emily/repo-Team5/Project2/src/Candidate.cpp \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.o: /home/emily/repo-Team5/Project2/src/HelpPage.cpp \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydataops.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydatapointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchar.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompilerdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconfig.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qflags.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfloat16.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionaltools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qgenericatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobalstatic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhashfunctions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlogging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmalloc.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmargins.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetacontainer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qset.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsize.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstdlibdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringbuilder.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringliteral.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringmatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringtokenizer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsysinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtaggedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtclasshelpermacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfigmacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationdefinitions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtnoop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttypetraits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypeinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypes.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarlengtharray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversiontagging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxptype_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qyieldcpu.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qaction.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcolor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfont.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpen.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixelformat.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qregion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextcursor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextdocument.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextformat.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextoption.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QTextBrowser \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtextbrowser.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtextedit.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/HelpPage.h \
+  MainWindowTest_autogen/include/ui_helppage.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_multiset.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_set.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/unordered_set.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cassert \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/climits \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/set \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/unordered_set \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.o: /home/emily/repo-Team5/Project2/src/Input.cpp \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/Input.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/random.h \
+  /usr/include/c++/13/bits/random.tcc \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/random \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.o: /home/emily/repo-Team5/Project2/src/Interface.cpp \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDir \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QFile \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractitemmodel.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydataops.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydatapointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcalendar.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchar.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompilerdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconfig.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdir.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdirlisting.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfile.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfiledevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qflags.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfloat16.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionaltools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qgenericatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobalstatic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhashfunctions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlogging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmalloc.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmargins.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetacontainer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qset.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsize.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstdlibdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringbuilder.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlistmodel.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringliteral.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringmatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringtokenizer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsysinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtaggedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtclasshelpermacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfigmacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationdefinitions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtnoop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttypetraits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypeinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypes.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarlengtharray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversiontagging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxptype_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qyieldcpu.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qaction.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcolor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfont.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixelformat.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qregion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QStackedWidget \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialog.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialogbuttonbox.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstackedwidget.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabwidget.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/HelpPage.h \
+  /home/emily/repo-Team5/Project2/src/Input.h \
+  /home/emily/repo-Team5/Project2/src/Interface.h \
+  /home/emily/repo-Team5/Project2/src/MainWindow.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /home/emily/repo-Team5/Project2/src/VotingPage.h \
+  MainWindowTest_autogen/include/ui_interface.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fs_dir.h \
+  /usr/include/c++/13/bits/fs_fwd.h \
+  /usr/include/c++/13/bits/fs_ops.h \
+  /usr/include/c++/13/bits/fs_path.h \
+  /usr/include/c++/13/bits/fstream.tcc \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/random.h \
+  /usr/include/c++/13/bits/random.tcc \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_multiset.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_set.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/unordered_set.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cassert \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/climits \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/codecvt \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/filesystem \
+  /usr/include/c++/13/fstream \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/random \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/set \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/unordered_set \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
@@ -4669,6 +4356,2090 @@ CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o: /home/emily/repo-Te
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
 
+CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.o: /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.o: /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.o: /home/emily/repo-Team5/Project2/src/ResultsPage.cpp \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydataops.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydatapointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchar.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompilerdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconfig.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qflags.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfloat16.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionaltools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qgenericatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobalstatic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhashfunctions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlogging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmalloc.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmargins.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetacontainer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qset.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsize.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstdlibdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringbuilder.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringliteral.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringmatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringtokenizer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsysinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtaggedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtclasshelpermacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfigmacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationdefinitions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtnoop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttypetraits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypeinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypes.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarlengtharray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversiontagging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxptype_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qyieldcpu.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qaction.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcolor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfont.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpen.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpicture.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixelformat.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qregion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextcursor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextdocument.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextformat.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextoption.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLabel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QTextBrowser \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlabel.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtextbrowser.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtextedit.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  MainWindowTest_autogen/include/ui_resultspage.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_multiset.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_set.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/unordered_set.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cassert \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/climits \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/set \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/unordered_set \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.o: /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.o: /home/emily/repo-Team5/Project2/src/STVVoting.cpp \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/random.h \
+  /usr/include/c++/13/bits/random.tcc \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/random \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.o: /home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/linux/errno.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+
+CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.o: /home/emily/repo-Team5/Project2/src/VotingPage.cpp \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20functional.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23utility.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydataops.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydatapointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qchar.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompilerdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconfig.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainerinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontainertools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcontiguouscache.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdarwinhelpers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatastream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qflags.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfloat16.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionaltools_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfunctionpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qgenericatomic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qglobalstatic.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhashfunctions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlogging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmalloc.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmargins.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmath.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetacontainer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qminmax.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnamespace.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnumeric.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpoint.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qprocessordetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrect.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qset.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsize.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstdlibdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringbuilder.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringfwd.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlist.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringliteral.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringmatcher.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringtokenizer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsysinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemdetection.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtaggedpointer.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtclasshelpermacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfigmacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcoreglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationdefinitions.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtenvironmentvariables.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtformat_impl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmetamacros.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtnoop.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttypetraits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypeinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtypes.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qurl.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvariant.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qvarlengtharray.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qversiontagging.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxptype_traits.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qyieldcpu.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qaction.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcolor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfont.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontinfo.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontmetrics.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qfontvariableaxis.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qicon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qimage.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpaintdevice.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpicture.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixelformat.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpixmap.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qregion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextdocument.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtguiglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLabel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlabel.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgets-config.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/VotingPage.h \
+  MainWindowTest_autogen/include/ui_votingpage.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_multiset.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_set.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/unordered_set.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cassert \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/climits \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/set \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/unordered_set \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
 CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QAbstractItemModel \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDeadlineTimer \
@@ -4682,12 +6453,14 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QString \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringList \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCore \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCoreDepends \
@@ -5045,9 +6818,11 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestlib-config.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QCheckBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLineEdit \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSizePolicy \
@@ -5066,6 +6841,7 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlineedit.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlistview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qrubberband.h \
@@ -5081,7 +6857,21 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/HelpPage.h \
+  /home/emily/repo-Team5/Project2/src/Input.h \
+  /home/emily/repo-Team5/Project2/src/Interface.h \
   /home/emily/repo-Team5/Project2/src/MainWindow.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /home/emily/repo-Team5/Project2/src/VotingPage.h \
   MainWindowTest_autogen/include/MainWindowTest.moc \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
@@ -5122,6 +6912,7 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /usr/include/c++/13/bits/fs_fwd.h \
   /usr/include/c++/13/bits/fs_ops.h \
   /usr/include/c++/13/bits/fs_path.h \
+  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -5232,12 +7023,14 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
   /usr/include/c++/13/filesystem \
+  /usr/include/c++/13/fstream \
   /usr/include/c++/13/functional \
   /usr/include/c++/13/future \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/iomanip \
   /usr/include/c++/13/ios \
   /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
   /usr/include/c++/13/istream \
   /usr/include/c++/13/iterator \
   /usr/include/c++/13/limits \
@@ -5387,8 +7180,10 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
@@ -5508,13 +7303,23 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: /home/emily
   /usr/lib/gcc/x86_64-linux-gnu/13/include/xtestintrin.h
 
 
-MainWindowTest_autogen/include/MainWindowTest.moc:
+MainWindowTest_autogen/include/ui_votingpage.h:
 
 MainWindowTest_autogen/include/ui_mainwindow.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLabel:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpicture.h:
+
+MainWindowTest_autogen/include/ui_interface.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstackedwidget.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QStackedWidget:
+
+MainWindowTest_autogen/include/ui_helppage.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtextbrowser.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h:
 
@@ -5534,7 +7339,11 @@ MainWindowTest_autogen/include/ui_mainwindow.h:
 
 /usr/include/c++/13/stdlib.h:
 
-MainWindowTest_autogen/HY3EVO4IVP/moc_MainWindow.cpp:
+MainWindowTest_autogen/HY3EVO4IVP/moc_ResultsPage.cpp:
+
+MainWindowTest_autogen/HY3EVO4IVP/moc_Interface.cpp:
+
+MainWindowTest_autogen/HY3EVO4IVP/moc_HelpPage.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmochelpers.h:
 
@@ -5579,8 +7388,6 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 /usr/share/cmake-3.28/Modules/Compiler/XL-CXX-DetermineCompiler.cmake:
 
 /usr/share/cmake-3.28/Modules/Compiler/Tasking-DetermineCompiler.cmake:
-
-/usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake:
 
 /usr/share/cmake-3.28/Modules/Compiler/PathScale-DetermineCompiler.cmake:
 
@@ -5666,17 +7473,61 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/xsavesintrin.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtextedit.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveoptintrin.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/wmmintrin.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/wbnoinvdintrin.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets.cmake:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/waitpkgintrin.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets-release.cmake:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/vpclmulqdqintrin.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemsemaphore.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/vaesintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/uintrintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/tsxldtrkintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/tmmintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/serializeintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/rtmintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/prfchiintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/pkuintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/pconfigintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitxintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/movdirintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/lzcntintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/lwpintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/keylockerintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/immintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/hresetintrin.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/fxsrintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets-release.cmake:
 
@@ -5720,8 +7571,6 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersionImpl.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusVersionlessAliasTargets.cmake:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets-release.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusMacros.cmake:
@@ -5760,6 +7609,8 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomSystemDepHelpers.cmake:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtransposeproxymodel.h:
 
 /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake:
@@ -5786,13 +7637,11 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /usr/include/c++/13/bits/locale_classes.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/lwpintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomDepHelpers.cmake:
+
+/home/emily/repo-Team5/Project2/src/HelpPage.h:
 
 /usr/include/c++/13/cassert:
 
@@ -5805,8 +7654,6 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicGitHelpers.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/prfchiintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsVersionlessTargets.cmake:
 
@@ -5840,8 +7687,6 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpauseanimation.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/keylockerintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qspinbox.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetatype.h:
@@ -5855,8 +7700,6 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-release.cmake:
 
 /usr/include/c++/13/future:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginConfig.cmake:
 
@@ -5892,7 +7735,9 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestexports.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestwheel.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstream.h:
 
@@ -5916,6 +7761,10 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest.h:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/pmmintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qsignalspy.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestVersionlessAliasTargets.cmake:
 
 /usr/include/c++/13/bits/stl_iterator.h:
@@ -5936,8 +7785,6 @@ MainWindowTest_autogen/mocs_compilation.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindowdefs.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindow.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qbenchmarkmetric.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets.cmake:
@@ -5950,6 +7797,10 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextcursor.h:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/raointintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtestsupport_gui.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter_base.h:
 
 /usr/include/c++/13/cstring:
@@ -5958,13 +7809,15 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurface.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qscreen.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgba64.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsondocument.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginConfig.cmake:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets-release.cmake:
 
@@ -6015,8 +7868,6 @@ MainWindowTest_autogen/moc_predefs.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbrush.h:
 
 /usr/include/c++/13/utility:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/uintrintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QTransform:
 
@@ -6076,8 +7927,6 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpromise.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/vaesintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtextoption.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtversionchecks.h:
@@ -6088,11 +7937,17 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets-release.cmake:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtresource.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets.cmake:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtpreprocessorsupport.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtipccommon.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateAdditionalTargetInfo.cmake:
 
@@ -6108,23 +7963,21 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuturewatcher.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake:
 
 /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets.cmake:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmimetype.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfuturesynchronizer.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetaobject.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h:
 
 /usr/include/c++/13/iosfwd:
 
@@ -6135,6 +7988,8 @@ MainWindowTest_autogen/moc_predefs.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCore:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonarray.h:
+
+MainWindowTest_autogen/include/ui_resultspage.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h:
 
@@ -6168,19 +8023,15 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtransform.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfactoryinterface.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QString:
 
 /usr/include/x86_64-linux-gnu/bits/stdint-intn.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qsignalspy.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/pmmintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateConfig.cmake:
 
@@ -6191,8 +8042,6 @@ MainWindowTest_autogen/moc_predefs.h:
 /usr/include/c++/13/algorithm:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlist.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -6208,19 +8057,9 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare.h:
 
-/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Targets.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborcommon.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qshareddata_impl.h:
 
 /usr/include/c++/13/tr1/ell_integral.tcc:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake:
 
@@ -6230,19 +8069,15 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsortfilterproxymodel.h:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/xsavecintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h:
+
+/usr/include/assert.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcompare_impl.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopedvaluerollback.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h:
-
-/usr/include/c++/13/bits/atomic_futex.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake:
 
 /usr/include/c++/13/tr1/poly_laguerre.tcc:
 
@@ -6256,6 +8091,12 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractproxymodel.h:
 
+/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/prfchwintrin.h:
+
+/usr/include/c++/13/map:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6ConfigVersion.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qanystringview.h:
@@ -6267,8 +8108,6 @@ MainWindowTest_autogen/moc_predefs.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtconfiginclude.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h:
 
@@ -6290,6 +8129,8 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbindingstorage.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QTextBrowser:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiTargets-release.cmake:
 
 /usr/include/c++/13/bits/functexcept.h:
@@ -6304,19 +8145,13 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileselector.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersion.cmake:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h:
 
-/usr/include/c++/13/bits/stl_tempbuf.h:
+/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake:
+/usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersion.cmake:
-
-/usr/include/c++/13/bits/stl_construct.h:
-
-/usr/include/c++/13/bits/fs_fwd.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterable.h:
 
@@ -6324,15 +8159,9 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20chrono.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearraylist.h:
 
-/usr/include/stdio.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h:
-
-/usr/include/errno.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginConfig.cmake:
+/home/emily/repo-Team5/Project2/src/Input.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qsurfaceformat.h:
 
@@ -6344,9 +8173,11 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vnnivlintrin.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20iterator.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstaticlatin1stringmatcher.h:
 
 /usr/share/cmake-3.28/Modules/Compiler/OrangeC-DetermineCompiler.cmake:
 
@@ -6372,25 +8203,7 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake:
-
-/usr/include/c++/13/bits/unordered_set.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsettings.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h:
+/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateTargets.cmake:
 
@@ -6408,31 +8221,55 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /usr/include/c++/13/bits/streambuf_iterator.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginConfig.cmake:
-
 /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcryptographichash.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h:
-
-/usr/include/c++/13/bits/move.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QTgaPluginConfig.cmake:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/ia32intrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize:
+
+/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/Qt6Targets.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qttranslation.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractscrollarea.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qforeach.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtextstream.h:
+
+/usr/include/errno.h:
+
+/usr/include/stdio.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdebug.h:
 
+/usr/include/c++/13/bits/move.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20utility.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20memory.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qconstructormacros.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusVersionlessAliasTargets.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtestsupport_core.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake:
 
@@ -6458,17 +8295,17 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20map.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestwheel.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstandardpaths.h:
 
-/home/emily/repo-Team5/CMakeLists.txt:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject_impl.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qline.h:
 
-/usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake:
+/home/emily/repo-Team5/CMakeLists.txt:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearray.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtestsupport_core.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtFeature.cmake:
 
@@ -6485,8 +8322,6 @@ MainWindowTest_autogen/moc_predefs.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20type_traits.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcommandlineoption.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qutf8stringview.h:
 
@@ -6520,14 +8355,6 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstyle.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h:
-
-/usr/include/c++/13/functional:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringList:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qxmlstream.h:
@@ -6558,8 +8385,6 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject:
 
-/usr/include/c++/13/bits/node_handle.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestassert.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfile.h:
@@ -6577,6 +8402,16 @@ MainWindowTest_autogen/moc_predefs.h:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringview.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/cetintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstring.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpair.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qexceptionhandling.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsettings.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringconverter.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QEvent:
 
@@ -6604,12 +8439,6 @@ MainWindowTest_autogen/moc_predefs.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qitemselectionmodel.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpropertyprivate.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h:
 
 /usr/include/c++/13/ios:
@@ -6617,6 +8446,10 @@ MainWindowTest_autogen/moc_predefs.h:
 /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbitarray.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake:
+
+/home/emily/repo-Team5/Project2/src/Candidate.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomLicenseHelpers.cmake:
 
@@ -6638,13 +8471,29 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QList:
 
+MainWindowTest_autogen/include/MainWindowTest.moc:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QColor:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusAdditionalTargetInfo.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoperatingsystemversion.h:
+
+/usr/include/c++/13/bits/alloc_traits.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets-release.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qresource.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets.cmake:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtgui-config.h:
 
 /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qidentityproxymodel.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q26numeric.h:
 
 /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake:
 
@@ -6652,13 +8501,17 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtdeprecationmarkers.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake:
+
+/usr/include/c++/13/bits/unordered_set.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView:
+
 /usr/include/linux/errno.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasicatomic.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/ia32intrin.h:
 
 /usr/include/c++/13/ext/aligned_buffer.h:
 
@@ -6667,8 +8520,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qrgb.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborstreamwriter.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/vpclmulqdqintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -6688,8 +8539,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsequentialanimationgroup.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/movdirintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qassert.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qarraydata.h:
@@ -6708,8 +8557,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsequentialiterable.h:
 
-/usr/include/c++/13/bits/hash_bytes.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestglobal.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestTargets-release.cmake:
@@ -6724,21 +8571,51 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QDeadlineTimer:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveoptintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication:
+
 /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstorageinfo.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiterator.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstandardpaths.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qatomic_cxx11.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CorePrivate/Qt6CorePrivateVersionlessAliasTargets.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayalgorithms.h:
+/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
 
-/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmetaobject.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlatin1stringview.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateConfigVersion.cmake:
+
+/usr/include/c++/13/bits/stl_tempbuf.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q26numeric.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qidentityproxymodel.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/gfniintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qitemselectionmodel.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpalette.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpropertyprivate.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersion.cmake:
+
+/usr/include/c++/13/bits/stl_construct.h:
+
+/usr/include/c++/13/bits/fs_fwd.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimeline.h:
 
@@ -6788,8 +8665,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/select.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractnativeeventfilter.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsharedpointer.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QImage:
@@ -6807,12 +8682,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /usr/include/c++/13/codecvt:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtcore-config.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget:
-
-/usr/include/c++/13/bits/locale_facets.h:
-
-/usr/include/c++/13/tr1/hypergeometric.tcc:
 
 /usr/include/x86_64-linux-gnu/bits/types/wint_t.h:
 
@@ -6836,10 +8705,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobject.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qobjectdefs_impl.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbytearrayview.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoverload.h:
 
 /usr/include/asm-generic/errno-base.h:
@@ -6859,8 +8724,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vpopcntdqintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtest_widgets.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/waitpkgintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qwineventnotifier.h:
 
@@ -6894,6 +8757,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/3rdparty/kwin/FindXKB.cmake:
 
+/home/emily/repo-Team5/Project2/src/Input.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qjsonparseerror.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringalgorithms.h:
@@ -6909,24 +8774,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /usr/share/cmake-3.28/Modules/Compiler/HP-CXX-DetermineCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qrefcount.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/QColor:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBus/Qt6DBusAdditionalTargetInfo.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qoperatingsystemversion.h:
-
-/usr/include/c++/13/bits/alloc_traits.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets-release.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/tsxldtrkintrin.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qresource.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersionImpl.cmake:
 
@@ -6964,7 +8811,7 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h:
+/home/emily/repo-Team5/Project2/src/VotingAlgorithm.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets.cmake:
 
@@ -6998,9 +8845,21 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qswap.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qsystemsemaphore.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets-release.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake:
+
+/usr/include/c++/13/bits/atomic_futex.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateVersionlessAliasTargets.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qpolygon.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qspan.h:
+
+/home/emily/repo-Team5/Project2/src/STVVoting.h:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:
 
@@ -7036,8 +8895,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginConfig.cmake:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/lzcntintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qendian.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qscopeguard.h:
@@ -7070,17 +8927,31 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /usr/include/c++/13/tuple:
 
-/usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginConfig.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h:
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget:
+
+/usr/include/c++/13/tr1/hypergeometric.tcc:
+
+/usr/include/c++/13/bits/locale_facets.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qstyle.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qmap.h:
+
+/usr/include/c++/13/functional:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginConfig.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets-release.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginAdditionalTargetInfo.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/immintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtranslator.h:
 
@@ -7107,6 +8978,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginAdditionalTargetInfo.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginConfig.cmake:
+
+/home/emily/repo-Team5/Project2/src/votingpage.ui:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QICNSPluginTargets-release.cmake:
 
@@ -7159,8 +9032,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets-release.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/serializeintrin.h:
 
 /usr/include/c++/13/bits/stl_multiset.h:
 
@@ -7252,6 +9123,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfigVersion.cmake:
 
+MainWindowTest_autogen/HY3EVO4IVP/moc_VotingPage.cpp:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfigVersionImpl.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateTargets.cmake:
@@ -7275,8 +9148,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfigVersion.cmake:
 
@@ -7303,8 +9174,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /usr/include/c++/13/bits/postypes.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateConfigVersionImpl.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/tmmintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6TestPrivate/Qt6TestPrivateDependencies.cmake:
 
@@ -7335,10 +9204,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /usr/include/c++/13/numeric:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/pkuintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:
 
@@ -7372,10 +9237,6 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateConfigVersionImpl.cmake:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstaticlatin1stringmatcher.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsPrivateDependencies.cmake:
 
 /usr/include/c++/13/exception:
@@ -7396,7 +9257,101 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake:
+
+/home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp:
+
+/home/emily/repo-Team5/Project2/src/AuditLogWriter.h:
+
+/home/emily/repo-Team5/Project2/src/Ballot.cpp:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h:
+
+/home/emily/repo-Team5/Project2/src/Ballot.h:
+
+/home/emily/repo-Team5/Project2/src/BallotFileReader.cpp:
+
+/home/emily/repo-Team5/Project2/src/BallotFileReader.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestexports.h:
+
+/home/emily/repo-Team5/Project2/src/Candidate.cpp:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcborcommon.h:
+
+/home/emily/repo-Team5/Project2/src/HelpPage.cpp:
+
+/home/emily/repo-Team5/Project2/src/Interface.cpp:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmavlintrin.h:
+
+MainWindowTest_autogen/HY3EVO4IVP/moc_MainWindow.cpp:
+
+/home/emily/repo-Team5/Project2/src/Interface.h:
+
 /home/emily/repo-Team5/Project2/src/MainWindow.h:
+
+/usr/include/c++/13/bits/node_handle.h:
+
+/home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateAdditionalTargetInfo.cmake:
+
+/home/emily/repo-Team5/Project2/src/PluralityVoting.cpp:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qwindow.h:
+
+/home/emily/repo-Team5/Project2/src/ResultsPage.cpp:
+
+/usr/include/x86_64-linux-gnu/bits/byteswap.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractnativeeventfilter.h:
+
+/home/emily/repo-Team5/Project2/src/ResultsPage.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h:
+
+/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp:
+
+/home/emily/repo-Team5/Project2/src/STVVoting.cpp:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake:
+
+/usr/include/x86_64-linux-gnu/bits/setjmp.h:
+
+/usr/include/x86_64-linux-gnu/bits/libc-header-start.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcomparehelpers.h:
+
+/home/emily/repo-Team5/Project2/src/VotingAlgorithm.cpp:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qscreen.h:
+
+/home/emily/repo-Team5/Project2/src/VotingPage.cpp:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtyperevision.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesteventloop.h:
+
+/usr/include/c++/13/pstl/glue_algorithm_defs.h:
+
+/home/emily/repo-Team5/Project2/src/VotingPage.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/clwbintrin.h:
+
+/home/emily/repo-Team5/Project2/src/helppage.ui:
+
+/home/emily/repo-Team5/Project2/src/interface.ui:
+
+/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
+
+/home/emily/repo-Team5/Project2/src/resultspage.ui:
+
+/usr/include/c++/13/bits/stringfwd.h:
+
+/usr/include/c++/13/cerrno:
 
 /home/emily/repo-Team5/Project2/testing/MainWindowTest.cpp:
 
@@ -7409,6 +9364,10 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q17memory.h:
 
 /usr/include/asm-generic/errno.h:
+
+/usr/include/c++/13/bits/hash_bytes.h:
+
+/usr/include/c++/13/iostream:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtestsystem.h:
 
@@ -7460,6 +9419,10 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/c++/13/bits/fs_ops.h:
 
+/usr/include/c++/13/bits/fstream.tcc:
+
+/home/emily/repo-Team5/Project2/src/PluralityVoting.h:
+
 /usr/include/c++/13/bits/functional_hash.h:
 
 /usr/include/c++/13/bits/hashtable.h:
@@ -7502,8 +9465,6 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/rtmintrin.h:
-
 /usr/include/c++/13/bits/predefined_ops.h:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h:
@@ -7522,11 +9483,17 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/c++/13/bits/shared_ptr_atomic.h:
 
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfig.cmake:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/amxbf16intrin.h:
+
+/usr/include/c++/13/bits/shared_ptr_base.h:
+
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bf16intrin.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h:
-
 /usr/include/c++/13/bits/exception_ptr.h:
+
+/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qhash.h:
 
 /usr/include/c++/13/bits/specfun.h:
 
@@ -7565,10 +9532,6 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6/QtInstallPaths.cmake:
 
 /usr/include/c++/13/bits/string_view.tcc:
-
-/usr/include/c++/13/bits/stringfwd.h:
-
-/usr/include/c++/13/cerrno:
 
 /usr/include/c++/13/bits/unique_lock.h:
 
@@ -7626,6 +9589,8 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/c++/13/filesystem:
 
+/usr/include/c++/13/fstream:
+
 /usr/include/c++/13/initializer_list:
 
 /usr/include/c++/13/bits/chrono.h:
@@ -7644,12 +9609,6 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/c++/13/pstl/execution_defs.h:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtyperevision.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qtesteventloop.h:
-
-/usr/include/c++/13/pstl/glue_algorithm_defs.h:
-
 /usr/include/c++/13/iomanip:
 
 /usr/include/c++/13/pstl/pstl_config.h:
@@ -7666,17 +9625,7 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/c++/13/streambuf:
 
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h:
-
-/usr/include/assert.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/xsavecintrin.h:
-
 /usr/include/c++/13/tr1/bessel_function.tcc:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusPrivate/Qt6DBusPrivateAdditionalTargetInfo.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h:
 
 /usr/include/c++/13/tr1/exp_integral.tcc:
 
@@ -7720,8 +9669,6 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/wctype.h:
 
-/usr/include/x86_64-linux-gnu/bits/byteswap.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginAdditionalTargetInfo.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/cpu-set.h:
@@ -7733,12 +9680,6 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 /usr/include/x86_64-linux-gnu/bits/floatn-common.h:
 
 /usr/include/x86_64-linux-gnu/bits/floatn.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake:
-
-/usr/include/x86_64-linux-gnu/bits/setjmp.h:
-
-/usr/include/x86_64-linux-gnu/bits/libc-header-start.h:
 
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
 
@@ -7828,11 +9769,17 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/xopen_lim.h:
 
+/usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h:
+
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets-release.cmake:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:
 
@@ -7844,19 +9791,11 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
 
-/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/13/include/adxintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512bf16vlintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avxvnniintrin.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Test/Qt6TestConfig.cmake:
-
-/usr/include/c++/13/bits/shared_ptr_base.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/amxbf16intrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/amxcomplexintrin.h:
 
@@ -7890,8 +9829,6 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmaintrin.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmavlintrin.h:
-
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginConfig.cmake:
@@ -7920,9 +9857,9 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 
 /usr/share/cmake-3.28/Modules/Compiler/Watcom-DetermineCompiler.cmake:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/cldemoteintrin.h:
+/home/emily/repo-Team5/Project2/src/MunicipalVoting.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/clwbintrin.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/cldemoteintrin.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
@@ -7937,37 +9874,3 @@ CMakeFiles/3.28.3/CMakeSystem.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpluginloader.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/fmaintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/fxsrintrin.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qiodevicebase.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/gfniintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/hresetintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitxintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/pconfigintrin.h:
-
-/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake:
-
-/usr/include/c++/13/map:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/prfchwintrin.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qtestsupport_gui.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/raointintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/wbnoinvdintrin.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/wmmintrin.h:
-
-/home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qkeysequence.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h:

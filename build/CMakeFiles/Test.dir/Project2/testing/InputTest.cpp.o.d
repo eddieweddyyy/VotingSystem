@@ -323,4 +323,5 @@ CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: \
  /usr/include/c++/13/pstl/glue_numeric_defs.h /usr/include/c++/13/list \
  /usr/include/c++/13/bits/stl_list.h /usr/include/c++/13/bits/list.tcc \
  /home/emily/repo-Team5/Project2/testing/../src/PluralityVoting.h \
- /home/emily/repo-Team5/Project2/testing/../src/MunicipalVoting.h
+ /home/emily/repo-Team5/Project2/testing/../src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/STVBallotErrorWriter.h

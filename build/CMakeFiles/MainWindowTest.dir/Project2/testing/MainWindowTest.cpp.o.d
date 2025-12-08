@@ -954,6 +954,36 @@ CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o: \
  /home/emily/repo-Team5/Project2/testing/../src/MainWindow.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+ /home/emily/repo-Team5/Project2/testing/../src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/VotingAlgorithm.h \
+ /home/emily/repo-Team5/Project2/testing/../src/Candidate.h \
+ /home/emily/repo-Team5/Project2/testing/../src/Ballot.h \
+ /usr/include/c++/13/iostream \
+ /home/emily/repo-Team5/Project2/testing/../src/PluralityVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/STVVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/AuditLogWriter.h \
+ /usr/include/c++/13/fstream \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+ /usr/include/c++/13/bits/fstream.tcc \
+ /home/emily/repo-Team5/Project2/testing/../src/Interface.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
+ /home/emily/repo-Team5/Project2/testing/../src/HelpPage.h \
+ /home/emily/repo-Team5/Project2/testing/../src/MainWindow.h \
+ /home/emily/repo-Team5/Project2/testing/../src/ResultsPage.h \
+ /home/emily/repo-Team5/Project2/testing/../src/VotingPage.h \
+ /home/emily/repo-Team5/Project2/testing/../src/Input.h \
+ /home/emily/repo-Team5/Project2/testing/../src/BallotFileReader.h \
+ /home/emily/repo-Team5/Project2/testing/../src/STVVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/PluralityVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/STVBallotErrorWriter.h \
+ /home/emily/repo-Team5/Project2/testing/../src/Input.h \
  /home/emily/repo-Team5/build/MainWindowTest_autogen/include/MainWindowTest.moc \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmochelpers.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \

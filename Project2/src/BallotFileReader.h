@@ -12,9 +12,17 @@ class BallotFileReader {
     private:
         std::string ballotFileName;
         std::vector<Ballot*> ballots {};
+        std::vector<Ballot*> invalidBallots {};
         std::vector<Candidate*> candidates {};
         int numSeats;
-        std::string electionType;
+        std::string electionType; 
+
+        /**
+         * @brief Determine if a given list of candidates would be a valid STV ballot.
+         * 
+         * @return 0 for a valid STV ballot (e.g. 60% of candidates are ranked), 1 otherwise.
+         */
+        int isValidSTV(std::vector<Candidate*> ballot);
 
     public:
         /**
@@ -48,6 +56,12 @@ class BallotFileReader {
         int getNumSeats();
 
         /**
+         * @brief Set ballot name to use the same reader for all ballots
+         */
+
+        void setBallotFileName(std::string name);
+
+        /**
          * @brief Get the ballots read in from the file.
          * 
          * Must have called read() before.
@@ -55,6 +69,15 @@ class BallotFileReader {
          * @return std::vector<Ballot*> 
          */
         std::vector<Ballot*> getBallots();
+
+        /**
+         * @brief Get the invalid ballots read in from the file.
+         * 
+         * Must have called read() before.
+         * 
+         * @return std::vector<Ballot*> 
+         */
+        std::vector<Ballot*> getInvalidBallots();
 
         /**
          * @brief Get the candidates read in from the file.

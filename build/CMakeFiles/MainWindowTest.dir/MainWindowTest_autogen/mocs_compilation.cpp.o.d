@@ -1,8 +1,8 @@
 CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: \
  /home/emily/repo-Team5/build/MainWindowTest_autogen/mocs_compilation.cpp \
  /usr/include/stdc-predef.h \
- /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/moc_MainWindow.cpp \
- /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/MainWindow.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/moc_HelpPage.cpp \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/HelpPage.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
@@ -387,13 +387,43 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qsizepolicy.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qcursor.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qbitmap.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlistmodel.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractitemmodel.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qabstractbutton.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmochelpers.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20algorithm.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23type_traits.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/moc_Interface.cpp \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/Interface.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtabwidget.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreevent.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qbasictimer.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstracteventdispatcher.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qeventloop.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdeadlinetimer.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qelapsedtimer.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qnativeinterface.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcoreapplication_platform.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qinputmethod.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtGui/qguiapplication_platform.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimer.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qpointer.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/HelpPage.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/MainWindow.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qstringlistmodel.h \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qabstractitemmodel.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qdialog.h \
@@ -428,11 +458,32 @@ CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.o: \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdirlisting.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qdatetime.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qcalendar.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qlocale.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfile.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qfileinfo.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtimezone.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmochelpers.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q20algorithm.h \
- /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/q23type_traits.h
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/ResultsPage.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/VotingPage.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/Input.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/Ballot.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/Candidate.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/VotingAlgorithm.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/BallotFileReader.h \
+ /usr/include/c++/13/fstream \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+ /usr/include/c++/13/bits/fstream.tcc \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/STVVoting.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/AuditLogWriter.h \
+ /usr/include/c++/13/iostream /usr/include/c++/13/random \
+ /usr/include/c++/13/bits/random.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
+ /usr/include/c++/13/bits/random.tcc \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/PluralityVoting.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/MunicipalVoting.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/STVBallotErrorWriter.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/moc_MainWindow.cpp \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/MainWindow.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/moc_ResultsPage.cpp \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/ResultsPage.h \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/moc_VotingPage.cpp \
+ /home/emily/repo-Team5/build/MainWindowTest_autogen/HY3EVO4IVP/../../../Project2/src/VotingPage.h

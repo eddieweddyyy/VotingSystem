@@ -24,6 +24,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.o.d"
   "CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.o"
   "CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.o.d"
+  "CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.o"
+  "CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.o.d"
   "CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.o"
   "CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.o.d"
   "CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.o"

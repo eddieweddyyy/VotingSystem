@@ -35,10 +35,10 @@ public:
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
-        MainWindow->resize(434, 347);
+        MainWindow->resize(428, 331);
         ballotFileLabel = new QLabel(MainWindow);
         ballotFileLabel->setObjectName("ballotFileLabel");
-        ballotFileLabel->setGeometry(QRect(60, 30, 71, 16));
+        ballotFileLabel->setGeometry(QRect(30, 30, 71, 16));
         ballotFileInput = new QLineEdit(MainWindow);
         ballotFileInput->setObjectName("ballotFileInput");
         ballotFileInput->setGeometry(QRect(130, 30, 141, 22));
@@ -47,10 +47,10 @@ public:
         ballotFileList->setGeometry(QRect(60, 60, 211, 161));
         beginVotingButton = new QPushButton(MainWindow);
         beginVotingButton->setObjectName("beginVotingButton");
-        beginVotingButton->setGeometry(QRect(300, 260, 101, 24));
+        beginVotingButton->setGeometry(QRect(260, 260, 101, 24));
         shuffleEnabled = new QCheckBox(MainWindow);
         shuffleEnabled->setObjectName("shuffleEnabled");
-        shuffleEnabled->setGeometry(QRect(300, 290, 111, 20));
+        shuffleEnabled->setGeometry(QRect(260, 290, 111, 20));
         addBallotButton = new QPushButton(MainWindow);
         addBallotButton->setObjectName("addBallotButton");
         addBallotButton->setGeometry(QRect(280, 30, 31, 24));

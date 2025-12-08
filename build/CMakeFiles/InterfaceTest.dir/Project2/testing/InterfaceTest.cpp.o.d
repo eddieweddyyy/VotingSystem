@@ -935,6 +935,7 @@ CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o: \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qapplication.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
+ /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
  /home/emily/repo-Team5/Project2/testing/../src/HelpPage.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QWidget \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
@@ -962,6 +963,7 @@ CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o: \
  /usr/include/c++/13/iostream \
  /home/emily/repo-Team5/Project2/testing/../src/PluralityVoting.h \
  /home/emily/repo-Team5/Project2/testing/../src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/testing/../src/STVBallotErrorWriter.h \
  /home/emily/repo-Team5/build/InterfaceTest_autogen/include/InterfaceTest.moc \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmochelpers.h \
  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/qtmocconstants.h \

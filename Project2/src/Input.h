@@ -6,6 +6,7 @@
 #include "STVVoting.h"
 #include "PluralityVoting.h"
 #include "MunicipalVoting.h"
+#include "STVBallotErrorWriter.h"
 
 #ifndef INPUT_H
 #define INPUT_H
@@ -55,6 +56,11 @@ public:
      * @brief return the candidate list
      */
     std::vector<Candidate*> getCandidates();
+
+    /**
+     * @brief return the number of seats
+     */
+    int getSeats();
 
 private:
 /**

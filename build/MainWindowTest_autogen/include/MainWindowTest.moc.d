@@ -12,12 +12,14 @@
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMetaEnum \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QMutex \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QObject \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QPointer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QRect \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSize \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QSizeF \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QString \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringList \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QStringListModel \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QTimer \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QVariant \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCore \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtCore/QtCoreDepends \
@@ -373,9 +375,11 @@
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestlib-config.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtTest/qttestversion.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QApplication \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QCheckBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QLineEdit \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QListView \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMainWindow \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QMessageBox \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QPushButton \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/QSizePolicy \
@@ -394,6 +398,7 @@
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qframe.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlineedit.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qlistview.h \
+  /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmainwindow.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qmessagebox.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qpushbutton.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qrubberband.h \
@@ -409,7 +414,21 @@
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsexports.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qtwidgetsglobal.h \
   /home/emily/repo-Team5/Lib/qt_linux/qt_install/include/QtWidgets/qwidget.h \
+  /home/emily/repo-Team5/Project2/src/AuditLogWriter.h \
+  /home/emily/repo-Team5/Project2/src/Ballot.h \
+  /home/emily/repo-Team5/Project2/src/BallotFileReader.h \
+  /home/emily/repo-Team5/Project2/src/Candidate.h \
+  /home/emily/repo-Team5/Project2/src/HelpPage.h \
+  /home/emily/repo-Team5/Project2/src/Input.h \
+  /home/emily/repo-Team5/Project2/src/Interface.h \
   /home/emily/repo-Team5/Project2/src/MainWindow.h \
+  /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
+  /home/emily/repo-Team5/Project2/src/ResultsPage.h \
+  /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h \
+  /home/emily/repo-Team5/Project2/src/STVVoting.h \
+  /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h \
+  /home/emily/repo-Team5/Project2/src/VotingPage.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
@@ -449,6 +468,7 @@
   /usr/include/c++/13/bits/fs_fwd.h \
   /usr/include/c++/13/bits/fs_ops.h \
   /usr/include/c++/13/bits/fs_path.h \
+  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -559,12 +579,14 @@
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
   /usr/include/c++/13/filesystem \
+  /usr/include/c++/13/fstream \
   /usr/include/c++/13/functional \
   /usr/include/c++/13/future \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/iomanip \
   /usr/include/c++/13/ios \
   /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
   /usr/include/c++/13/istream \
   /usr/include/c++/13/iterator \
   /usr/include/c++/13/limits \
@@ -703,8 +725,10 @@
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \

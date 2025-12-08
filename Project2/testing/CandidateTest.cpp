@@ -35,7 +35,8 @@ TEST_F(CandidateTest, AddBallot) {
     cand->addBallot(ballot);
     // Remove ballots and test if the vector is the same size.
     std::vector<Ballot*> removed = cand->removeBallots();
-    ASSERT_EQ(removed.size(), ballotCandidates.size());
+    ASSERT_EQ(removed.size(), 1);
+    ASSERT_EQ(ballotCandidates.size(), 2);
     ASSERT_EQ(cand->getBallots().size(), 0);
 }
 
@@ -62,9 +63,4 @@ TEST_F(CandidateTest, GetNumBallots) {
     cand->removeBallots();
     // Test ballots is 0
     ASSERT_EQ(cand->getNumBallots(), 0);
-}
-
-int main(int argc, char **argv) {
-  testing::InitGoogleTest(&argc, argv);
-  return RUN_ALL_TESTS();
 }

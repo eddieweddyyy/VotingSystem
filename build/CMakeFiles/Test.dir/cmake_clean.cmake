@@ -16,6 +16,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o.d"
   "CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o"
   "CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o.d"
+  "CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o"
+  "CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o.d"
   "CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o"
   "CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o.d"
   "CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o"

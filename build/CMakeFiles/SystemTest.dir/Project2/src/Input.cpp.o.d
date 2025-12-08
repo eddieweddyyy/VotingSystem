@@ -222,4 +222,5 @@ CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.o: \
  /usr/include/c++/13/bits/allocated_ptr.h \
  /usr/include/c++/13/bits/list.tcc \
  /home/emily/repo-Team5/Project2/src/PluralityVoting.h \
- /home/emily/repo-Team5/Project2/src/MunicipalVoting.h
+ /home/emily/repo-Team5/Project2/src/MunicipalVoting.h \
+ /home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h

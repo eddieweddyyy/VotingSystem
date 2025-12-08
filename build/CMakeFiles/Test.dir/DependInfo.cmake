@@ -16,6 +16,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/emily/repo-Team5/Project2/testing/InputTest.cpp" "CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o" "gcc" "CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o.d"
   "/home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp" "CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o" "gcc" "CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o.d"
   "/home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp" "CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o" "gcc" "CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o.d"
+  "/home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp" "CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o" "gcc" "CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o.d"
   "/home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp" "CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o" "gcc" "CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o.d"
   "/home/emily/repo-Team5/build/Test_autogen/mocs_compilation.cpp" "CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o.d"
   )

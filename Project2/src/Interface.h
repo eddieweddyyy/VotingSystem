@@ -6,6 +6,7 @@
 #include <QApplication>
 #include <QPushButton>
 #include <QTimer>
+#include <QPointer>
 #include "HelpPage.h"
 #include "MainWindow.h"
 #include "ResultsPage.h"
@@ -55,6 +56,10 @@ public:
      * @brief Delete Interface's allocated memory
      */
     ~Interface();
+    /**
+     * @brief Get Input class for testing
+     */
+    Input* getInput();
 
 public slots:
     /**

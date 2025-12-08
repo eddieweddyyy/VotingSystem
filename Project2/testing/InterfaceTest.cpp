@@ -63,6 +63,10 @@ private slots:
      */
     void testResultsPageReceivesPluralityResults();
     /**
+     * @brief Tests that the Results Page will correctly receive Municipal results
+     */
+    void testResultsPageReceivesMVResults();
+    /**
      * @brief Tests that when receives the vote again signal from Results Page, that Main Window opens
      */
     void testVoteAgainSignalReturnsToMainWindow();
@@ -86,10 +90,26 @@ void InterfaceTest::cleanupTestCase()
 void InterfaceTest::init()
 {
     interface = new Interface();
+    interface->show();
+    QCoreApplication::processEvents();
+    QTest::qWait(100);
 }
 
 void InterfaceTest::cleanup()
 {
+    for (int i = 0; i < 10; i++) {
+        QCoreApplication::processEvents();
+        QTest::qWait(10);
+    }
+    
+    // Reset to main window
+    if (interface) {
+        interface->goToMainWindow();
+        QCoreApplication::processEvents();
+    }
+    
+    // Wait for any async operations to complete
+    QTest::qWait(200);  // Longer wait to ensure timers complete
     delete interface;
     interface = nullptr;
 }
@@ -209,13 +229,15 @@ void InterfaceTest::testBeforeRunningElectionChangesToVotingPage()
     QVERIFY(mainWindow != nullptr);
     
     QCOMPARE(stackedWidget->currentIndex(), 0); // Start at main window
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     
     // Manually emit the signal from MainWindow to trigger Interface's slot
-    std::vector<std::string> ballotFiles = {"test_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
-    
-    // Process events to ensure signal is delivered
-    QCoreApplication::processEvents();
+
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     
     // Should immediately change to voting page
     QCOMPARE(stackedWidget->currentIndex(), 2);
@@ -224,24 +246,25 @@ void InterfaceTest::testBeforeRunningElectionChangesToVotingPage()
 void InterfaceTest::testAfterRunningElectionChangesToResultsPage()
 {
     // Test that when Interface receives beginVotingSignal from MainWindow,
-    // after running election (via QTimer), it changes page to results page
+    // after running election, it changes page to results page
     QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
     MainWindow* mainWindow = qobject_cast<MainWindow*>(stackedWidget->widget(0));
     QVERIFY(mainWindow != nullptr);
     
     QCOMPARE(stackedWidget->currentIndex(), 0);
-    
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     // Manually emit the signal from MainWindow to trigger Interface's slot
-    std::vector<std::string> ballotFiles = {"test_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
-    // Process events to handle immediate page change
-    QCoreApplication::processEvents();
-    
-    // Wait for the QTimer to complete (100ms + processing time)
-    QTest::qWait(500);
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
     
     // Should be at results page after election completes
+    QCOMPARE(stackedWidget->currentIndex(), 2);
+    QTest::qWait(500);
     QCOMPARE(stackedWidget->currentIndex(), 1);
 }
 
@@ -249,17 +272,25 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
 {
     // Test that when Interface receives beginVotingSignal with "STV",
     // the results page receives correct string value for STV voting
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
     QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
     MainWindow* mainWindow = qobject_cast<MainWindow*>(stackedWidget->widget(0));
     ResultsPage* resultsPage = qobject_cast<ResultsPage*>(stackedWidget->widget(1));
     QVERIFY(mainWindow != nullptr);
     QVERIFY(resultsPage != nullptr);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     // Manually emit beginVotingSignal from MainWindow with STV type
-    std::vector<std::string> ballotFiles = {"test_STV_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_stv_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
-    // Process events
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     QCoreApplication::processEvents();
     
     // Wait for QTimer to complete
@@ -268,6 +299,16 @@ void InterfaceTest::testResultsPageReceivesSTVResults()
     QTextEdit* resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);
     QVERIFY(!resultsText->toPlainText().isEmpty());
+
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 }
 
 void InterfaceTest::testResultsPageReceivesPluralityResults()
@@ -280,11 +321,41 @@ void InterfaceTest::testResultsPageReceivesPluralityResults()
     QVERIFY(mainWindow != nullptr);
     QVERIFY(resultsPage != nullptr);
     
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+
     // Manually emit beginVotingSignal from MainWindow with Plurality type
-    std::vector<std::string> ballotFiles = {"test_Plur_ballot.csv"};
+    std::vector<std::string> ballotFiles = {"test_plurality_ballot.csv"};
     emit mainWindow->beginVotingSignal(ballotFiles, false);
     
     // Process events
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+    QCoreApplication::processEvents();
+    
+    // Wait for QTimer to complete
+    QTest::qWait(500);
+    
+    QTextEdit* resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
+    QVERIFY(resultsText != nullptr);
+    QVERIFY(!resultsText->toPlainText().isEmpty());
+}
+
+void InterfaceTest::testResultsPageReceivesMVResults(){
+    // Test that when Interface receives beginVotingSignal with "Plurality",
+    // the results page receives correct string value for Plurality voting
+    QStackedWidget* stackedWidget = interface->findChild<QStackedWidget*>("stackedWidget");
+    MainWindow* mainWindow = qobject_cast<MainWindow*>(stackedWidget->widget(0));
+    ResultsPage* resultsPage = qobject_cast<ResultsPage*>(stackedWidget->widget(1));
+    QVERIFY(mainWindow != nullptr);
+    QVERIFY(resultsPage != nullptr);
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+    
+    // Manually emit beginVotingSignal from MainWindow with mv type
+    std::vector<std::string> ballotFiles = {"test_mv_ballot.csv"};
+    emit mainWindow->beginVotingSignal(ballotFiles, false);
+    
+    // Process events
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
     QCoreApplication::processEvents();
     
     // Wait for QTimer to complete

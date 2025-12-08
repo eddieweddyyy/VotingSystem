@@ -294,6 +294,7 @@ Test_autogen/timestamp: /home/emily/repo-Team5/CMakeLists.txt \
   /home/emily/repo-Team5/Project2/testing/InputTest.cpp \
   /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp \
   /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp \
+  /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp \
   /home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp \
   CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
   CMakeFiles/3.28.3/CMakeSystem.cmake \
@@ -1009,6 +1010,8 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateVersionlessAliasTargets.cmake:
+
+/home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp:
 
 /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-release.cmake:
 

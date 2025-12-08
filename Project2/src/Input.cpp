@@ -6,11 +6,12 @@ Input::Input(){
 }
 
 void Input::chooseElectionType(std::string type){
-    if (type.compare("STV") == 0){
+
+    if (type.rfind("STV", 0) == 0){
         int numCandidates = candidates.size();
         election = new STVVoting(numSeats, numCandidates);
     }
-    else if(type.compare("PV") == 0){
+    else if(type.rfind("PV", 0) == 0){
         election = new PluralityVoting(numSeats);
     }
     else{
@@ -20,8 +21,10 @@ void Input::chooseElectionType(std::string type){
 
 void Input::loadBallots(std::vector<std::string> ballotFiles){
     int i = -1;
+    ballots = {};
+    BallotFileReader fileReader = BallotFileReader(ballotFiles[0]);
     for(std::string ballotFile : ballotFiles){
-        BallotFileReader fileReader = BallotFileReader(ballotFile);
+        fileReader.setBallotFileName(ballotFile);
         i = fileReader.read(i);
         std::vector<Ballot*> newBallots = fileReader.getBallots();
         ballots.insert(ballots.end(), newBallots.begin(), newBallots.end());
@@ -29,10 +32,14 @@ void Input::loadBallots(std::vector<std::string> ballotFiles){
             candidates = fileReader.getCandidates();
         }
     }
-    BallotFileReader reader = BallotFileReader(ballotFiles[0]);
-    
-    inputSeats(reader.getNumSeats());
-    chooseElectionType(reader.getElectionType());
+    inputSeats(fileReader.getNumSeats());
+    chooseElectionType(fileReader.getElectionType());
+    std::vector<Ballot*> invalidBallots = fileReader.getInvalidBallots();
+
+    if (invalidBallots.size() > 0){
+    STVBallotErrorWriter errorWriter = STVBallotErrorWriter();
+    errorWriter.writeLog(invalidBallots, candidates.size());
+    }
 }
 
 void Input::inputSeats(int seatNum){
@@ -56,4 +63,8 @@ std::vector<Ballot*> Input::getBallots(){
 }
 std::vector<Candidate*> Input::getCandidates(){
     return candidates;
+}
+
+int Input::getSeats(){
+    return numSeats;
 }

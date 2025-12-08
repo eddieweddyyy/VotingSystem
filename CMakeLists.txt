@@ -22,7 +22,7 @@
 
 # Force Qt lookup inside the repo only
 # Use the Qt built inside the repo
-set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}\\Lib\\qt_linux\\qt_install")
+set(CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}/Lib/qt_linux/qt_install")
 set(Project Project2)
 
 # Prevent fallback to system Qt
@@ -44,26 +44,27 @@ find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets Test)
 
 # Add executable
 set(SOURCES
-    Project2/src/AuditLogWriter.cpp
-    Project2/src/Ballot.cpp
-    Project2/src/BallotFileReader.cpp
-    Project2/src/Candidate.cpp
-    Project2/src/PluralityVoting.cpp
-    Project2/src/STVVoting.cpp
-    Project2/src/MunicipalVoting.cpp
-    Project2/src/VotingAlgorithm.cpp
-    Project2/src/main.cpp
-    Project2/src/Interface.cpp
-    Project2/src/MainWindow.cpp
-    Project2/src/ResultsPage.cpp
-    Project2/src/VotingPage.cpp
-    Project2/src/HelpPage.cpp
-    Project2/src/Input.cpp
-    Project2/src/interface.ui
-    Project2/src/helppage.ui
-    Project2/src/mainwindow.ui
-    Project2/src/resultspage.ui
-    Project2/src/votingpage.ui
+    ${Project}/src/AuditLogWriter.cpp
+    ${Project}/src/STVBallotErrorWriter.cpp
+    ${Project}/src/Ballot.cpp
+    ${Project}/src/BallotFileReader.cpp
+    ${Project}/src/Candidate.cpp
+    ${Project}/src/PluralityVoting.cpp
+    ${Project}/src/STVVoting.cpp
+    ${Project}/src/MunicipalVoting.cpp
+    ${Project}/src/VotingAlgorithm.cpp
+    ${Project}/src/main.cpp
+    ${Project}/src/Interface.cpp
+    ${Project}/src/MainWindow.cpp
+    ${Project}/src/ResultsPage.cpp
+    ${Project}/src/VotingPage.cpp
+    ${Project}/src/HelpPage.cpp
+    ${Project}/src/Input.cpp
+    ${Project}/src/interface.ui
+    ${Project}/src/helppage.ui
+    ${Project}/src/mainwindow.ui
+    ${Project}/src/resultspage.ui
+    ${Project}/src/votingpage.ui
 )
 qt_add_executable(VotingSystem 
 ${CMAKE_SOURCE_DIR}/${SOURCES})
@@ -80,27 +81,43 @@ ${Project}/src/HelpPage.cpp)
 target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(InterfaceTest
-Project2/testing/InterfaceTest.cpp
-Project2/src/Interface.cpp
-Project2/src/HelpPage.cpp
-Project2/src/MainWindow.cpp
-Project2/src/ResultsPage.cpp
-Project2/src/VotingPage.cpp
-Project2/src/PluralityVoting.cpp
-Project2/src/VotingAlgorithm.cpp
-Project2/src/Candidate.cpp
-Project2/src/Ballot.cpp
-Project2/src/AuditLogWriter.cpp
-Project2/src/Input.cpp
-Project2/src/BallotFileReader.cpp
-Project2/src/STVVoting.cpp
-Project2/src/MunicipalVoting.cpp)
+${Project}/testing/InterfaceTest.cpp
+${Project}/src/Interface.cpp
+${Project}/src/HelpPage.cpp
+${Project}/src/MainWindow.cpp
+${Project}/src/ResultsPage.cpp
+${Project}/src/VotingPage.cpp
+${Project}/src/PluralityVoting.cpp
+${Project}/src/VotingAlgorithm.cpp
+${Project}/src/Candidate.cpp
+${Project}/src/Ballot.cpp
+${Project}/src/AuditLogWriter.cpp
+${Project}/src/STVBallotErrorWriter.cpp
+${Project}/src/Input.cpp
+${Project}/src/BallotFileReader.cpp
+${Project}/src/STVVoting.cpp
+${Project}/src/MunicipalVoting.cpp)
 
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
 ${Project}/testing/MainWindowTest.cpp
-${Project}/src/MainWindow.cpp)
+${Project}/src/MainWindow.cpp
+${Project}/src/Interface.cpp
+${Project}/src/HelpPage.cpp
+${Project}/src/MainWindow.cpp
+${Project}/src/ResultsPage.cpp
+${Project}/src/VotingPage.cpp
+${Project}/src/PluralityVoting.cpp
+${Project}/src/VotingAlgorithm.cpp
+${Project}/src/Candidate.cpp
+${Project}/src/Ballot.cpp
+${Project}/src/AuditLogWriter.cpp
+${Project}/src/STVBallotErrorWriter.cpp
+${Project}/src/Input.cpp
+${Project}/src/BallotFileReader.cpp
+${Project}/src/STVVoting.cpp
+${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
@@ -114,21 +131,22 @@ ${Project}/src/VotingPage.cpp)
 target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(SystemTest
-Project2/testing/SystemTest.cpp
-Project2/src/Interface.cpp
-Project2/src/HelpPage.cpp
-Project2/src/MainWindow.cpp
-Project2/src/ResultsPage.cpp
-Project2/src/VotingPage.cpp
-Project2/src/PluralityVoting.cpp
-Project2/src/VotingAlgorithm.cpp
-Project2/src/Candidate.cpp
-Project2/src/Ballot.cpp
-Project2/src/AuditLogWriter.cpp
-Project2/src/Input.cpp
-Project2/src/BallotFileReader.cpp
-Project2/src/STVVoting.cpp
-Project2/src/MunicipalVoting.cpp)
+${Project}/testing/SystemTest.cpp
+${Project}/src/Interface.cpp
+${Project}/src/HelpPage.cpp
+${Project}/src/MainWindow.cpp
+${Project}/src/ResultsPage.cpp
+${Project}/src/VotingPage.cpp
+${Project}/src/PluralityVoting.cpp
+${Project}/src/VotingAlgorithm.cpp
+${Project}/src/Candidate.cpp
+${Project}/src/Ballot.cpp
+${Project}/src/AuditLogWriter.cpp
+${Project}/src/STVBallotErrorWriter.cpp
+${Project}/src/Input.cpp
+${Project}/src/BallotFileReader.cpp
+${Project}/src/STVVoting.cpp
+${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(SystemTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 
@@ -143,35 +161,37 @@ FetchContent_MakeAvailable(googletest)
 enable_testing()
 
 add_library(Election
-  Project2/src/PluralityVoting.cpp
-  Project2/src/VotingAlgorithm.cpp
-  Project2/src/Candidate.cpp
-  Project2/src/Ballot.cpp
-  Project2/src/AuditLogWriter.cpp
-  Project2/src/Input.cpp
-  Project2/src/BallotFileReader.cpp
-  Project2/src/STVVoting.cpp
-  Project2/src/MunicipalVoting.cpp
+  ${Project}/src/PluralityVoting.cpp
+  ${Project}/src/VotingAlgorithm.cpp
+  ${Project}/src/Candidate.cpp
+  ${Project}/src/Ballot.cpp
+  ${Project}/src/AuditLogWriter.cpp
+  ${Project}/src/STVBallotErrorWriter.cpp
+  ${Project}/src/Input.cpp
+  ${Project}/src/BallotFileReader.cpp
+  ${Project}/src/STVVoting.cpp
+  ${Project}/src/MunicipalVoting.cpp
 )
 
 set(TESTING
-Project2/testing/CandidateTest.cpp
-Project2/testing/BallotTest.cpp
-Project2/testing/BallotFileReaderTest.cpp
-Project2/testing/STVVotingTest.cpp
-Project2/testing/AuditLogWriterTest.cpp
-Project2/testing/InputTest.cpp
-Project2/testing/PluralityVotingTest.cpp
-Project2/testing/MunicipalVotingTest.cpp
+${Project}/testing/CandidateTest.cpp
+${Project}/testing/BallotTest.cpp
+${Project}/testing/BallotFileReaderTest.cpp
+${Project}/testing/STVVotingTest.cpp
+${Project}/testing/AuditLogWriterTest.cpp
+${Project}/testing/STVBallotErrorWriterTest.cpp
+${Project}/testing/InputTest.cpp
+${Project}/testing/PluralityVotingTest.cpp
+${Project}/testing/MunicipalVotingTest.cpp
 )
 
 target_include_directories(Election
   PUBLIC ${Project}/src
 )
 
-qt_add_executable(Test
+add_executable(Test
 ${CMAKE_SOURCE_DIR}/${TESTING}
-${CMAKE_SOURCE_DIR}/${Election}
+${CMAKE_SOURCE_DIR}/${ELECTION}
 )
 
 target_link_libraries(

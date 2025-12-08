@@ -3,6 +3,7 @@
 /home/emily/repo-Team5/Project2/src/STVVoting.cpp
 /home/emily/repo-Team5/Project2/src/MunicipalVoting.cpp
 /home/emily/repo-Team5/Project2/src/Input.cpp
+/home/emily/repo-Team5/Project2/src/Candidate.cpp
 /home/emily/repo-Team5/Project2/src/PluralityVoting.cpp
 /home/emily/repo-Team5/Project2/src/AuditLogWriter.h
 /home/emily/repo-Team5/Project2/src/Ballot.h
@@ -11,9 +12,10 @@
 /home/emily/repo-Team5/Project2/src/Input.h
 /home/emily/repo-Team5/Project2/src/MunicipalVoting.h
 /home/emily/repo-Team5/Project2/src/PluralityVoting.h
+/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.h
 /home/emily/repo-Team5/Project2/src/VotingAlgorithm.h
 /home/emily/repo-Team5/Project2/src/STVVoting.h
+/home/emily/repo-Team5/Project2/src/STVBallotErrorWriter.cpp
 /home/emily/repo-Team5/Project2/src/AuditLogWriter.cpp
 /home/emily/repo-Team5/Project2/src/Ballot.cpp
 /home/emily/repo-Team5/Project2/src/BallotFileReader.cpp
-/home/emily/repo-Team5/Project2/src/Candidate.cpp
