@@ -433,7 +433,7 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
     QVERIFY(resultsText != nullptr);
     QVERIFY(!resultsText->toPlainText().isEmpty());
-    QVERIFY(resultsText->toPlainText().contains("STV"));
+    QVERIFY(resultsText->toPlainText().contains("Plurality"));
 
     int startPage3 = stack->currentIndex();
     QCOMPARE(startPage3, 1); // Verify we're on results page
@@ -500,6 +500,13 @@ void SystemTest::testMultipleVotingRounds(){
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
 
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
+
     QCOMPARE(stack->currentIndex(), 0);
 
     QVERIFY(ballotInput->text().isEmpty());
@@ -519,6 +526,16 @@ void SystemTest::testMultipleVotingRounds(){
 
     QVERIFY(!resultsText->toPlainText().isEmpty());
     QVERIFY(resultsText->toPlainText().contains("STV"));
+
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 
     
     QSignalSpy spy3(resultsPage, &ResultsPage::quit);
