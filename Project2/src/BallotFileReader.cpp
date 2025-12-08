@@ -43,6 +43,17 @@ int BallotFileReader::isValidSTV(std::vector<Candidate*> ballot) {
     return 0;
 }
 
+int BallotFileReader::isValidSTV(std::vector<Candidate*> ballot) {
+    if (this->candidates.size() <= 0) {
+        return 1;
+    }
+    // std::cout << (std::to_string((static_cast<float>(ballot.size()) / static_cast<float>(this->candidates.size())))) << "\n";
+    if ((static_cast<float>(ballot.size()) / static_cast<float>(this->candidates.size())) < 0.6) {
+        return 1;
+    }
+    return 0;
+}
+
 int BallotFileReader::read(int ballotId) {
     std::ifstream ballotFile(ballotFileName);
     std::string line;
