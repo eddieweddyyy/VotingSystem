@@ -80,7 +80,7 @@ void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEn
     QPointer<ResultsPage> safeResultsPage = resultsPage;
     QPointer<Interface> safeThis = this;
 
-    QTimer::singleShot(0, this, [safeThis, safeResultsPage]() {
+    QTimer::singleShot(100, this, [safeThis, safeResultsPage]() {
 
          if (!safeResultsPage) {
             qWarning() << "ResultsPage was deleted before timer fired";
