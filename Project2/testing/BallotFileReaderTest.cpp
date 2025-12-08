@@ -162,7 +162,6 @@ TEST_F(BallotFileReaderTest, SimpleSixtyPercentTest) {
     ASSERT_EQ(ballots[0]->getCandidate()->getName(), "Shana");
     ASSERT_EQ(invalidBallots[0]->getCandidate()->getName(), "Mai");
 }
-
 // Main for individual file testing
 // g++ BallotFileReaderTest.cpp ../src/Ballot.cpp ../src/Candidate.cpp ../src/BallotFileReader.cpp -lgtest -g -o bfr; ./bfr; rm bfr
 int main(int argc, char **argv) {
