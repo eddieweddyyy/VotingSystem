@@ -1,0 +1,47 @@
+\doxysection{/home/emily/repo-\/\+Team5/\+Project2/src/\+Ballot\+Test.cpp File Reference}
+\hypertarget{BallotTest_8cpp}{}\label{BallotTest_8cpp}\index{/home/emily/repo-\/Team5/Project2/src/BallotTest.cpp@{/home/emily/repo-\/Team5/Project2/src/BallotTest.cpp}}
+
+
+Unit tests for the \doxylink{classBallot}{Ballot} file class via googletest.  
+
+
+{\ttfamily \#include "{}gtest/gtest.\+h"{}}\newline
+{\ttfamily \#include "{}../src/\+Ballot.\+h"{}}\newline
+{\ttfamily \#include "{}../src/\+Candidate.\+h"{}}\newline
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classBallotTest}{Ballot\+Test}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{BallotTest_8cpp_a39f0a446ee63715d1c1da52759170fbd}\label{BallotTest_8cpp_a39f0a446ee63715d1c1da52759170fbd} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Id)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot_a1ff11d3400230f4837fdec904d7e66fd}{Ballot\+::get\+Id()} returns the same id from construction. \end{DoxyCompactList}\item 
+\Hypertarget{BallotTest_8cpp_a201e0bf9cf8f13de598536ad58e09370}\label{BallotTest_8cpp_a201e0bf9cf8f13de598536ad58e09370} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Shuffle\+Id)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot_a3753c552bdce1ddac2d71133b9184214}{Ballot\+::get\+Shuffle\+Id()} updates after calling \doxylink{classBallot_a89e8c1849e33fde8e819f021c6110e56}{Ballot\+::set\+Shuffle\+Id()} \end{DoxyCompactList}\item 
+\Hypertarget{BallotTest_8cpp_a0a6b7165e4a96b987d2c9eaac39dac8e}\label{BallotTest_8cpp_a0a6b7165e4a96b987d2c9eaac39dac8e} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Get\+Candidate\+Returns\+Null\+Ptr)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot_a1d5c21cfef736d63ad3a450d6fed435f}{Ballot\+::get\+Candidate()} returns a nullptr when having no Candidates. \end{DoxyCompactList}\item 
+\Hypertarget{BallotTest_8cpp_ac49554461441e6a6bbde7e2aab85e8ce}\label{BallotTest_8cpp_ac49554461441e6a6bbde7e2aab85e8ce} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Get\+Candidate\+Returns\+Correct\+Candidate)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot_a1d5c21cfef736d63ad3a450d6fed435f}{Ballot\+::get\+Candidate()} returns the correct \doxylink{classCandidate}{Candidate}. This is determined by the \doxylink{classCandidate}{Candidate}\textquotesingle{}s order within the vector supplied at \doxylink{classBallot}{Ballot} construction. \end{DoxyCompactList}\item 
+\Hypertarget{BallotTest_8cpp_a781367bfe95726e736fce15fdad9cde2}\label{BallotTest_8cpp_a781367bfe95726e736fce15fdad9cde2} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Pop\+Candidate\+Returns\+Null\+Ptr)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot_afe62ab6bf5c701713097e0183515d933}{Ballot\+::pop\+Candidate()} returns a nullptr when having no Candidates. \end{DoxyCompactList}\item 
+\Hypertarget{BallotTest_8cpp_a9f5704ba888774a73bd8d3fb0e7076f8}\label{BallotTest_8cpp_a9f5704ba888774a73bd8d3fb0e7076f8} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Pop\+Candidate\+Actually\+Pops)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot}{Ballot}\+:pop\+Candidate() actually removes a \doxylink{classCandidate}{Candidate}. \end{DoxyCompactList}\item 
+\Hypertarget{BallotTest_8cpp_a6f41457a1b657f49c636bed36f0a1bfc}\label{BallotTest_8cpp_a6f41457a1b657f49c636bed36f0a1bfc} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotTest}{Ballot\+Test}}, Pop\+Candidate\+Correct\+Order)
+\begin{DoxyCompactList}\small\item\em Test if \doxylink{classBallot}{Ballot}\+:pop\+Candidate() removes the Candidates in the order they were supplied from construction. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Unit tests for the \doxylink{classBallot}{Ballot} file class via googletest. 
+
+\begin{DoxyAuthor}{Author}
+Cole Hansen 
+\end{DoxyAuthor}

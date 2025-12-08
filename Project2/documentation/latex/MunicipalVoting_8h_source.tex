@@ -1,0 +1,36 @@
+\doxysection{Municipal\+Voting.\+h}
+\hypertarget{MunicipalVoting_8h_source}{}\label{MunicipalVoting_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/MunicipalVoting.h@{/home/emily/repo-\/Team5/Project2/src/MunicipalVoting.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MUNICIPALVOTING\_H\_}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MUNICIPALVOTING\_H\_}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}VotingAlgorithm.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <cstdlib>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <ctime>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <iomanip>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallot}{Ballot}};}
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCandidate}{Candidate}};}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMunicipalVoting}{MunicipalVoting}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}\ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMunicipalVoting}{MunicipalVoting}}(\textcolor{keywordtype}{int}\ numSeats);}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ std::tuple<std::vector<Candidate*>,\ std::vector<Candidate*>>\ \mbox{\hyperlink{classMunicipalVoting_aef633fa588d25dff7a8fdd242afa939b}{calculateWinners}}(std::vector<Ballot*>\ ballots,\ std::vector<Candidate*>\ candidatevector)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classMunicipalVoting_a23dc054f263a000615002d273f13c1a0}{displayResults}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCandidate}{Candidate}}*\ \mbox{\hyperlink{classMunicipalVoting_abb3dccc8b39a0bfd3889ec28b504f8f4}{tieBreaker}}(std::vector<Candidate*>\ candidatevector)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \};}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ MUNICIPALVOTING\_H\_}}
+
+\end{DoxyCode}

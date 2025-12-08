@@ -1,0 +1,210 @@
+\doxysection{STVVoting Class Reference}
+\hypertarget{classSTVVoting}{}\label{classSTVVoting}\index{STVVoting@{STVVoting}}
+Inheritance diagram for STVVoting\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classSTVVoting}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSTVVoting_a492414237a95aa7f0b794829d86f45f8}{STVVoting}} (int num\+Seats, int cand\+Num)
+\begin{DoxyCompactList}\small\item\em Construct a new STV Voting object. \end{DoxyCompactList}\item 
+\Hypertarget{classSTVVoting_a11f007caff90d00ae1637a3c3eae3ff0}\label{classSTVVoting_a11f007caff90d00ae1637a3c3eae3ff0} 
+void {\bfseries eliminate\+Candidate} ()
+\begin{DoxyCompactList}\small\item\em eliminate candidate with the fewest ballots \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classSTVVoting_a5387e984a4d0280f1ed26987e7f36bea}{display\+Results}} () override
+\begin{DoxyCompactList}\small\item\em display resutls of STV election \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSTVVoting_a494e37a1f863b3f9222f70e2e948b944}{generate\+Audit\+Log}} (std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ ballots)
+\begin{DoxyCompactList}\small\item\em genereate audit log for STV election \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classSTVVoting_ae95619fce4d694b0ec2bc468162875ee}{shuffle\+Ballots}} (std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ ballots)
+\begin{DoxyCompactList}\small\item\em shuffle ballot order \end{DoxyCompactList}\item 
+\Hypertarget{classSTVVoting_a47f2018afca75d0d82aab2b12fe05c81}\label{classSTVVoting_a47f2018afca75d0d82aab2b12fe05c81} 
+void {\bfseries enable\+Shuffle} ()
+\begin{DoxyCompactList}\small\item\em enable ballot shuffling for STV election \end{DoxyCompactList}\item 
+\Hypertarget{classSTVVoting_a46ab958e262d46014b72872cc61322f0}\label{classSTVVoting_a46ab958e262d46014b72872cc61322f0} 
+void {\bfseries disable\+Shuffle} ()
+\begin{DoxyCompactList}\small\item\em disable ballot shuffling for STV election \end{DoxyCompactList}\item 
+std\+::tuple$<$ std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ $>$ \mbox{\hyperlink{classSTVVoting_a32c32ea2ccf9ea9e449542001cc3a6cf}{calculate\+Winners}} (std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ ballots, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ candidates) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classVotingAlgorithm_aee26caa7a65d3839b1840c4b8387e6e5}{Voting\+Algorithm}} (int num\+Seats, int ballot\+Count)
+\begin{DoxyCompactList}\small\item\em Construct a new Voting Algorithm object. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classVotingAlgorithm_a22c80a58aed246d7cbcdd4a1d87e31c5}{get\+Seats}} () const
+\begin{DoxyCompactList}\small\item\em Get the Seats object. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classVotingAlgorithm_a7c390397afe70456bfcdda3924ec98ce}{get\+Candidate\+List}} () const
+\begin{DoxyCompactList}\small\item\em Get the \doxylink{classCandidate}{Candidate} List object. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classVotingAlgorithm_a7e1893fe46949de41b565026dff34bca}{get\+Num\+Ballots}} () const
+\begin{DoxyCompactList}\small\item\em Get the Num Ballots object. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classVotingAlgorithm_a32a8507899a5844e6404cd9d1c812f4d}{get\+Winners}} () const
+\begin{DoxyCompactList}\small\item\em Get the Winners object. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classVotingAlgorithm_a3fef7f1de7a17b59fab4f329eecc489f}{get\+Eliminated}} () const
+\begin{DoxyCompactList}\small\item\em Get the Eliminated object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVotingAlgorithm_a81ca817f1693139172be466f8d1d2258}{set\+Seats}} (int num\+Seats)
+\begin{DoxyCompactList}\small\item\em Set the Seats object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classSTVVoting_a9d651ec6f8c8c1b7aa92cbe0823335f6}{tie\+Breaker}} (std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ tied\+Candidates)
+\begin{DoxyCompactList}\small\item\em Construct a new Plurality Voting object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions inherited from \mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classVotingAlgorithm_a689e1d82bd0a1192fd30942abeffe0fe}{find\+Candidate}} (const std\+::string \&name, const std\+::string \&party)
+\begin{DoxyCompactList}\small\item\em Find a candidate by name and party. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVotingAlgorithm_a8b3f7033cbd5becf9a179fcaed21db3c}{elect\+Candidate}} (\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*}candidate)
+\begin{DoxyCompactList}\small\item\em Move a candidate to the winners list. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVotingAlgorithm_a44ade9836a259f198572090f8fcbaee0}{eliminate\+Candidate}} (\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*}candidate)
+\begin{DoxyCompactList}\small\item\em Move a candidate to the eliminated list. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classSTVVoting_a35ace6ccfde9b79150c4381f3b68dc3c}\label{classSTVVoting_a35ace6ccfde9b79150c4381f3b68dc3c} 
+int {\bfseries seats}
+\item 
+\Hypertarget{classSTVVoting_a1cdfe4609c8ccf65e10218723f10aafc}\label{classSTVVoting_a1cdfe4609c8ccf65e10218723f10aafc} 
+int {\bfseries num\+Ballots}
+\item 
+\Hypertarget{classSTVVoting_afbf2dbbc84b1302ad2effd13f4d2ce73}\label{classSTVVoting_afbf2dbbc84b1302ad2effd13f4d2ce73} 
+int {\bfseries candidate\+Count}
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries winners}
+\begin{DoxyCompactList}\small\item\em Protected member variables accessible to derived classes. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries eliminated}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries candidates}
+\item 
+int {\bfseries seats}
+\item 
+int {\bfseries num\+Ballots}
+\item 
+int {\bfseries candidate\+Count}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classSTVVoting_a492414237a95aa7f0b794829d86f45f8}\label{classSTVVoting_a492414237a95aa7f0b794829d86f45f8} 
+\index{STVVoting@{STVVoting}!STVVoting@{STVVoting}}
+\index{STVVoting@{STVVoting}!STVVoting@{STVVoting}}
+\doxysubsubsection{\texorpdfstring{STVVoting()}{STVVoting()}}
+{\footnotesize\ttfamily STVVoting\+::\+STVVoting (\begin{DoxyParamCaption}\item[{int}]{seat\+Num,  }\item[{int}]{cand\+Num }\end{DoxyParamCaption})}
+
+
+
+Construct a new STV Voting object. 
+
+Construct a new STV Voting \+:: STV Voting object.
+
+
+\begin{DoxyParams}{Parameters}
+{\em num\+Seats} & \\
+\hline
+{\em cand\+Num} & \\
+\hline
+{\em seat\+Num,cand\+Num} & \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSTVVoting_a32c32ea2ccf9ea9e449542001cc3a6cf}\label{classSTVVoting_a32c32ea2ccf9ea9e449542001cc3a6cf} 
+\index{STVVoting@{STVVoting}!calculateWinners@{calculateWinners}}
+\index{calculateWinners@{calculateWinners}!STVVoting@{STVVoting}}
+\doxysubsubsection{\texorpdfstring{calculateWinners()}{calculateWinners()}}
+{\footnotesize\ttfamily std\+::tuple$<$ std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ $>$ STVVoting\+::calculate\+Winners (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$}]{ballots,  }\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{candidates }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballots} & \\
+\hline
+{\em candidates} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+std\+::tuple\texorpdfstring{$<$}{<}std\+::list$<$\+Candidate$>$, std\+::list$<$\+Candidate$>$\texorpdfstring{$>$}{>} 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classVotingAlgorithm_a4394260b5926274473ff57c98935af83}{Voting\+Algorithm}}.
+
+\Hypertarget{classSTVVoting_a5387e984a4d0280f1ed26987e7f36bea}\label{classSTVVoting_a5387e984a4d0280f1ed26987e7f36bea} 
+\index{STVVoting@{STVVoting}!displayResults@{displayResults}}
+\index{displayResults@{displayResults}!STVVoting@{STVVoting}}
+\doxysubsubsection{\texorpdfstring{displayResults()}{displayResults()}}
+{\footnotesize\ttfamily std\+::string STVVoting\+::display\+Results (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+display resutls of STV election 
+
+
+
+Implements \mbox{\hyperlink{classVotingAlgorithm_a19d63aad726850294c12beeb8902b5fc}{Voting\+Algorithm}}.
+
+\Hypertarget{classSTVVoting_a494e37a1f863b3f9222f70e2e948b944}\label{classSTVVoting_a494e37a1f863b3f9222f70e2e948b944} 
+\index{STVVoting@{STVVoting}!generateAuditLog@{generateAuditLog}}
+\index{generateAuditLog@{generateAuditLog}!STVVoting@{STVVoting}}
+\doxysubsubsection{\texorpdfstring{generateAuditLog()}{generateAuditLog()}}
+{\footnotesize\ttfamily void STVVoting\+::generate\+Audit\+Log (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$}]{ballots }\end{DoxyParamCaption})}
+
+
+
+genereate audit log for STV election 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballots} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSTVVoting_ae95619fce4d694b0ec2bc468162875ee}\label{classSTVVoting_ae95619fce4d694b0ec2bc468162875ee} 
+\index{STVVoting@{STVVoting}!shuffleBallots@{shuffleBallots}}
+\index{shuffleBallots@{shuffleBallots}!STVVoting@{STVVoting}}
+\doxysubsubsection{\texorpdfstring{shuffleBallots()}{shuffleBallots()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ STVVoting\+::shuffle\+Ballots (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$}]{ballots }\end{DoxyParamCaption})}
+
+
+
+shuffle ballot order 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballots} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+shuffled ballots 
+\end{DoxyReturn}
+\Hypertarget{classSTVVoting_a9d651ec6f8c8c1b7aa92cbe0823335f6}\label{classSTVVoting_a9d651ec6f8c8c1b7aa92cbe0823335f6} 
+\index{STVVoting@{STVVoting}!tieBreaker@{tieBreaker}}
+\index{tieBreaker@{tieBreaker}!STVVoting@{STVVoting}}
+\doxysubsubsection{\texorpdfstring{tieBreaker()}{tieBreaker()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} STVVoting\+::tie\+Breaker (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{tied\+Candidates }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}, {\ttfamily [virtual]}}
+
+
+
+Construct a new Plurality Voting object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em tied\+Candidates} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{classCandidate}{Candidate} 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classVotingAlgorithm_a020f25fcdc7f044167ff15cb2f7ae868}{Voting\+Algorithm}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/STVVoting.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/STVVoting.\+cpp\end{DoxyCompactItemize}

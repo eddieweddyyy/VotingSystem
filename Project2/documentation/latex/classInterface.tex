@@ -1,0 +1,99 @@
+\doxysection{Interface Class Reference}
+\hypertarget{classInterface}{}\label{classInterface}\index{Interface@{Interface}}
+
+
+Base interface for the system.  
+
+
+
+
+{\ttfamily \#include $<$Interface.\+h$>$}
+
+Inheritance diagram for Interface\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classInterface}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Slots}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classInterface_a214f277ba359365235bb198caac39ff5}\label{classInterface_a214f277ba359365235bb198caac39ff5} 
+void {\bfseries go\+To\+Main\+Window} ()
+\begin{DoxyCompactList}\small\item\em Set the current page to main window page. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_aef7630c64f758ee292934fec8e0bc639}\label{classInterface_aef7630c64f758ee292934fec8e0bc639} 
+void {\bfseries go\+To\+Results\+Page} ()
+\begin{DoxyCompactList}\small\item\em Set the current page to the results page. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_aebf63e5e8bcbcd3bfbd45d3d589cc363}\label{classInterface_aebf63e5e8bcbcd3bfbd45d3d589cc363} 
+void {\bfseries go\+To\+Voting} ()
+\begin{DoxyCompactList}\small\item\em Set the current page to the voting page. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_af452f60b304f1d058d7eadfb6f648250}\label{classInterface_af452f60b304f1d058d7eadfb6f648250} 
+void {\bfseries go\+To\+Help\+Page} ()
+\begin{DoxyCompactList}\small\item\em Set the current page to the help page. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_a1d69c82d7a61672d9ef51da4b0d3aeb2}\label{classInterface_a1d69c82d7a61672d9ef51da4b0d3aeb2} 
+void {\bfseries begin\+Voting} (std\+::vector$<$ std\+::string $>$ ballot\+Files, bool shuffle\+Enabled)
+\begin{DoxyCompactList}\small\item\em Start the election based on info from main window. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_ab9872a57fa056afa5404c03839ec56a2}\label{classInterface_ab9872a57fa056afa5404c03839ec56a2} 
+void {\bfseries return\+From\+Help\+Page} ()
+\begin{DoxyCompactList}\small\item\em Return to the page that was open before opening the help page. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classInterface_ae040472e96c712ed6d6f73d34fa5ff09}\label{classInterface_ae040472e96c712ed6d6f73d34fa5ff09} 
+void {\bfseries finished\+Voting} ()
+\item 
+\Hypertarget{classInterface_ab8a506ae8b0f7a79b9c3348bd86c848d}\label{classInterface_ab8a506ae8b0f7a79b9c3348bd86c848d} 
+void {\bfseries access\+Help} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classInterface_aedecb2b6b3994bc9732c346dd7d05ce7}{Interface}} (QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\begin{DoxyCompactList}\small\item\em Create new \doxylink{classInterface}{Interface} object. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_a19179888f29f18f1be54a3dfe98f68c0}\label{classInterface_a19179888f29f18f1be54a3dfe98f68c0} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Interface} ()
+\begin{DoxyCompactList}\small\item\em Delete \doxylink{classInterface}{Interface}\textquotesingle{}s allocated memory. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_a2aa3c1ed32ec203c1c5a277bd32c4459}\label{classInterface_a2aa3c1ed32ec203c1c5a277bd32c4459} 
+\mbox{\hyperlink{classInput}{Input}} \texorpdfstring{$\ast$}{*} {\bfseries get\+Input} ()
+\begin{DoxyCompactList}\small\item\em Get \doxylink{classInput}{Input} class for testing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Base interface for the system. 
+
+./\+Voting\+System to run the entire system.
+
+To build the system (Must be done on CSE Lab computer or through Vole, not SSHing into a lab machine)\+:
+\begin{DoxyEnumerate}
+\item If build folder exists, delete it. Create a new build folder
+\item cd into the build folder and run\+: cmake .. -\/DCMAKE\+\_\+\+PREFIX\+\_\+\+PATH="{}\$\+HOME/repo-\/\+Team5/\+Lib/qt\+\_\+linux/qt\+\_\+install"{} -\/DQt6\+\_\+\+DIR="{}\$\+HOME/repo-\/\+Team5/\+Lib/qt\+\_\+linux/qt\+\_\+install/lib/cmake/\+Qt6"{} May need to change \$\+HOME if it does not match the actual path
+
+If not on CSE Lab machine, may just be able to run cmake ..
+\begin{DoxyEnumerate}
+\item cd out of build folder in to repo-\/\+Team5 main folder and run\+: cmake --build build
+
+If this failed due to\+: \textquotesingle{}Test run of "{}moc"{} executable "{}/home/krame965/repo-\/\+Team5/\+Lib/qt\+\_\+linux/qt\+\_\+install/libexec/moc"{} failed.\textquotesingle{}\+:
+
+Run\+: chmod +x \$\+HOME/repo-\/\+Team5/\+Lib/qt\+\_\+linux/qt\+\_\+install/libexec/\texorpdfstring{$\ast$}{*}
+
+Verify with (should show that it is executable)\+: ls -\/l \$\+HOME/repo-\/\+Team5/\+Lib/qt\+\_\+linux/qt\+\_\+install/libexec/moc 
+\end{DoxyEnumerate}
+\end{DoxyEnumerate}
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classInterface_aedecb2b6b3994bc9732c346dd7d05ce7}\label{classInterface_aedecb2b6b3994bc9732c346dd7d05ce7} 
+\index{Interface@{Interface}!Interface@{Interface}}
+\index{Interface@{Interface}!Interface@{Interface}}
+\doxysubsubsection{\texorpdfstring{Interface()}{Interface()}}
+{\footnotesize\ttfamily Interface\+::\+Interface (\begin{DoxyParamCaption}\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Create new \doxylink{classInterface}{Interface} object. 
+
+This object moniters the connections between the different pages 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Interface.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Interface.\+cpp\end{DoxyCompactItemize}

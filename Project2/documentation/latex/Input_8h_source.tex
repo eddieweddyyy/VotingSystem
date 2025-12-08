@@ -1,0 +1,43 @@
+\doxysection{Input.\+h}
+\hypertarget{Input_8h_source}{}\label{Input_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/Input.h@{/home/emily/repo-\/Team5/Project2/src/Input.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}Ballot.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}Candidate.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}VotingAlgorithm.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}BallotFileReader.h"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}STVVoting.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}PluralityVoting.h"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}MunicipalVoting.h"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}STVBallotErrorWriter.h"{}}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#ifndef\ INPUT\_H}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#define\ INPUT\_H}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classInput}{Input}}}
+\DoxyCodeLine{00018\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{classInput_abae3f379d3f157cf42dc857309832dba}{Input}}();}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInput_ab84d6c41fe984f731e6e94b437d356f2}{chooseElectionType}}(std::string\ type);}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInput_a0135cb44cfe8e5397421b0694fead052}{loadBallots}}(std::vector<std::string>\ ballotFiles);}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInput_ab19882dcd3daf3fd9ccc69023673a0e1}{inputSeats}}(\textcolor{keywordtype}{int}\ seatNum);}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInput_ae39ac53f7c9e84364f398880e87e91fb}{runElection}}();}
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}*\ \mbox{\hyperlink{classInput_a83df74c0d85740df66607eb4fec2bd56}{getElection}}();}
+\DoxyCodeLine{00050\ \ \ \ \ std::string\ \mbox{\hyperlink{classInput_a6bc60d964cf24f64805e084451d27b25}{displayResults}}();}
+\DoxyCodeLine{00054\ \ \ \ \ std::vector<Ballot*>\ \mbox{\hyperlink{classInput_a91dc402e443ac296b1720170ebea388f}{getBallots}}();}
+\DoxyCodeLine{00058\ \ \ \ \ std::vector<Candidate*>\ \mbox{\hyperlink{classInput_ae9d1f48aaa931d4ec51b565c0ec6234a}{getCandidates}}();}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classInput_a6161db0746bbca1f681b5637ebe773e7}{getSeats}}();}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00069\ \ \ \ \ std::vector<Ballot*>\ ballots;}
+\DoxyCodeLine{00073\ \ \ \ \ \mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}*\ election;}
+\DoxyCodeLine{00077\ \ \ \ \ std::vector<Candidate*>\ candidates;}
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keywordtype}{int}\ numSeats;}
+\DoxyCodeLine{00082\ \};}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00084\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

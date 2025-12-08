@@ -1,0 +1,37 @@
+\doxysection{Audit\+Log\+Writer.\+h}
+\hypertarget{AuditLogWriter_8h_source}{}\label{AuditLogWriter_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/AuditLogWriter.h@{/home/emily/repo-\/Team5/Project2/src/AuditLogWriter.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ AUDITLOGWRITER\_H\_}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ AUDITLOGWRITER\_H\_}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <ctime>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <iomanip>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <algorithm>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallot}{Ballot}};}
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCandidate}{Candidate}};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAuditLogWriter}{AuditLogWriter}}\ \{}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ std::vector<std::map<std::string,\ std::vector<int>>>\ ballotsPerRound;}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ std::time\_t\ date;}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAuditLogWriter_a9e1b9d8d9b98eebadab474e3c3edad82}{AuditLogWriter}}();}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAuditLogWriter_a1913b444884d5a331c301e24fee94b53}{appendBallots}}(std::vector<Candidate*>\ candidateList);}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAuditLogWriter_a2348b253ddc411f18f46807a48d0e3c0}{writeLog}}(\textcolor{keywordtype}{int}\ seats,\ \textcolor{keywordtype}{int}\ numCandidates,\ std::vector<Candidate*>\ electedList,\ std::vector<Candidate*>\ eliminatedList,\ std::vector<Ballot*>\ ballots);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ AUDITLOGWRITER\_H\_}}
+
+\end{DoxyCode}

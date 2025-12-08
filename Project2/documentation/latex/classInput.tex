@@ -1,0 +1,84 @@
+\doxysection{Input Class Reference}
+\hypertarget{classInput}{}\label{classInput}\index{Input@{Input}}
+
+
+Connects UI to background logic to perform voting.  
+
+
+
+
+{\ttfamily \#include $<$Input.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classInput_abae3f379d3f157cf42dc857309832dba}\label{classInput_abae3f379d3f157cf42dc857309832dba} 
+{\bfseries Input} ()
+\begin{DoxyCompactList}\small\item\em Create new \doxylink{classInput}{Input} object. \end{DoxyCompactList}\item 
+\Hypertarget{classInput_ab84d6c41fe984f731e6e94b437d356f2}\label{classInput_ab84d6c41fe984f731e6e94b437d356f2} 
+void {\bfseries choose\+Election\+Type} (std\+::string type)
+\begin{DoxyCompactList}\small\item\em Determine if chosen election is \doxylink{classSTVVoting}{STVVoting}, Plurality, or \doxylink{classMunicipalVoting}{Municipal\+Voting} election. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classInput_a0135cb44cfe8e5397421b0694fead052}{load\+Ballots}} (std\+::vector$<$ std\+::string $>$ ballot\+Files)
+\begin{DoxyCompactList}\small\item\em Read the ballot information from the given ballot files and save them as \doxylink{classBallot}{Ballot}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classInput_ab19882dcd3daf3fd9ccc69023673a0e1}{input\+Seats}} (int seat\+Num)
+\begin{DoxyCompactList}\small\item\em Set up the number of seats in the election. \end{DoxyCompactList}\item 
+\Hypertarget{classInput_ae39ac53f7c9e84364f398880e87e91fb}\label{classInput_ae39ac53f7c9e84364f398880e87e91fb} 
+void {\bfseries run\+Election} ()
+\begin{DoxyCompactList}\small\item\em Run the election based on set information. \end{DoxyCompactList}\item 
+\Hypertarget{classInput_a83df74c0d85740df66607eb4fec2bd56}\label{classInput_a83df74c0d85740df66607eb4fec2bd56} 
+\mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}} \texorpdfstring{$\ast$}{*} {\bfseries get\+Election} ()
+\begin{DoxyCompactList}\small\item\em Get the election. \end{DoxyCompactList}\item 
+\Hypertarget{classInput_a6bc60d964cf24f64805e084451d27b25}\label{classInput_a6bc60d964cf24f64805e084451d27b25} 
+std\+::string {\bfseries display\+Results} ()
+\begin{DoxyCompactList}\small\item\em return the string that shows the results of the election \end{DoxyCompactList}\item 
+\Hypertarget{classInput_a91dc402e443ac296b1720170ebea388f}\label{classInput_a91dc402e443ac296b1720170ebea388f} 
+std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries get\+Ballots} ()
+\begin{DoxyCompactList}\small\item\em return the ballot list \end{DoxyCompactList}\item 
+\Hypertarget{classInput_ae9d1f48aaa931d4ec51b565c0ec6234a}\label{classInput_ae9d1f48aaa931d4ec51b565c0ec6234a} 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries get\+Candidates} ()
+\begin{DoxyCompactList}\small\item\em return the candidate list \end{DoxyCompactList}\item 
+\Hypertarget{classInput_a6161db0746bbca1f681b5637ebe773e7}\label{classInput_a6161db0746bbca1f681b5637ebe773e7} 
+int {\bfseries get\+Seats} ()
+\begin{DoxyCompactList}\small\item\em return the number of seats \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Connects UI to background logic to perform voting. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classInput_ab19882dcd3daf3fd9ccc69023673a0e1}\label{classInput_ab19882dcd3daf3fd9ccc69023673a0e1} 
+\index{Input@{Input}!inputSeats@{inputSeats}}
+\index{inputSeats@{inputSeats}!Input@{Input}}
+\doxysubsubsection{\texorpdfstring{inputSeats()}{inputSeats()}}
+{\footnotesize\ttfamily void Input\+::input\+Seats (\begin{DoxyParamCaption}\item[{int}]{seat\+Num }\end{DoxyParamCaption})}
+
+
+
+Set up the number of seats in the election. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em seat\+Num} & number of seats given by the ballot file \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classInput_a0135cb44cfe8e5397421b0694fead052}\label{classInput_a0135cb44cfe8e5397421b0694fead052} 
+\index{Input@{Input}!loadBallots@{loadBallots}}
+\index{loadBallots@{loadBallots}!Input@{Input}}
+\doxysubsubsection{\texorpdfstring{loadBallots()}{loadBallots()}}
+{\footnotesize\ttfamily void Input\+::load\+Ballots (\begin{DoxyParamCaption}\item[{std\+::vector$<$ std\+::string $>$}]{ballot\+Files }\end{DoxyParamCaption})}
+
+
+
+Read the ballot information from the given ballot files and save them as \doxylink{classBallot}{Ballot}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballot\+Files} & list of ballot file names \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Input.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Input.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,148 @@
+\doxysection{Ballot\+File\+Reader Class Reference}
+\hypertarget{classBallotFileReader}{}\label{classBallotFileReader}\index{BallotFileReader@{BallotFileReader}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBallotFileReader_a4c124f45af2d1738d59535d2e4d83b38}{Ballot\+File\+Reader}} (std\+::string ballot\+File\+Name)
+\begin{DoxyCompactList}\small\item\em Constructor. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classBallotFileReader_a7f50f63d3098e79c5dbc4df99b2698df}{get\+Election\+Type}} ()
+\begin{DoxyCompactList}\small\item\em Get the election type. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classBallotFileReader_a24ee326643762c15154f6d94184fdfff}{get\+Num\+Seats}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of seats for the election being read. \end{DoxyCompactList}\item 
+\Hypertarget{classBallotFileReader_a8bcc9789bf627f4d8337f64d20751eab}\label{classBallotFileReader_a8bcc9789bf627f4d8337f64d20751eab} 
+void {\bfseries set\+Ballot\+File\+Name} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Set ballot name to use the same reader for all ballots. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classBallotFileReader_aada46f0f9f70c36f59dd4f20cd7d6b45}{get\+Ballots}} ()
+\begin{DoxyCompactList}\small\item\em Get the ballots read in from the file. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classBallotFileReader_abb93c7ff6f420944e531c524832ecfd4}{get\+Invalid\+Ballots}} ()
+\begin{DoxyCompactList}\small\item\em Get the invalid ballots read in from the file. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classBallotFileReader_a73892b9facc8c131dfd006dc18653414}{get\+Candidates}} ()
+\begin{DoxyCompactList}\small\item\em Get the candidates read in from the file. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read}} (int start\+Ballot\+Id)
+\begin{DoxyCompactList}\small\item\em Read in the ballot file. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classBallotFileReader_a4c124f45af2d1738d59535d2e4d83b38}\label{classBallotFileReader_a4c124f45af2d1738d59535d2e4d83b38} 
+\index{BallotFileReader@{BallotFileReader}!BallotFileReader@{BallotFileReader}}
+\index{BallotFileReader@{BallotFileReader}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{BallotFileReader()}{BallotFileReader()}}
+{\footnotesize\ttfamily Ballot\+File\+Reader\+::\+Ballot\+File\+Reader (\begin{DoxyParamCaption}\item[{std\+::string}]{ballot\+File\+Name }\end{DoxyParamCaption})}
+
+
+
+Constructor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballot\+File\+Name} & the name of the ballot file to read in. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classBallotFileReader_aada46f0f9f70c36f59dd4f20cd7d6b45}\label{classBallotFileReader_aada46f0f9f70c36f59dd4f20cd7d6b45} 
+\index{BallotFileReader@{BallotFileReader}!getBallots@{getBallots}}
+\index{getBallots@{getBallots}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{getBallots()}{getBallots()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ Ballot\+File\+Reader\+::get\+Ballots (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the ballots read in from the file. 
+
+Must have called \doxylink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read()} before.
+
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Ballot\texorpdfstring{$\ast$}{*}$>$ 
+\end{DoxyReturn}
+\Hypertarget{classBallotFileReader_a73892b9facc8c131dfd006dc18653414}\label{classBallotFileReader_a73892b9facc8c131dfd006dc18653414} 
+\index{BallotFileReader@{BallotFileReader}!getCandidates@{getCandidates}}
+\index{getCandidates@{getCandidates}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{getCandidates()}{getCandidates()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ Ballot\+File\+Reader\+::get\+Candidates (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the candidates read in from the file. 
+
+Must have called \doxylink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read()} before.
+
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Candidate\texorpdfstring{$\ast$}{*}$>$ 
+\end{DoxyReturn}
+\Hypertarget{classBallotFileReader_a7f50f63d3098e79c5dbc4df99b2698df}\label{classBallotFileReader_a7f50f63d3098e79c5dbc4df99b2698df} 
+\index{BallotFileReader@{BallotFileReader}!getElectionType@{getElectionType}}
+\index{getElectionType@{getElectionType}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{getElectionType()}{getElectionType()}}
+{\footnotesize\ttfamily std\+::string Ballot\+File\+Reader\+::get\+Election\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the election type. 
+
+Must have called \doxylink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read()} before.
+
+Return values include the strings\+: "{}\+STV"{}\+: Single Transferable Vote "{}\+PV"{}\+: Plurality Vote "{}\+MV"{}\+: Municipal Vote
+
+\begin{DoxyReturn}{Returns}
+std\+::string 
+\end{DoxyReturn}
+\Hypertarget{classBallotFileReader_abb93c7ff6f420944e531c524832ecfd4}\label{classBallotFileReader_abb93c7ff6f420944e531c524832ecfd4} 
+\index{BallotFileReader@{BallotFileReader}!getInvalidBallots@{getInvalidBallots}}
+\index{getInvalidBallots@{getInvalidBallots}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{getInvalidBallots()}{getInvalidBallots()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ Ballot\+File\+Reader\+::get\+Invalid\+Ballots (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the invalid ballots read in from the file. 
+
+Must have called \doxylink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read()} before.
+
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Ballot\texorpdfstring{$\ast$}{*}$>$ 
+\end{DoxyReturn}
+\Hypertarget{classBallotFileReader_a24ee326643762c15154f6d94184fdfff}\label{classBallotFileReader_a24ee326643762c15154f6d94184fdfff} 
+\index{BallotFileReader@{BallotFileReader}!getNumSeats@{getNumSeats}}
+\index{getNumSeats@{getNumSeats}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{getNumSeats()}{getNumSeats()}}
+{\footnotesize\ttfamily int Ballot\+File\+Reader\+::get\+Num\+Seats (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the number of seats for the election being read. 
+
+Must have called \doxylink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read()} before.
+
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+\Hypertarget{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}\label{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c} 
+\index{BallotFileReader@{BallotFileReader}!read@{read}}
+\index{read@{read}!BallotFileReader@{BallotFileReader}}
+\doxysubsubsection{\texorpdfstring{read()}{read()}}
+{\footnotesize\ttfamily int Ballot\+File\+Reader\+::read (\begin{DoxyParamCaption}\item[{int}]{start\+Ballot\+Id }\end{DoxyParamCaption})}
+
+
+
+Read in the ballot file. 
+
+Creates ballot and candidates internally accessible via \doxylink{classBallotFileReader_aada46f0f9f70c36f59dd4f20cd7d6b45}{get\+Ballots()} and \doxylink{classBallotFileReader_a73892b9facc8c131dfd006dc18653414}{get\+Candidates()}.
+
+Should only be called once.
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Ballot\+Id} & The starting id to assign ballot objects. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int The new starting id, incremented by the number of ballots created. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Ballot\+File\+Reader.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Ballot\+File\+Reader.\+cpp\end{DoxyCompactItemize}
