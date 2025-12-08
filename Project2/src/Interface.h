@@ -6,6 +6,7 @@
 #include <QApplication>
 #include <QPushButton>
 #include <QTimer>
+#include <QPointer>
 #include "HelpPage.h"
 #include "MainWindow.h"
 #include "ResultsPage.h"
@@ -17,13 +18,33 @@
 namespace Ui {
     class Interface;
 }
-
+/**
+ * @brief Base interface for the system
+ * 
+ * ./VotingSystem to run the entire system.
+ * 
+ * To build the system (Must be done on CSE Lab computer or through Vole, not SSHing into a lab machine):
+ * 1. If build folder exists, delete it. Create a new build folder
+ * 2. cd into the build folder and run: cmake .. -DCMAKE_PREFIX_PATH="$HOME/repo-Team5/Lib/qt_linux/qt_install" -DQt6_DIR="$HOME/repo-Team5/Lib/qt_linux/qt_install/lib/cmake/Qt6"
+ *     May need to change $HOME if it does not match the actual path
+ * 
+ *     If not on CSE Lab machine, may just be able to run cmake ..
+ * 
+ *  3. cd out of build folder in to repo-Team5 main folder and run: cmake --build build
+ * 
+ *     If this failed due to: 'Test run of "moc" executable "/home/krame965/repo-Team5/Lib/qt_linux/qt_install/libexec/moc" failed.':
+ * 
+ *     Run: chmod +x $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/*
+ * 
+ *     Verify with (should show that it is executable): ls -l $HOME/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+ */
 class Interface : public QMainWindow
 {
     Q_OBJECT
 
 signals:
     void finishedVoting();
+    void accessHelp();
 public:
     /**
      * @brief Create new Interface object
@@ -35,6 +56,10 @@ public:
      * @brief Delete Interface's allocated memory
      */
     ~Interface();
+    /**
+     * @brief Get Input class for testing
+     */
+    Input* getInput();
 
 public slots:
     /**
@@ -56,7 +81,7 @@ public slots:
     /**
      * @brief Start the election based on info from main window
      */
-    void beginVoting(std::string type, int seats, std::vector<std::string> ballotFiles, bool shuffleEnabled);
+    void beginVoting(std::vector<std::string> ballotFiles, bool shuffleEnabled);
     /**
      * @brief Return to the page that was open before opening the help page
      */

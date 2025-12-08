@@ -56,6 +56,12 @@ class BallotFileReader {
         int getNumSeats();
 
         /**
+         * @brief Set ballot name to use the same reader for all ballots
+         */
+
+        void setBallotFileName(std::string name);
+
+        /**
          * @brief Get the ballots read in from the file.
          * 
          * Must have called read() before.

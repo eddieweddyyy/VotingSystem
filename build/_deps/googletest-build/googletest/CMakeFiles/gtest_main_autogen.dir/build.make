@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 # Utility rule file for gtest_main_autogen.
 
@@ -68,12 +68,12 @@ include _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/prog
 
 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen: _deps/googletest-build/googletest/gtest_main_autogen/timestamp
 
-_deps/googletest-build/googletest/gtest_main_autogen/timestamp: /usr/lib/qt6/libexec/moc
-_deps/googletest-build/googletest/gtest_main_autogen/timestamp: /usr/lib/qt6/libexec/uic
+_deps/googletest-build/googletest/gtest_main_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+_deps/googletest-build/googletest/gtest_main_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 _deps/googletest-build/googletest/gtest_main_autogen/timestamp: _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target gtest_main"
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest && /usr/bin/cmake -E cmake_autogen /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/AutogenInfo.json ""
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest && /usr/bin/cmake -E touch /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest/gtest_main_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target gtest_main"
+	cd /home/emily/repo-Team5/build/_deps/googletest-build/googletest && /usr/bin/cmake -E cmake_autogen /home/emily/repo-Team5/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/AutogenInfo.json ""
+	cd /home/emily/repo-Team5/build/_deps/googletest-build/googletest && /usr/bin/cmake -E touch /home/emily/repo-Team5/build/_deps/googletest-build/googletest/gtest_main_autogen/timestamp
 
 gtest_main_autogen: _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen
 gtest_main_autogen: _deps/googletest-build/googletest/gtest_main_autogen/timestamp
@@ -85,10 +85,10 @@ _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/build: gtest
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/build
 
 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/clean:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest && $(CMAKE_COMMAND) -P CMakeFiles/gtest_main_autogen.dir/cmake_clean.cmake
+	cd /home/emily/repo-Team5/build/_deps/googletest-build/googletest && $(CMAKE_COMMAND) -P CMakeFiles/gtest_main_autogen.dir/cmake_clean.cmake
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/clean
 
 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/depend:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-src/googletest /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/emily/repo-Team5 /home/emily/repo-Team5/build/_deps/googletest-src/googletest /home/emily/repo-Team5/build /home/emily/repo-Team5/build/_deps/googletest-build/googletest /home/emily/repo-Team5/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/depend
 

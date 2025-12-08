@@ -57,11 +57,15 @@ void Interface::goToVoting(){
     }
 void Interface::goToHelpPage(){
     ui->stackedWidget->setCurrentIndex(3);
+    emit accessHelp();
     }
-void Interface::beginVoting(std::string type, int seats, std::vector<std::string> ballotFiles, bool shuffleEnabled) {
-    input->chooseElectionType(type);
+void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEnabled) {
     input->loadBallots(ballotFiles);
-    input->inputSeats(seats);
+    if (input->getSeats() == 0){
+        std::string message = "Enter a valid number of seats (1 or more)";
+        QMessageBox::warning(this, "Error",  QString::fromStdString(message));
+        return;
+    }
     goToVoting();
     STVVoting* voting = static_cast<STVVoting*>(input->getElection());
     if (voting != nullptr){
@@ -72,15 +76,30 @@ void Interface::beginVoting(std::string type, int seats, std::vector<std::string
             voting->disableShuffle();
         }
     }
-    QTimer::singleShot(100, this, [this]() {
+
+    QPointer<ResultsPage> safeResultsPage = resultsPage;
+    QPointer<Interface> safeThis = this;
+
+    QTimer::singleShot(100, this, [safeThis, safeResultsPage]() {
+
+         if (!safeResultsPage) {
+            qWarning() << "ResultsPage was deleted before timer fired";
+            return;
+        }
+        Input* input = safeThis->input;
+
         input->runElection();
-        emit finishedVoting();
+        emit safeThis->finishedVoting();
         std::string results = input->displayResults();
-        resultsPage->setResults(results);
-        goToResultsPage();
+        safeResultsPage->setResults(results);
+        safeThis->goToResultsPage();
     });
 }
 
 void Interface::returnFromHelpPage(){
     ui->stackedWidget->setCurrentIndex(lastPage);
+}
+
+Input* Interface::getInput(){
+    return input;
 }

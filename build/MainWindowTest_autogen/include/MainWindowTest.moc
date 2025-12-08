@@ -1,17 +1,23 @@
 /****************************************************************************
 ** Meta object code from reading C++ file 'MainWindowTest.cpp'
 **
-** Created by: The Qt Meta Object Compiler version 68 (Qt 6.4.2)
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.9.2)
 **
 ** WARNING! All changes made in this file will be lost!
 *****************************************************************************/
 
-#include <memory>
 #include <QtCore/qmetatype.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
 #if !defined(Q_MOC_OUTPUT_REVISION)
 #error "The header file 'MainWindowTest.cpp' doesn't include <QObject>."
-#elif Q_MOC_OUTPUT_REVISION != 68
-#error "This file was generated using the moc from 6.4.2. It"
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.9.2. It"
 #error "cannot be used with the include files from this version of Qt."
 #error "(The moc has changed too much.)"
 #endif
@@ -20,59 +26,45 @@
 #define Q_CONSTINIT
 #endif
 
-QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
 namespace {
-struct qt_meta_stringdata_MessageBoxSpy_t {
-    uint offsetsAndSizes[2];
-    char stringdata0[14];
-};
-#define QT_MOC_LITERAL(ofs, len) \
-    uint(sizeof(qt_meta_stringdata_MessageBoxSpy_t::offsetsAndSizes) + ofs), len 
-Q_CONSTINIT static const qt_meta_stringdata_MessageBoxSpy_t qt_meta_stringdata_MessageBoxSpy = {
-    {
-        QT_MOC_LITERAL(0, 13)   // "MessageBoxSpy"
-    },
-    "MessageBoxSpy"
-};
-#undef QT_MOC_LITERAL
+struct qt_meta_tag_ZN13MessageBoxSpyE_t {};
 } // unnamed namespace
 
-Q_CONSTINIT static const uint qt_meta_data_MessageBoxSpy[] = {
+template <> constexpr inline auto MessageBoxSpy::qt_create_metaobjectdata<qt_meta_tag_ZN13MessageBoxSpyE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "MessageBoxSpy"
+    };
 
- // content:
-      10,       // revision
-       0,       // classname
-       0,    0, // classinfo
-       0,    0, // methods
-       0,    0, // properties
-       0,    0, // enums/sets
-       0,    0, // constructors
-       0,       // flags
-       0,       // signalCount
-
-       0        // eod
-};
-
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<MessageBoxSpy, qt_meta_tag_ZN13MessageBoxSpyE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
 Q_CONSTINIT const QMetaObject MessageBoxSpy::staticMetaObject = { {
     QMetaObject::SuperData::link<QObject::staticMetaObject>(),
-    qt_meta_stringdata_MessageBoxSpy.offsetsAndSizes,
-    qt_meta_data_MessageBoxSpy,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.data,
     qt_static_metacall,
     nullptr,
-    qt_incomplete_metaTypeArray<qt_meta_stringdata_MessageBoxSpy_t,
-        // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<MessageBoxSpy, std::true_type>
-    >,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.metaTypes,
     nullptr
 } };
 
 void MessageBoxSpy::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
-    (void)_o;
-    (void)_id;
+    auto *_t = static_cast<MessageBoxSpy *>(_o);
+    (void)_t;
     (void)_c;
+    (void)_id;
     (void)_a;
 }
 
@@ -84,7 +76,7 @@ const QMetaObject *MessageBoxSpy::metaObject() const
 void *MessageBoxSpy::qt_metacast(const char *_clname)
 {
     if (!_clname) return nullptr;
-    if (!strcmp(_clname, qt_meta_stringdata_MessageBoxSpy.stringdata0))
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN13MessageBoxSpyE_t>.strings))
         return static_cast<void*>(this);
     return QObject::qt_metacast(_clname);
 }
@@ -95,195 +87,97 @@ int MessageBoxSpy::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     return _id;
 }
 namespace {
-struct qt_meta_stringdata_MainWindowTest_t {
-    uint offsetsAndSizes[42];
-    char stringdata0[15];
-    char stringdata1[13];
-    char stringdata2[1];
-    char stringdata3[16];
-    char stringdata4[5];
-    char stringdata5[8];
-    char stringdata6[22];
-    char stringdata7[28];
-    char stringdata8[18];
-    char stringdata9[31];
-    char stringdata10[29];
-    char stringdata11[33];
-    char stringdata12[27];
-    char stringdata13[31];
-    char stringdata14[32];
-    char stringdata15[30];
-    char stringdata16[35];
-    char stringdata17[36];
-    char stringdata18[31];
-    char stringdata19[37];
-    char stringdata20[38];
-};
-#define QT_MOC_LITERAL(ofs, len) \
-    uint(sizeof(qt_meta_stringdata_MainWindowTest_t::offsetsAndSizes) + ofs), len 
-Q_CONSTINIT static const qt_meta_stringdata_MainWindowTest_t qt_meta_stringdata_MainWindowTest = {
-    {
-        QT_MOC_LITERAL(0, 14),  // "MainWindowTest"
-        QT_MOC_LITERAL(15, 12),  // "initTestCase"
-        QT_MOC_LITERAL(28, 0),  // ""
-        QT_MOC_LITERAL(29, 15),  // "cleanupTestCase"
-        QT_MOC_LITERAL(45, 4),  // "init"
-        QT_MOC_LITERAL(50, 7),  // "cleanup"
-        QT_MOC_LITERAL(58, 21),  // "testCannotInput0Seats"
-        QT_MOC_LITERAL(80, 27),  // "testCannotInput0BallotFiles"
-        QT_MOC_LITERAL(108, 17),  // "testBothCannotBe0"
-        QT_MOC_LITERAL(126, 30),  // "testCannotHaveDuplicateBallots"
-        QT_MOC_LITERAL(157, 28),  // "testOnlyAcceptsValidCSVFiles"
-        QT_MOC_LITERAL(186, 32),  // "testPluralityVotingSignalCorrect"
-        QT_MOC_LITERAL(219, 26),  // "testSTVVotingSignalCorrect"
-        QT_MOC_LITERAL(246, 30),  // "testEnableShuffleChangesSignal"
-        QT_MOC_LITERAL(277, 31),  // "testDisableShuffleChangesSignal"
-        QT_MOC_LITERAL(309, 29),  // "testSendingSignalClearsInputs"
-        QT_MOC_LITERAL(339, 34),  // "testInputtingBallotFileClears..."
-        QT_MOC_LITERAL(374, 35),  // "testInputtingInvalidFileClear..."
-        QT_MOC_LITERAL(410, 30),  // "testSignalContainsCorrectSeats"
-        QT_MOC_LITERAL(441, 36),  // "testSignalContainsCorrectBall..."
-        QT_MOC_LITERAL(478, 37)   // "testSignalContainsMultipleBal..."
-    },
-    "MainWindowTest",
-    "initTestCase",
-    "",
-    "cleanupTestCase",
-    "init",
-    "cleanup",
-    "testCannotInput0Seats",
-    "testCannotInput0BallotFiles",
-    "testBothCannotBe0",
-    "testCannotHaveDuplicateBallots",
-    "testOnlyAcceptsValidCSVFiles",
-    "testPluralityVotingSignalCorrect",
-    "testSTVVotingSignalCorrect",
-    "testEnableShuffleChangesSignal",
-    "testDisableShuffleChangesSignal",
-    "testSendingSignalClearsInputs",
-    "testInputtingBallotFileClearsInput",
-    "testInputtingInvalidFileClearsInput",
-    "testSignalContainsCorrectSeats",
-    "testSignalContainsCorrectBallotFiles",
-    "testSignalContainsMultipleBallotFiles"
-};
-#undef QT_MOC_LITERAL
+struct qt_meta_tag_ZN14MainWindowTestE_t {};
 } // unnamed namespace
 
-Q_CONSTINIT static const uint qt_meta_data_MainWindowTest[] = {
+template <> constexpr inline auto MainWindowTest::qt_create_metaobjectdata<qt_meta_tag_ZN14MainWindowTestE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "MainWindowTest",
+        "initTestCase",
+        "",
+        "cleanupTestCase",
+        "init",
+        "cleanup",
+        "testCannotInput0Seats",
+        "testCannotInput0BallotFiles",
+        "testCannotHaveDuplicateBallots",
+        "testOnlyAcceptsValidCSVFiles",
+        "testPluralityVotingSignalCorrect",
+        "testSTVVotingSignalCorrect",
+        "testMVVotingSignalCorrect",
+        "testEnableShuffleChangesSignal",
+        "testDisableShuffleChangesSignal",
+        "testInputtingBallotFileClearsInput",
+        "testInputtingInvalidFileClearsInput",
+        "testSignalContainsCorrectSeats",
+        "testSignalContainsCorrectBallotFiles",
+        "testSignalContainsMultipleBallotFiles",
+        "testRemoveBallot"
+    };
 
- // content:
-      10,       // revision
-       0,       // classname
-       0,    0, // classinfo
-      19,   14, // methods
-       0,    0, // properties
-       0,    0, // enums/sets
-       0,    0, // constructors
-       0,       // flags
-       0,       // signalCount
-
- // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,  128,    2, 0x08,    1 /* Private */,
-       3,    0,  129,    2, 0x08,    2 /* Private */,
-       4,    0,  130,    2, 0x08,    3 /* Private */,
-       5,    0,  131,    2, 0x08,    4 /* Private */,
-       6,    0,  132,    2, 0x08,    5 /* Private */,
-       7,    0,  133,    2, 0x08,    6 /* Private */,
-       8,    0,  134,    2, 0x08,    7 /* Private */,
-       9,    0,  135,    2, 0x08,    8 /* Private */,
-      10,    0,  136,    2, 0x08,    9 /* Private */,
-      11,    0,  137,    2, 0x08,   10 /* Private */,
-      12,    0,  138,    2, 0x08,   11 /* Private */,
-      13,    0,  139,    2, 0x08,   12 /* Private */,
-      14,    0,  140,    2, 0x08,   13 /* Private */,
-      15,    0,  141,    2, 0x08,   14 /* Private */,
-      16,    0,  142,    2, 0x08,   15 /* Private */,
-      17,    0,  143,    2, 0x08,   16 /* Private */,
-      18,    0,  144,    2, 0x08,   17 /* Private */,
-      19,    0,  145,    2, 0x08,   18 /* Private */,
-      20,    0,  146,    2, 0x08,   19 /* Private */,
-
- // slots: parameters
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-    QMetaType::Void,
-
-       0        // eod
-};
-
+    QtMocHelpers::UintData qt_methods {
+        // Slot 'initTestCase'
+        QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'cleanupTestCase'
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'init'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'cleanup'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCannotInput0Seats'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCannotInput0BallotFiles'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testCannotHaveDuplicateBallots'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testOnlyAcceptsValidCSVFiles'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testPluralityVotingSignalCorrect'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testSTVVotingSignalCorrect'
+        QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testMVVotingSignalCorrect'
+        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testEnableShuffleChangesSignal'
+        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testDisableShuffleChangesSignal'
+        QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testInputtingBallotFileClearsInput'
+        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testInputtingInvalidFileClearsInput'
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testSignalContainsCorrectSeats'
+        QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testSignalContainsCorrectBallotFiles'
+        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testSignalContainsMultipleBallotFiles'
+        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'testRemoveBallot'
+        QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<MainWindowTest, qt_meta_tag_ZN14MainWindowTestE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
 Q_CONSTINIT const QMetaObject MainWindowTest::staticMetaObject = { {
     QMetaObject::SuperData::link<QObject::staticMetaObject>(),
-    qt_meta_stringdata_MainWindowTest.offsetsAndSizes,
-    qt_meta_data_MainWindowTest,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN14MainWindowTestE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN14MainWindowTestE_t>.data,
     qt_static_metacall,
     nullptr,
-    qt_incomplete_metaTypeArray<qt_meta_stringdata_MainWindowTest_t,
-        // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<MainWindowTest, std::true_type>,
-        // method 'initTestCase'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'cleanupTestCase'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'init'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'cleanup'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testCannotInput0Seats'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testCannotInput0BallotFiles'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testBothCannotBe0'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testCannotHaveDuplicateBallots'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testOnlyAcceptsValidCSVFiles'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testPluralityVotingSignalCorrect'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testSTVVotingSignalCorrect'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testEnableShuffleChangesSignal'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testDisableShuffleChangesSignal'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testSendingSignalClearsInputs'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testInputtingBallotFileClearsInput'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testInputtingInvalidFileClearsInput'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testSignalContainsCorrectSeats'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testSignalContainsCorrectBallotFiles'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        // method 'testSignalContainsMultipleBallotFiles'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>
-    >,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN14MainWindowTestE_t>.metaTypes,
     nullptr
 } };
 
 void MainWindowTest::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
+    auto *_t = static_cast<MainWindowTest *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
-        auto *_t = static_cast<MainWindowTest *>(_o);
-        (void)_t;
         switch (_id) {
         case 0: _t->initTestCase(); break;
         case 1: _t->cleanupTestCase(); break;
@@ -291,19 +185,19 @@ void MainWindowTest::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _
         case 3: _t->cleanup(); break;
         case 4: _t->testCannotInput0Seats(); break;
         case 5: _t->testCannotInput0BallotFiles(); break;
-        case 6: _t->testBothCannotBe0(); break;
-        case 7: _t->testCannotHaveDuplicateBallots(); break;
-        case 8: _t->testOnlyAcceptsValidCSVFiles(); break;
-        case 9: _t->testPluralityVotingSignalCorrect(); break;
-        case 10: _t->testSTVVotingSignalCorrect(); break;
+        case 6: _t->testCannotHaveDuplicateBallots(); break;
+        case 7: _t->testOnlyAcceptsValidCSVFiles(); break;
+        case 8: _t->testPluralityVotingSignalCorrect(); break;
+        case 9: _t->testSTVVotingSignalCorrect(); break;
+        case 10: _t->testMVVotingSignalCorrect(); break;
         case 11: _t->testEnableShuffleChangesSignal(); break;
         case 12: _t->testDisableShuffleChangesSignal(); break;
-        case 13: _t->testSendingSignalClearsInputs(); break;
-        case 14: _t->testInputtingBallotFileClearsInput(); break;
-        case 15: _t->testInputtingInvalidFileClearsInput(); break;
-        case 16: _t->testSignalContainsCorrectSeats(); break;
-        case 17: _t->testSignalContainsCorrectBallotFiles(); break;
-        case 18: _t->testSignalContainsMultipleBallotFiles(); break;
+        case 13: _t->testInputtingBallotFileClearsInput(); break;
+        case 14: _t->testInputtingInvalidFileClearsInput(); break;
+        case 15: _t->testSignalContainsCorrectSeats(); break;
+        case 16: _t->testSignalContainsCorrectBallotFiles(); break;
+        case 17: _t->testSignalContainsMultipleBallotFiles(); break;
+        case 18: _t->testRemoveBallot(); break;
         default: ;
         }
     }
@@ -318,7 +212,7 @@ const QMetaObject *MainWindowTest::metaObject() const
 void *MainWindowTest::qt_metacast(const char *_clname)
 {
     if (!_clname) return nullptr;
-    if (!strcmp(_clname, qt_meta_stringdata_MainWindowTest.stringdata0))
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN14MainWindowTestE_t>.strings))
         return static_cast<void*>(this);
     return QObject::qt_metacast(_clname);
 }
@@ -332,7 +226,8 @@ int MainWindowTest::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
         if (_id < 19)
             qt_static_metacall(this, _c, _id, _a);
         _id -= 19;
-    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
         if (_id < 19)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
         _id -= 19;
@@ -340,4 +235,3 @@ int MainWindowTest::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     return _id;
 }
 QT_WARNING_POP
-QT_END_MOC_NAMESPACE

@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
   "CMakeFiles/ResultsPageTest_autogen"
-  "ResultsPageTest_autogen/include/Project1/src/ui_HelpPage.h"
-  "ResultsPageTest_autogen/include/Project1/src/ui_Interface.h"
-  "ResultsPageTest_autogen/include/Project1/src/ui_MainWindow.h"
-  "ResultsPageTest_autogen/include/Project1/src/ui_ResultsPage.h"
-  "ResultsPageTest_autogen/include/Project1/src/ui_VotingPage.h"
+  "ResultsPageTest_autogen/include/Project2/src/ui_helppage.h"
+  "ResultsPageTest_autogen/include/Project2/src/ui_interface.h"
+  "ResultsPageTest_autogen/include/Project2/src/ui_mainwindow.h"
+  "ResultsPageTest_autogen/include/Project2/src/ui_resultspage.h"
+  "ResultsPageTest_autogen/include/Project2/src/ui_votingpage.h"
   "ResultsPageTest_autogen/mocs_compilation.cpp"
   "ResultsPageTest_autogen/timestamp"
 )

@@ -32,6 +32,7 @@ void VotingPageTest::cleanupTestCase()
 void VotingPageTest::init()
 {
     votingPage = new VotingPage();
+    votingPage->show();
 }
 
 void VotingPageTest::cleanup()

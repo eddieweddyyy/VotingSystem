@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
   "CMakeFiles/VotingSystem_autogen"
-  "VotingSystem_autogen/include/Project1/src/ui_HelpPage.h"
-  "VotingSystem_autogen/include/Project1/src/ui_Interface.h"
-  "VotingSystem_autogen/include/Project1/src/ui_MainWindow.h"
-  "VotingSystem_autogen/include/Project1/src/ui_ResultsPage.h"
-  "VotingSystem_autogen/include/Project1/src/ui_VotingPage.h"
+  "VotingSystem_autogen/include/Project2/src/ui_helppage.h"
+  "VotingSystem_autogen/include/Project2/src/ui_interface.h"
+  "VotingSystem_autogen/include/Project2/src/ui_mainwindow.h"
+  "VotingSystem_autogen/include/Project2/src/ui_resultspage.h"
+  "VotingSystem_autogen/include/Project2/src/ui_votingpage.h"
   "VotingSystem_autogen/mocs_compilation.cpp"
   "VotingSystem_autogen/timestamp"
 )

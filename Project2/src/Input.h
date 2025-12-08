@@ -5,10 +5,15 @@
 #include "BallotFileReader.h"
 #include "STVVoting.h"
 #include "PluralityVoting.h"
+#include "MunicipalVoting.h"
+#include "STVBallotErrorWriter.h"
 
 #ifndef INPUT_H
 #define INPUT_H
 
+/**
+ * @brief Connects UI to background logic to perform voting 
+ */
 class Input
 {
     
@@ -18,7 +23,7 @@ public:
  */
     Input();
     /**
-     * @brief Determine if chosen election is STVVoting or Plurality election
+     * @brief Determine if chosen election is STVVoting, Plurality, or MunicipalVoting election
      */
     void chooseElectionType(std::string type);
     /**
@@ -28,7 +33,7 @@ public:
     void loadBallots(std::vector<std::string> ballotFiles);
     /**
      * @brief Set up the number of seats in the election
-     * @param seatNum number of seats given by UI
+     * @param seatNum number of seats given by the ballot file
      */
     void inputSeats(int seatNum);
     /**
@@ -52,6 +57,11 @@ public:
      */
     std::vector<Candidate*> getCandidates();
 
+    /**
+     * @brief return the number of seats
+     */
+    int getSeats();
+
 private:
 /**
  * @brief list of the ballots read in from loadBallots
@@ -65,6 +75,10 @@ private:
      * @brief candidates in the given election, found through loadBallots
      */
     std::vector<Candidate*> candidates;
+    /**
+     * @brief number of seats in election
+     */
+    int numSeats;
 };
 
 #endif

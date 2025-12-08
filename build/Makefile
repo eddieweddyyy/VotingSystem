@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,9 +142,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/emily/repo-Team5/build/CMakeFiles /home/emily/repo-Team5/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/emily/repo-Team5/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -774,743 +774,923 @@ MainWindowTest_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/MainWindowTest_autogen/mocs_compilation.cpp.s
 .PHONY : MainWindowTest_autogen/mocs_compilation.cpp.s
 
-Project1/src/AuditLogWriter.o: Project1/src/AuditLogWriter.cpp.o
-.PHONY : Project1/src/AuditLogWriter.o
+Project2/src/AuditLogWriter.o: Project2/src/AuditLogWriter.cpp.o
+.PHONY : Project2/src/AuditLogWriter.o
 
 # target to build an object file
-Project1/src/AuditLogWriter.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/AuditLogWriter.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.o
-.PHONY : Project1/src/AuditLogWriter.cpp.o
+Project2/src/AuditLogWriter.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/AuditLogWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.o
+.PHONY : Project2/src/AuditLogWriter.cpp.o
 
-Project1/src/AuditLogWriter.i: Project1/src/AuditLogWriter.cpp.i
-.PHONY : Project1/src/AuditLogWriter.i
+Project2/src/AuditLogWriter.i: Project2/src/AuditLogWriter.cpp.i
+.PHONY : Project2/src/AuditLogWriter.i
 
 # target to preprocess a source file
-Project1/src/AuditLogWriter.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/AuditLogWriter.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.i
-.PHONY : Project1/src/AuditLogWriter.cpp.i
+Project2/src/AuditLogWriter.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/AuditLogWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.i
+.PHONY : Project2/src/AuditLogWriter.cpp.i
 
-Project1/src/AuditLogWriter.s: Project1/src/AuditLogWriter.cpp.s
-.PHONY : Project1/src/AuditLogWriter.s
+Project2/src/AuditLogWriter.s: Project2/src/AuditLogWriter.cpp.s
+.PHONY : Project2/src/AuditLogWriter.s
 
 # target to generate assembly for a file
-Project1/src/AuditLogWriter.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/AuditLogWriter.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/AuditLogWriter.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/AuditLogWriter.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/AuditLogWriter.cpp.s
-.PHONY : Project1/src/AuditLogWriter.cpp.s
+Project2/src/AuditLogWriter.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/AuditLogWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/AuditLogWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/AuditLogWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/AuditLogWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/AuditLogWriter.cpp.s
+.PHONY : Project2/src/AuditLogWriter.cpp.s
 
-Project1/src/Ballot.o: Project1/src/Ballot.cpp.o
-.PHONY : Project1/src/Ballot.o
+Project2/src/Ballot.o: Project2/src/Ballot.cpp.o
+.PHONY : Project2/src/Ballot.o
 
 # target to build an object file
-Project1/src/Ballot.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Ballot.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Ballot.cpp.o
-.PHONY : Project1/src/Ballot.cpp.o
+Project2/src/Ballot.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Ballot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Ballot.cpp.o
+.PHONY : Project2/src/Ballot.cpp.o
 
-Project1/src/Ballot.i: Project1/src/Ballot.cpp.i
-.PHONY : Project1/src/Ballot.i
+Project2/src/Ballot.i: Project2/src/Ballot.cpp.i
+.PHONY : Project2/src/Ballot.i
 
 # target to preprocess a source file
-Project1/src/Ballot.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Ballot.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Ballot.cpp.i
-.PHONY : Project1/src/Ballot.cpp.i
+Project2/src/Ballot.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Ballot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Ballot.cpp.i
+.PHONY : Project2/src/Ballot.cpp.i
 
-Project1/src/Ballot.s: Project1/src/Ballot.cpp.s
-.PHONY : Project1/src/Ballot.s
+Project2/src/Ballot.s: Project2/src/Ballot.cpp.s
+.PHONY : Project2/src/Ballot.s
 
 # target to generate assembly for a file
-Project1/src/Ballot.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Ballot.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Ballot.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Ballot.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Ballot.cpp.s
-.PHONY : Project1/src/Ballot.cpp.s
+Project2/src/Ballot.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Ballot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Ballot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Ballot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Ballot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Ballot.cpp.s
+.PHONY : Project2/src/Ballot.cpp.s
 
-Project1/src/BallotFileReader.o: Project1/src/BallotFileReader.cpp.o
-.PHONY : Project1/src/BallotFileReader.o
+Project2/src/BallotFileReader.o: Project2/src/BallotFileReader.cpp.o
+.PHONY : Project2/src/BallotFileReader.o
 
 # target to build an object file
-Project1/src/BallotFileReader.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/BallotFileReader.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.o
-.PHONY : Project1/src/BallotFileReader.cpp.o
+Project2/src/BallotFileReader.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/BallotFileReader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.o
+.PHONY : Project2/src/BallotFileReader.cpp.o
 
-Project1/src/BallotFileReader.i: Project1/src/BallotFileReader.cpp.i
-.PHONY : Project1/src/BallotFileReader.i
+Project2/src/BallotFileReader.i: Project2/src/BallotFileReader.cpp.i
+.PHONY : Project2/src/BallotFileReader.i
 
 # target to preprocess a source file
-Project1/src/BallotFileReader.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/BallotFileReader.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.i
-.PHONY : Project1/src/BallotFileReader.cpp.i
+Project2/src/BallotFileReader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/BallotFileReader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.i
+.PHONY : Project2/src/BallotFileReader.cpp.i
 
-Project1/src/BallotFileReader.s: Project1/src/BallotFileReader.cpp.s
-.PHONY : Project1/src/BallotFileReader.s
+Project2/src/BallotFileReader.s: Project2/src/BallotFileReader.cpp.s
+.PHONY : Project2/src/BallotFileReader.s
 
 # target to generate assembly for a file
-Project1/src/BallotFileReader.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/BallotFileReader.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/BallotFileReader.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/BallotFileReader.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/BallotFileReader.cpp.s
-.PHONY : Project1/src/BallotFileReader.cpp.s
+Project2/src/BallotFileReader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/BallotFileReader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/BallotFileReader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/BallotFileReader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/BallotFileReader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/BallotFileReader.cpp.s
+.PHONY : Project2/src/BallotFileReader.cpp.s
 
-Project1/src/Candidate.o: Project1/src/Candidate.cpp.o
-.PHONY : Project1/src/Candidate.o
+Project2/src/Candidate.o: Project2/src/Candidate.cpp.o
+.PHONY : Project2/src/Candidate.o
 
 # target to build an object file
-Project1/src/Candidate.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Candidate.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Candidate.cpp.o
-.PHONY : Project1/src/Candidate.cpp.o
+Project2/src/Candidate.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Candidate.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Candidate.cpp.o
+.PHONY : Project2/src/Candidate.cpp.o
 
-Project1/src/Candidate.i: Project1/src/Candidate.cpp.i
-.PHONY : Project1/src/Candidate.i
+Project2/src/Candidate.i: Project2/src/Candidate.cpp.i
+.PHONY : Project2/src/Candidate.i
 
 # target to preprocess a source file
-Project1/src/Candidate.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Candidate.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Candidate.cpp.i
-.PHONY : Project1/src/Candidate.cpp.i
+Project2/src/Candidate.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Candidate.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Candidate.cpp.i
+.PHONY : Project2/src/Candidate.cpp.i
 
-Project1/src/Candidate.s: Project1/src/Candidate.cpp.s
-.PHONY : Project1/src/Candidate.s
+Project2/src/Candidate.s: Project2/src/Candidate.cpp.s
+.PHONY : Project2/src/Candidate.s
 
 # target to generate assembly for a file
-Project1/src/Candidate.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Candidate.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Candidate.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Candidate.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Candidate.cpp.s
-.PHONY : Project1/src/Candidate.cpp.s
+Project2/src/Candidate.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Candidate.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Candidate.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Candidate.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Candidate.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Candidate.cpp.s
+.PHONY : Project2/src/Candidate.cpp.s
 
-Project1/src/HelpPage.o: Project1/src/HelpPage.cpp.o
-.PHONY : Project1/src/HelpPage.o
+Project2/src/HelpPage.o: Project2/src/HelpPage.cpp.o
+.PHONY : Project2/src/HelpPage.o
 
 # target to build an object file
-Project1/src/HelpPage.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project1/src/HelpPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/HelpPage.cpp.o
-.PHONY : Project1/src/HelpPage.cpp.o
+Project2/src/HelpPage.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/HelpPage.cpp.o
+.PHONY : Project2/src/HelpPage.cpp.o
 
-Project1/src/HelpPage.i: Project1/src/HelpPage.cpp.i
-.PHONY : Project1/src/HelpPage.i
+Project2/src/HelpPage.i: Project2/src/HelpPage.cpp.i
+.PHONY : Project2/src/HelpPage.i
 
 # target to preprocess a source file
-Project1/src/HelpPage.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project1/src/HelpPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/HelpPage.cpp.i
-.PHONY : Project1/src/HelpPage.cpp.i
+Project2/src/HelpPage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/HelpPage.cpp.i
+.PHONY : Project2/src/HelpPage.cpp.i
 
-Project1/src/HelpPage.s: Project1/src/HelpPage.cpp.s
-.PHONY : Project1/src/HelpPage.s
+Project2/src/HelpPage.s: Project2/src/HelpPage.cpp.s
+.PHONY : Project2/src/HelpPage.s
 
 # target to generate assembly for a file
-Project1/src/HelpPage.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/HelpPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project1/src/HelpPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/HelpPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/HelpPage.cpp.s
-.PHONY : Project1/src/HelpPage.cpp.s
+Project2/src/HelpPage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/HelpPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/src/HelpPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/HelpPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/HelpPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/HelpPage.cpp.s
+.PHONY : Project2/src/HelpPage.cpp.s
 
-Project1/src/Input.o: Project1/src/Input.cpp.o
-.PHONY : Project1/src/Input.o
+Project2/src/Input.o: Project2/src/Input.cpp.o
+.PHONY : Project2/src/Input.o
 
 # target to build an object file
-Project1/src/Input.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Input.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Input.cpp.o
-.PHONY : Project1/src/Input.cpp.o
+Project2/src/Input.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Input.cpp.o
+.PHONY : Project2/src/Input.cpp.o
 
-Project1/src/Input.i: Project1/src/Input.cpp.i
-.PHONY : Project1/src/Input.i
+Project2/src/Input.i: Project2/src/Input.cpp.i
+.PHONY : Project2/src/Input.i
 
 # target to preprocess a source file
-Project1/src/Input.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Input.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Input.cpp.i
-.PHONY : Project1/src/Input.cpp.i
+Project2/src/Input.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Input.cpp.i
+.PHONY : Project2/src/Input.cpp.i
 
-Project1/src/Input.s: Project1/src/Input.cpp.s
-.PHONY : Project1/src/Input.s
+Project2/src/Input.s: Project2/src/Input.cpp.s
+.PHONY : Project2/src/Input.s
 
 # target to generate assembly for a file
-Project1/src/Input.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Input.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Input.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Input.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/Input.cpp.s
-.PHONY : Project1/src/Input.cpp.s
+Project2/src/Input.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Input.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Input.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Input.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Input.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/Input.cpp.s
+.PHONY : Project2/src/Input.cpp.s
 
-Project1/src/Interface.o: Project1/src/Interface.cpp.o
-.PHONY : Project1/src/Interface.o
+Project2/src/Interface.o: Project2/src/Interface.cpp.o
+.PHONY : Project2/src/Interface.o
 
 # target to build an object file
-Project1/src/Interface.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Interface.cpp.o
-.PHONY : Project1/src/Interface.cpp.o
+Project2/src/Interface.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.o
+.PHONY : Project2/src/Interface.cpp.o
 
-Project1/src/Interface.i: Project1/src/Interface.cpp.i
-.PHONY : Project1/src/Interface.i
+Project2/src/Interface.i: Project2/src/Interface.cpp.i
+.PHONY : Project2/src/Interface.i
 
 # target to preprocess a source file
-Project1/src/Interface.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Interface.cpp.i
-.PHONY : Project1/src/Interface.cpp.i
+Project2/src/Interface.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.i
+.PHONY : Project2/src/Interface.cpp.i
 
-Project1/src/Interface.s: Project1/src/Interface.cpp.s
-.PHONY : Project1/src/Interface.s
+Project2/src/Interface.s: Project2/src/Interface.cpp.s
+.PHONY : Project2/src/Interface.s
 
 # target to generate assembly for a file
-Project1/src/Interface.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/Interface.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/Interface.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/Interface.cpp.s
-.PHONY : Project1/src/Interface.cpp.s
+Project2/src/Interface.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/Interface.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/Interface.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/Interface.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/Interface.cpp.s
+.PHONY : Project2/src/Interface.cpp.s
 
-Project1/src/MainWindow.o: Project1/src/MainWindow.cpp.o
-.PHONY : Project1/src/MainWindow.o
+Project2/src/MainWindow.o: Project2/src/MainWindow.cpp.o
+.PHONY : Project2/src/MainWindow.o
 
 # target to build an object file
-Project1/src/MainWindow.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/MainWindow.cpp.o
-.PHONY : Project1/src/MainWindow.cpp.o
+Project2/src/MainWindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MainWindow.cpp.o
+.PHONY : Project2/src/MainWindow.cpp.o
 
-Project1/src/MainWindow.i: Project1/src/MainWindow.cpp.i
-.PHONY : Project1/src/MainWindow.i
+Project2/src/MainWindow.i: Project2/src/MainWindow.cpp.i
+.PHONY : Project2/src/MainWindow.i
 
 # target to preprocess a source file
-Project1/src/MainWindow.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/MainWindow.cpp.i
-.PHONY : Project1/src/MainWindow.cpp.i
+Project2/src/MainWindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MainWindow.cpp.i
+.PHONY : Project2/src/MainWindow.cpp.i
 
-Project1/src/MainWindow.s: Project1/src/MainWindow.cpp.s
-.PHONY : Project1/src/MainWindow.s
+Project2/src/MainWindow.s: Project2/src/MainWindow.cpp.s
+.PHONY : Project2/src/MainWindow.s
 
 # target to generate assembly for a file
-Project1/src/MainWindow.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/MainWindow.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/MainWindow.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project1/src/MainWindow.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/MainWindow.cpp.s
-.PHONY : Project1/src/MainWindow.cpp.s
+Project2/src/MainWindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MainWindow.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MainWindow.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MainWindow.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MainWindow.cpp.s
+.PHONY : Project2/src/MainWindow.cpp.s
 
-Project1/src/PluralityVoting.o: Project1/src/PluralityVoting.cpp.o
-.PHONY : Project1/src/PluralityVoting.o
+Project2/src/MunicipalVoting.o: Project2/src/MunicipalVoting.cpp.o
+.PHONY : Project2/src/MunicipalVoting.o
 
 # target to build an object file
-Project1/src/PluralityVoting.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/PluralityVoting.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.o
-.PHONY : Project1/src/PluralityVoting.cpp.o
+Project2/src/MunicipalVoting.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MunicipalVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.o
+.PHONY : Project2/src/MunicipalVoting.cpp.o
 
-Project1/src/PluralityVoting.i: Project1/src/PluralityVoting.cpp.i
-.PHONY : Project1/src/PluralityVoting.i
+Project2/src/MunicipalVoting.i: Project2/src/MunicipalVoting.cpp.i
+.PHONY : Project2/src/MunicipalVoting.i
 
 # target to preprocess a source file
-Project1/src/PluralityVoting.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/PluralityVoting.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.i
-.PHONY : Project1/src/PluralityVoting.cpp.i
+Project2/src/MunicipalVoting.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MunicipalVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.i
+.PHONY : Project2/src/MunicipalVoting.cpp.i
 
-Project1/src/PluralityVoting.s: Project1/src/PluralityVoting.cpp.s
-.PHONY : Project1/src/PluralityVoting.s
+Project2/src/MunicipalVoting.s: Project2/src/MunicipalVoting.cpp.s
+.PHONY : Project2/src/MunicipalVoting.s
 
 # target to generate assembly for a file
-Project1/src/PluralityVoting.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/PluralityVoting.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/PluralityVoting.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/PluralityVoting.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/PluralityVoting.cpp.s
-.PHONY : Project1/src/PluralityVoting.cpp.s
+Project2/src/MunicipalVoting.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/MunicipalVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/MunicipalVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/MunicipalVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/MunicipalVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/MunicipalVoting.cpp.s
+.PHONY : Project2/src/MunicipalVoting.cpp.s
 
-Project1/src/ResultsPage.o: Project1/src/ResultsPage.cpp.o
-.PHONY : Project1/src/ResultsPage.o
+Project2/src/PluralityVoting.o: Project2/src/PluralityVoting.cpp.o
+.PHONY : Project2/src/PluralityVoting.o
 
 # target to build an object file
-Project1/src/ResultsPage.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/src/ResultsPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/ResultsPage.cpp.o
-.PHONY : Project1/src/ResultsPage.cpp.o
+Project2/src/PluralityVoting.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.o
+.PHONY : Project2/src/PluralityVoting.cpp.o
 
-Project1/src/ResultsPage.i: Project1/src/ResultsPage.cpp.i
-.PHONY : Project1/src/ResultsPage.i
+Project2/src/PluralityVoting.i: Project2/src/PluralityVoting.cpp.i
+.PHONY : Project2/src/PluralityVoting.i
 
 # target to preprocess a source file
-Project1/src/ResultsPage.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/src/ResultsPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/ResultsPage.cpp.i
-.PHONY : Project1/src/ResultsPage.cpp.i
+Project2/src/PluralityVoting.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.i
+.PHONY : Project2/src/PluralityVoting.cpp.i
 
-Project1/src/ResultsPage.s: Project1/src/ResultsPage.cpp.s
-.PHONY : Project1/src/ResultsPage.s
+Project2/src/PluralityVoting.s: Project2/src/PluralityVoting.cpp.s
+.PHONY : Project2/src/PluralityVoting.s
 
 # target to generate assembly for a file
-Project1/src/ResultsPage.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/ResultsPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/ResultsPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/src/ResultsPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/ResultsPage.cpp.s
-.PHONY : Project1/src/ResultsPage.cpp.s
+Project2/src/PluralityVoting.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/PluralityVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/PluralityVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/PluralityVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/PluralityVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/PluralityVoting.cpp.s
+.PHONY : Project2/src/PluralityVoting.cpp.s
 
-Project1/src/STVVoting.o: Project1/src/STVVoting.cpp.o
-.PHONY : Project1/src/STVVoting.o
+Project2/src/ResultsPage.o: Project2/src/ResultsPage.cpp.o
+.PHONY : Project2/src/ResultsPage.o
 
 # target to build an object file
-Project1/src/STVVoting.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/STVVoting.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.o
-.PHONY : Project1/src/STVVoting.cpp.o
+Project2/src/ResultsPage.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/src/ResultsPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.o
+.PHONY : Project2/src/ResultsPage.cpp.o
 
-Project1/src/STVVoting.i: Project1/src/STVVoting.cpp.i
-.PHONY : Project1/src/STVVoting.i
+Project2/src/ResultsPage.i: Project2/src/ResultsPage.cpp.i
+.PHONY : Project2/src/ResultsPage.i
 
 # target to preprocess a source file
-Project1/src/STVVoting.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/STVVoting.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.i
-.PHONY : Project1/src/STVVoting.cpp.i
+Project2/src/ResultsPage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/src/ResultsPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.i
+.PHONY : Project2/src/ResultsPage.cpp.i
 
-Project1/src/STVVoting.s: Project1/src/STVVoting.cpp.s
-.PHONY : Project1/src/STVVoting.s
+Project2/src/ResultsPage.s: Project2/src/ResultsPage.cpp.s
+.PHONY : Project2/src/ResultsPage.s
 
 # target to generate assembly for a file
-Project1/src/STVVoting.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/STVVoting.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/STVVoting.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/STVVoting.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/STVVoting.cpp.s
-.PHONY : Project1/src/STVVoting.cpp.s
+Project2/src/ResultsPage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/ResultsPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/ResultsPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/ResultsPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/src/ResultsPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/ResultsPage.cpp.s
+.PHONY : Project2/src/ResultsPage.cpp.s
 
-Project1/src/VotingAlgorithm.o: Project1/src/VotingAlgorithm.cpp.o
-.PHONY : Project1/src/VotingAlgorithm.o
+Project2/src/STVBallotErrorWriter.o: Project2/src/STVBallotErrorWriter.cpp.o
+.PHONY : Project2/src/STVBallotErrorWriter.o
 
 # target to build an object file
-Project1/src/VotingAlgorithm.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/VotingAlgorithm.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.o
-.PHONY : Project1/src/VotingAlgorithm.cpp.o
+Project2/src/STVBallotErrorWriter.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.o
+.PHONY : Project2/src/STVBallotErrorWriter.cpp.o
 
-Project1/src/VotingAlgorithm.i: Project1/src/VotingAlgorithm.cpp.i
-.PHONY : Project1/src/VotingAlgorithm.i
+Project2/src/STVBallotErrorWriter.i: Project2/src/STVBallotErrorWriter.cpp.i
+.PHONY : Project2/src/STVBallotErrorWriter.i
 
 # target to preprocess a source file
-Project1/src/VotingAlgorithm.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/VotingAlgorithm.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.i
-.PHONY : Project1/src/VotingAlgorithm.cpp.i
+Project2/src/STVBallotErrorWriter.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.i
+.PHONY : Project2/src/STVBallotErrorWriter.cpp.i
 
-Project1/src/VotingAlgorithm.s: Project1/src/VotingAlgorithm.cpp.s
-.PHONY : Project1/src/VotingAlgorithm.s
+Project2/src/STVBallotErrorWriter.s: Project2/src/STVBallotErrorWriter.cpp.s
+.PHONY : Project2/src/STVBallotErrorWriter.s
 
 # target to generate assembly for a file
-Project1/src/VotingAlgorithm.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/VotingAlgorithm.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/VotingAlgorithm.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/VotingAlgorithm.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project1/src/VotingAlgorithm.cpp.s
-.PHONY : Project1/src/VotingAlgorithm.cpp.s
+Project2/src/STVBallotErrorWriter.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVBallotErrorWriter.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVBallotErrorWriter.cpp.s
+.PHONY : Project2/src/STVBallotErrorWriter.cpp.s
 
-Project1/src/VotingPage.o: Project1/src/VotingPage.cpp.o
-.PHONY : Project1/src/VotingPage.o
+Project2/src/STVVoting.o: Project2/src/STVVoting.cpp.o
+.PHONY : Project2/src/STVVoting.o
 
 # target to build an object file
-Project1/src/VotingPage.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/VotingPage.cpp.o
-.PHONY : Project1/src/VotingPage.cpp.o
+Project2/src/STVVoting.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.o
+.PHONY : Project2/src/STVVoting.cpp.o
 
-Project1/src/VotingPage.i: Project1/src/VotingPage.cpp.i
-.PHONY : Project1/src/VotingPage.i
+Project2/src/STVVoting.i: Project2/src/STVVoting.cpp.i
+.PHONY : Project2/src/STVVoting.i
 
 # target to preprocess a source file
-Project1/src/VotingPage.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/VotingPage.cpp.i
-.PHONY : Project1/src/VotingPage.cpp.i
+Project2/src/STVVoting.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.i
+.PHONY : Project2/src/STVVoting.cpp.i
 
-Project1/src/VotingPage.s: Project1/src/VotingPage.cpp.s
-.PHONY : Project1/src/VotingPage.s
+Project2/src/STVVoting.s: Project2/src/STVVoting.cpp.s
+.PHONY : Project2/src/STVVoting.s
 
 # target to generate assembly for a file
-Project1/src/VotingPage.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/VotingPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/src/VotingPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project1/src/VotingPage.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/src/VotingPage.cpp.s
-.PHONY : Project1/src/VotingPage.cpp.s
+Project2/src/STVVoting.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/STVVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/STVVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/STVVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/STVVoting.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/STVVoting.cpp.s
+.PHONY : Project2/src/STVVoting.cpp.s
 
-Project1/src/main.o: Project1/src/main.cpp.o
-.PHONY : Project1/src/main.o
+Project2/src/VotingAlgorithm.o: Project2/src/VotingAlgorithm.cpp.o
+.PHONY : Project2/src/VotingAlgorithm.o
 
 # target to build an object file
-Project1/src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.o
-.PHONY : Project1/src/main.cpp.o
+Project2/src/VotingAlgorithm.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.o
+.PHONY : Project2/src/VotingAlgorithm.cpp.o
 
-Project1/src/main.i: Project1/src/main.cpp.i
-.PHONY : Project1/src/main.i
+Project2/src/VotingAlgorithm.i: Project2/src/VotingAlgorithm.cpp.i
+.PHONY : Project2/src/VotingAlgorithm.i
 
 # target to preprocess a source file
-Project1/src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.i
-.PHONY : Project1/src/main.cpp.i
+Project2/src/VotingAlgorithm.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.i
+.PHONY : Project2/src/VotingAlgorithm.cpp.i
 
-Project1/src/main.s: Project1/src/main.cpp.s
-.PHONY : Project1/src/main.s
+Project2/src/VotingAlgorithm.s: Project2/src/VotingAlgorithm.cpp.s
+.PHONY : Project2/src/VotingAlgorithm.s
 
 # target to generate assembly for a file
-Project1/src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project1/src/main.cpp.s
-.PHONY : Project1/src/main.cpp.s
+Project2/src/VotingAlgorithm.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingAlgorithm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingAlgorithm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingAlgorithm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingAlgorithm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Election.dir/build.make CMakeFiles/Election.dir/Project2/src/VotingAlgorithm.cpp.s
+.PHONY : Project2/src/VotingAlgorithm.cpp.s
 
-Project1/testing/AuditLogWriterTest.o: Project1/testing/AuditLogWriterTest.cpp.o
-.PHONY : Project1/testing/AuditLogWriterTest.o
+Project2/src/VotingPage.o: Project2/src/VotingPage.cpp.o
+.PHONY : Project2/src/VotingPage.o
 
 # target to build an object file
-Project1/testing/AuditLogWriterTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o
-.PHONY : Project1/testing/AuditLogWriterTest.cpp.o
+Project2/src/VotingPage.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingPage.cpp.o
+.PHONY : Project2/src/VotingPage.cpp.o
 
-Project1/testing/AuditLogWriterTest.i: Project1/testing/AuditLogWriterTest.cpp.i
-.PHONY : Project1/testing/AuditLogWriterTest.i
+Project2/src/VotingPage.i: Project2/src/VotingPage.cpp.i
+.PHONY : Project2/src/VotingPage.i
 
 # target to preprocess a source file
-Project1/testing/AuditLogWriterTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.i
-.PHONY : Project1/testing/AuditLogWriterTest.cpp.i
+Project2/src/VotingPage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingPage.cpp.i
+.PHONY : Project2/src/VotingPage.cpp.i
 
-Project1/testing/AuditLogWriterTest.s: Project1/testing/AuditLogWriterTest.cpp.s
-.PHONY : Project1/testing/AuditLogWriterTest.s
+Project2/src/VotingPage.s: Project2/src/VotingPage.cpp.s
+.PHONY : Project2/src/VotingPage.s
 
 # target to generate assembly for a file
-Project1/testing/AuditLogWriterTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.s
-.PHONY : Project1/testing/AuditLogWriterTest.cpp.s
+Project2/src/VotingPage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/VotingPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/src/VotingPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/src/VotingPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/src/VotingPage.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/src/VotingPage.cpp.s
+.PHONY : Project2/src/VotingPage.cpp.s
 
-Project1/testing/BallotFileReaderTest.o: Project1/testing/BallotFileReaderTest.cpp.o
-.PHONY : Project1/testing/BallotFileReaderTest.o
+Project2/src/main.o: Project2/src/main.cpp.o
+.PHONY : Project2/src/main.o
 
 # target to build an object file
-Project1/testing/BallotFileReaderTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o
-.PHONY : Project1/testing/BallotFileReaderTest.cpp.o
+Project2/src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.o
+.PHONY : Project2/src/main.cpp.o
 
-Project1/testing/BallotFileReaderTest.i: Project1/testing/BallotFileReaderTest.cpp.i
-.PHONY : Project1/testing/BallotFileReaderTest.i
+Project2/src/main.i: Project2/src/main.cpp.i
+.PHONY : Project2/src/main.i
 
 # target to preprocess a source file
-Project1/testing/BallotFileReaderTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.i
-.PHONY : Project1/testing/BallotFileReaderTest.cpp.i
+Project2/src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.i
+.PHONY : Project2/src/main.cpp.i
 
-Project1/testing/BallotFileReaderTest.s: Project1/testing/BallotFileReaderTest.cpp.s
-.PHONY : Project1/testing/BallotFileReaderTest.s
+Project2/src/main.s: Project2/src/main.cpp.s
+.PHONY : Project2/src/main.s
 
 # target to generate assembly for a file
-Project1/testing/BallotFileReaderTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.s
-.PHONY : Project1/testing/BallotFileReaderTest.cpp.s
+Project2/src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingSystem.dir/build.make CMakeFiles/VotingSystem.dir/Project2/src/main.cpp.s
+.PHONY : Project2/src/main.cpp.s
 
-Project1/testing/BallotTest.o: Project1/testing/BallotTest.cpp.o
-.PHONY : Project1/testing/BallotTest.o
+Project2/testing/AuditLogWriterTest.o: Project2/testing/AuditLogWriterTest.cpp.o
+.PHONY : Project2/testing/AuditLogWriterTest.o
 
 # target to build an object file
-Project1/testing/BallotTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o
-.PHONY : Project1/testing/BallotTest.cpp.o
+Project2/testing/AuditLogWriterTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o
+.PHONY : Project2/testing/AuditLogWriterTest.cpp.o
 
-Project1/testing/BallotTest.i: Project1/testing/BallotTest.cpp.i
-.PHONY : Project1/testing/BallotTest.i
+Project2/testing/AuditLogWriterTest.i: Project2/testing/AuditLogWriterTest.cpp.i
+.PHONY : Project2/testing/AuditLogWriterTest.i
 
 # target to preprocess a source file
-Project1/testing/BallotTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.i
-.PHONY : Project1/testing/BallotTest.cpp.i
+Project2/testing/AuditLogWriterTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.i
+.PHONY : Project2/testing/AuditLogWriterTest.cpp.i
 
-Project1/testing/BallotTest.s: Project1/testing/BallotTest.cpp.s
-.PHONY : Project1/testing/BallotTest.s
+Project2/testing/AuditLogWriterTest.s: Project2/testing/AuditLogWriterTest.cpp.s
+.PHONY : Project2/testing/AuditLogWriterTest.s
 
 # target to generate assembly for a file
-Project1/testing/BallotTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.s
-.PHONY : Project1/testing/BallotTest.cpp.s
+Project2/testing/AuditLogWriterTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s
+.PHONY : Project2/testing/AuditLogWriterTest.cpp.s
 
-Project1/testing/HelpPageTest.o: Project1/testing/HelpPageTest.cpp.o
-.PHONY : Project1/testing/HelpPageTest.o
+Project2/testing/BallotFileReaderTest.o: Project2/testing/BallotFileReaderTest.cpp.o
+.PHONY : Project2/testing/BallotFileReaderTest.o
 
 # target to build an object file
-Project1/testing/HelpPageTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project1/testing/HelpPageTest.cpp.o
-.PHONY : Project1/testing/HelpPageTest.cpp.o
+Project2/testing/BallotFileReaderTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o
+.PHONY : Project2/testing/BallotFileReaderTest.cpp.o
 
-Project1/testing/HelpPageTest.i: Project1/testing/HelpPageTest.cpp.i
-.PHONY : Project1/testing/HelpPageTest.i
+Project2/testing/BallotFileReaderTest.i: Project2/testing/BallotFileReaderTest.cpp.i
+.PHONY : Project2/testing/BallotFileReaderTest.i
 
 # target to preprocess a source file
-Project1/testing/HelpPageTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project1/testing/HelpPageTest.cpp.i
-.PHONY : Project1/testing/HelpPageTest.cpp.i
+Project2/testing/BallotFileReaderTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.i
+.PHONY : Project2/testing/BallotFileReaderTest.cpp.i
 
-Project1/testing/HelpPageTest.s: Project1/testing/HelpPageTest.cpp.s
-.PHONY : Project1/testing/HelpPageTest.s
+Project2/testing/BallotFileReaderTest.s: Project2/testing/BallotFileReaderTest.cpp.s
+.PHONY : Project2/testing/BallotFileReaderTest.s
 
 # target to generate assembly for a file
-Project1/testing/HelpPageTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project1/testing/HelpPageTest.cpp.s
-.PHONY : Project1/testing/HelpPageTest.cpp.s
+Project2/testing/BallotFileReaderTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.s
+.PHONY : Project2/testing/BallotFileReaderTest.cpp.s
 
-Project1/testing/InputTest.o: Project1/testing/InputTest.cpp.o
-.PHONY : Project1/testing/InputTest.o
+Project2/testing/BallotTest.o: Project2/testing/BallotTest.cpp.o
+.PHONY : Project2/testing/BallotTest.o
 
 # target to build an object file
-Project1/testing/InputTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o
-.PHONY : Project1/testing/InputTest.cpp.o
+Project2/testing/BallotTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o
+.PHONY : Project2/testing/BallotTest.cpp.o
 
-Project1/testing/InputTest.i: Project1/testing/InputTest.cpp.i
-.PHONY : Project1/testing/InputTest.i
+Project2/testing/BallotTest.i: Project2/testing/BallotTest.cpp.i
+.PHONY : Project2/testing/BallotTest.i
 
 # target to preprocess a source file
-Project1/testing/InputTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.i
-.PHONY : Project1/testing/InputTest.cpp.i
+Project2/testing/BallotTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.i
+.PHONY : Project2/testing/BallotTest.cpp.i
 
-Project1/testing/InputTest.s: Project1/testing/InputTest.cpp.s
-.PHONY : Project1/testing/InputTest.s
+Project2/testing/BallotTest.s: Project2/testing/BallotTest.cpp.s
+.PHONY : Project2/testing/BallotTest.s
 
 # target to generate assembly for a file
-Project1/testing/InputTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.s
-.PHONY : Project1/testing/InputTest.cpp.s
+Project2/testing/BallotTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.s
+.PHONY : Project2/testing/BallotTest.cpp.s
 
-Project1/testing/InterfaceTest.o: Project1/testing/InterfaceTest.cpp.o
-.PHONY : Project1/testing/InterfaceTest.o
+Project2/testing/CandidateTest.o: Project2/testing/CandidateTest.cpp.o
+.PHONY : Project2/testing/CandidateTest.o
 
 # target to build an object file
-Project1/testing/InterfaceTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.o
-.PHONY : Project1/testing/InterfaceTest.cpp.o
+Project2/testing/CandidateTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o
+.PHONY : Project2/testing/CandidateTest.cpp.o
 
-Project1/testing/InterfaceTest.i: Project1/testing/InterfaceTest.cpp.i
-.PHONY : Project1/testing/InterfaceTest.i
+Project2/testing/CandidateTest.i: Project2/testing/CandidateTest.cpp.i
+.PHONY : Project2/testing/CandidateTest.i
 
 # target to preprocess a source file
-Project1/testing/InterfaceTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.i
-.PHONY : Project1/testing/InterfaceTest.cpp.i
+Project2/testing/CandidateTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.i
+.PHONY : Project2/testing/CandidateTest.cpp.i
 
-Project1/testing/InterfaceTest.s: Project1/testing/InterfaceTest.cpp.s
-.PHONY : Project1/testing/InterfaceTest.s
+Project2/testing/CandidateTest.s: Project2/testing/CandidateTest.cpp.s
+.PHONY : Project2/testing/CandidateTest.s
 
 # target to generate assembly for a file
-Project1/testing/InterfaceTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project1/testing/InterfaceTest.cpp.s
-.PHONY : Project1/testing/InterfaceTest.cpp.s
+Project2/testing/CandidateTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.s
+.PHONY : Project2/testing/CandidateTest.cpp.s
 
-Project1/testing/MainWindowTest.o: Project1/testing/MainWindowTest.cpp.o
-.PHONY : Project1/testing/MainWindowTest.o
+Project2/testing/HelpPageTest.o: Project2/testing/HelpPageTest.cpp.o
+.PHONY : Project2/testing/HelpPageTest.o
 
 # target to build an object file
-Project1/testing/MainWindowTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.o
-.PHONY : Project1/testing/MainWindowTest.cpp.o
+Project2/testing/HelpPageTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/testing/HelpPageTest.cpp.o
+.PHONY : Project2/testing/HelpPageTest.cpp.o
 
-Project1/testing/MainWindowTest.i: Project1/testing/MainWindowTest.cpp.i
-.PHONY : Project1/testing/MainWindowTest.i
+Project2/testing/HelpPageTest.i: Project2/testing/HelpPageTest.cpp.i
+.PHONY : Project2/testing/HelpPageTest.i
 
 # target to preprocess a source file
-Project1/testing/MainWindowTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.i
-.PHONY : Project1/testing/MainWindowTest.cpp.i
+Project2/testing/HelpPageTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/testing/HelpPageTest.cpp.i
+.PHONY : Project2/testing/HelpPageTest.cpp.i
 
-Project1/testing/MainWindowTest.s: Project1/testing/MainWindowTest.cpp.s
-.PHONY : Project1/testing/MainWindowTest.s
+Project2/testing/HelpPageTest.s: Project2/testing/HelpPageTest.cpp.s
+.PHONY : Project2/testing/HelpPageTest.s
 
 # target to generate assembly for a file
-Project1/testing/MainWindowTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project1/testing/MainWindowTest.cpp.s
-.PHONY : Project1/testing/MainWindowTest.cpp.s
+Project2/testing/HelpPageTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelpPageTest.dir/build.make CMakeFiles/HelpPageTest.dir/Project2/testing/HelpPageTest.cpp.s
+.PHONY : Project2/testing/HelpPageTest.cpp.s
 
-Project1/testing/PluralityVotingTest.o: Project1/testing/PluralityVotingTest.cpp.o
-.PHONY : Project1/testing/PluralityVotingTest.o
+Project2/testing/InputTest.o: Project2/testing/InputTest.cpp.o
+.PHONY : Project2/testing/InputTest.o
 
 # target to build an object file
-Project1/testing/PluralityVotingTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o
-.PHONY : Project1/testing/PluralityVotingTest.cpp.o
+Project2/testing/InputTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o
+.PHONY : Project2/testing/InputTest.cpp.o
 
-Project1/testing/PluralityVotingTest.i: Project1/testing/PluralityVotingTest.cpp.i
-.PHONY : Project1/testing/PluralityVotingTest.i
+Project2/testing/InputTest.i: Project2/testing/InputTest.cpp.i
+.PHONY : Project2/testing/InputTest.i
 
 # target to preprocess a source file
-Project1/testing/PluralityVotingTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.i
-.PHONY : Project1/testing/PluralityVotingTest.cpp.i
+Project2/testing/InputTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.i
+.PHONY : Project2/testing/InputTest.cpp.i
 
-Project1/testing/PluralityVotingTest.s: Project1/testing/PluralityVotingTest.cpp.s
-.PHONY : Project1/testing/PluralityVotingTest.s
+Project2/testing/InputTest.s: Project2/testing/InputTest.cpp.s
+.PHONY : Project2/testing/InputTest.s
 
 # target to generate assembly for a file
-Project1/testing/PluralityVotingTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.s
-.PHONY : Project1/testing/PluralityVotingTest.cpp.s
+Project2/testing/InputTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.s
+.PHONY : Project2/testing/InputTest.cpp.s
 
-Project1/testing/ResultsPageTest.o: Project1/testing/ResultsPageTest.cpp.o
-.PHONY : Project1/testing/ResultsPageTest.o
+Project2/testing/InterfaceTest.o: Project2/testing/InterfaceTest.cpp.o
+.PHONY : Project2/testing/InterfaceTest.o
 
 # target to build an object file
-Project1/testing/ResultsPageTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/testing/ResultsPageTest.cpp.o
-.PHONY : Project1/testing/ResultsPageTest.cpp.o
+Project2/testing/InterfaceTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.o
+.PHONY : Project2/testing/InterfaceTest.cpp.o
 
-Project1/testing/ResultsPageTest.i: Project1/testing/ResultsPageTest.cpp.i
-.PHONY : Project1/testing/ResultsPageTest.i
+Project2/testing/InterfaceTest.i: Project2/testing/InterfaceTest.cpp.i
+.PHONY : Project2/testing/InterfaceTest.i
 
 # target to preprocess a source file
-Project1/testing/ResultsPageTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/testing/ResultsPageTest.cpp.i
-.PHONY : Project1/testing/ResultsPageTest.cpp.i
+Project2/testing/InterfaceTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.i
+.PHONY : Project2/testing/InterfaceTest.cpp.i
 
-Project1/testing/ResultsPageTest.s: Project1/testing/ResultsPageTest.cpp.s
-.PHONY : Project1/testing/ResultsPageTest.s
+Project2/testing/InterfaceTest.s: Project2/testing/InterfaceTest.cpp.s
+.PHONY : Project2/testing/InterfaceTest.s
 
 # target to generate assembly for a file
-Project1/testing/ResultsPageTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project1/testing/ResultsPageTest.cpp.s
-.PHONY : Project1/testing/ResultsPageTest.cpp.s
+Project2/testing/InterfaceTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/InterfaceTest.dir/build.make CMakeFiles/InterfaceTest.dir/Project2/testing/InterfaceTest.cpp.s
+.PHONY : Project2/testing/InterfaceTest.cpp.s
 
-Project1/testing/STVVotingTest.o: Project1/testing/STVVotingTest.cpp.o
-.PHONY : Project1/testing/STVVotingTest.o
+Project2/testing/MainWindowTest.o: Project2/testing/MainWindowTest.cpp.o
+.PHONY : Project2/testing/MainWindowTest.o
 
 # target to build an object file
-Project1/testing/STVVotingTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o
-.PHONY : Project1/testing/STVVotingTest.cpp.o
+Project2/testing/MainWindowTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.o
+.PHONY : Project2/testing/MainWindowTest.cpp.o
 
-Project1/testing/STVVotingTest.i: Project1/testing/STVVotingTest.cpp.i
-.PHONY : Project1/testing/STVVotingTest.i
+Project2/testing/MainWindowTest.i: Project2/testing/MainWindowTest.cpp.i
+.PHONY : Project2/testing/MainWindowTest.i
 
 # target to preprocess a source file
-Project1/testing/STVVotingTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.i
-.PHONY : Project1/testing/STVVotingTest.cpp.i
+Project2/testing/MainWindowTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.i
+.PHONY : Project2/testing/MainWindowTest.cpp.i
 
-Project1/testing/STVVotingTest.s: Project1/testing/STVVotingTest.cpp.s
-.PHONY : Project1/testing/STVVotingTest.s
+Project2/testing/MainWindowTest.s: Project2/testing/MainWindowTest.cpp.s
+.PHONY : Project2/testing/MainWindowTest.s
 
 # target to generate assembly for a file
-Project1/testing/STVVotingTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.s
-.PHONY : Project1/testing/STVVotingTest.cpp.s
+Project2/testing/MainWindowTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MainWindowTest.dir/build.make CMakeFiles/MainWindowTest.dir/Project2/testing/MainWindowTest.cpp.s
+.PHONY : Project2/testing/MainWindowTest.cpp.s
 
-Project1/testing/SystemTest.o: Project1/testing/SystemTest.cpp.o
-.PHONY : Project1/testing/SystemTest.o
+Project2/testing/MunicipalVotingTest.o: Project2/testing/MunicipalVotingTest.cpp.o
+.PHONY : Project2/testing/MunicipalVotingTest.o
 
 # target to build an object file
-Project1/testing/SystemTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/testing/SystemTest.cpp.o
-.PHONY : Project1/testing/SystemTest.cpp.o
+Project2/testing/MunicipalVotingTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o
+.PHONY : Project2/testing/MunicipalVotingTest.cpp.o
 
-Project1/testing/SystemTest.i: Project1/testing/SystemTest.cpp.i
-.PHONY : Project1/testing/SystemTest.i
+Project2/testing/MunicipalVotingTest.i: Project2/testing/MunicipalVotingTest.cpp.i
+.PHONY : Project2/testing/MunicipalVotingTest.i
 
 # target to preprocess a source file
-Project1/testing/SystemTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/testing/SystemTest.cpp.i
-.PHONY : Project1/testing/SystemTest.cpp.i
+Project2/testing/MunicipalVotingTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.i
+.PHONY : Project2/testing/MunicipalVotingTest.cpp.i
 
-Project1/testing/SystemTest.s: Project1/testing/SystemTest.cpp.s
-.PHONY : Project1/testing/SystemTest.s
+Project2/testing/MunicipalVotingTest.s: Project2/testing/MunicipalVotingTest.cpp.s
+.PHONY : Project2/testing/MunicipalVotingTest.s
 
 # target to generate assembly for a file
-Project1/testing/SystemTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project1/testing/SystemTest.cpp.s
-.PHONY : Project1/testing/SystemTest.cpp.s
+Project2/testing/MunicipalVotingTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.s
+.PHONY : Project2/testing/MunicipalVotingTest.cpp.s
 
-Project1/testing/VotingPageTest.o: Project1/testing/VotingPageTest.cpp.o
-.PHONY : Project1/testing/VotingPageTest.o
+Project2/testing/PluralityVotingTest.o: Project2/testing/PluralityVotingTest.cpp.o
+.PHONY : Project2/testing/PluralityVotingTest.o
 
 # target to build an object file
-Project1/testing/VotingPageTest.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.o
-.PHONY : Project1/testing/VotingPageTest.cpp.o
+Project2/testing/PluralityVotingTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o
+.PHONY : Project2/testing/PluralityVotingTest.cpp.o
 
-Project1/testing/VotingPageTest.i: Project1/testing/VotingPageTest.cpp.i
-.PHONY : Project1/testing/VotingPageTest.i
+Project2/testing/PluralityVotingTest.i: Project2/testing/PluralityVotingTest.cpp.i
+.PHONY : Project2/testing/PluralityVotingTest.i
 
 # target to preprocess a source file
-Project1/testing/VotingPageTest.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.i
-.PHONY : Project1/testing/VotingPageTest.cpp.i
+Project2/testing/PluralityVotingTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.i
+.PHONY : Project2/testing/PluralityVotingTest.cpp.i
 
-Project1/testing/VotingPageTest.s: Project1/testing/VotingPageTest.cpp.s
-.PHONY : Project1/testing/VotingPageTest.s
+Project2/testing/PluralityVotingTest.s: Project2/testing/PluralityVotingTest.cpp.s
+.PHONY : Project2/testing/PluralityVotingTest.s
 
 # target to generate assembly for a file
-Project1/testing/VotingPageTest.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project1/testing/VotingPageTest.cpp.s
-.PHONY : Project1/testing/VotingPageTest.cpp.s
+Project2/testing/PluralityVotingTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.s
+.PHONY : Project2/testing/PluralityVotingTest.cpp.s
+
+Project2/testing/ResultsPageTest.o: Project2/testing/ResultsPageTest.cpp.o
+.PHONY : Project2/testing/ResultsPageTest.o
+
+# target to build an object file
+Project2/testing/ResultsPageTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/testing/ResultsPageTest.cpp.o
+.PHONY : Project2/testing/ResultsPageTest.cpp.o
+
+Project2/testing/ResultsPageTest.i: Project2/testing/ResultsPageTest.cpp.i
+.PHONY : Project2/testing/ResultsPageTest.i
+
+# target to preprocess a source file
+Project2/testing/ResultsPageTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/testing/ResultsPageTest.cpp.i
+.PHONY : Project2/testing/ResultsPageTest.cpp.i
+
+Project2/testing/ResultsPageTest.s: Project2/testing/ResultsPageTest.cpp.s
+.PHONY : Project2/testing/ResultsPageTest.s
+
+# target to generate assembly for a file
+Project2/testing/ResultsPageTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ResultsPageTest.dir/build.make CMakeFiles/ResultsPageTest.dir/Project2/testing/ResultsPageTest.cpp.s
+.PHONY : Project2/testing/ResultsPageTest.cpp.s
+
+Project2/testing/STVBallotErrorWriterTest.o: Project2/testing/STVBallotErrorWriterTest.cpp.o
+.PHONY : Project2/testing/STVBallotErrorWriterTest.o
+
+# target to build an object file
+Project2/testing/STVBallotErrorWriterTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o
+.PHONY : Project2/testing/STVBallotErrorWriterTest.cpp.o
+
+Project2/testing/STVBallotErrorWriterTest.i: Project2/testing/STVBallotErrorWriterTest.cpp.i
+.PHONY : Project2/testing/STVBallotErrorWriterTest.i
+
+# target to preprocess a source file
+Project2/testing/STVBallotErrorWriterTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i
+.PHONY : Project2/testing/STVBallotErrorWriterTest.cpp.i
+
+Project2/testing/STVBallotErrorWriterTest.s: Project2/testing/STVBallotErrorWriterTest.cpp.s
+.PHONY : Project2/testing/STVBallotErrorWriterTest.s
+
+# target to generate assembly for a file
+Project2/testing/STVBallotErrorWriterTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s
+.PHONY : Project2/testing/STVBallotErrorWriterTest.cpp.s
+
+Project2/testing/STVVotingTest.o: Project2/testing/STVVotingTest.cpp.o
+.PHONY : Project2/testing/STVVotingTest.o
+
+# target to build an object file
+Project2/testing/STVVotingTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o
+.PHONY : Project2/testing/STVVotingTest.cpp.o
+
+Project2/testing/STVVotingTest.i: Project2/testing/STVVotingTest.cpp.i
+.PHONY : Project2/testing/STVVotingTest.i
+
+# target to preprocess a source file
+Project2/testing/STVVotingTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.i
+.PHONY : Project2/testing/STVVotingTest.cpp.i
+
+Project2/testing/STVVotingTest.s: Project2/testing/STVVotingTest.cpp.s
+.PHONY : Project2/testing/STVVotingTest.s
+
+# target to generate assembly for a file
+Project2/testing/STVVotingTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Test.dir/build.make CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.s
+.PHONY : Project2/testing/STVVotingTest.cpp.s
+
+Project2/testing/SystemTest.o: Project2/testing/SystemTest.cpp.o
+.PHONY : Project2/testing/SystemTest.o
+
+# target to build an object file
+Project2/testing/SystemTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/testing/SystemTest.cpp.o
+.PHONY : Project2/testing/SystemTest.cpp.o
+
+Project2/testing/SystemTest.i: Project2/testing/SystemTest.cpp.i
+.PHONY : Project2/testing/SystemTest.i
+
+# target to preprocess a source file
+Project2/testing/SystemTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/testing/SystemTest.cpp.i
+.PHONY : Project2/testing/SystemTest.cpp.i
+
+Project2/testing/SystemTest.s: Project2/testing/SystemTest.cpp.s
+.PHONY : Project2/testing/SystemTest.s
+
+# target to generate assembly for a file
+Project2/testing/SystemTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SystemTest.dir/build.make CMakeFiles/SystemTest.dir/Project2/testing/SystemTest.cpp.s
+.PHONY : Project2/testing/SystemTest.cpp.s
+
+Project2/testing/VotingPageTest.o: Project2/testing/VotingPageTest.cpp.o
+.PHONY : Project2/testing/VotingPageTest.o
+
+# target to build an object file
+Project2/testing/VotingPageTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.o
+.PHONY : Project2/testing/VotingPageTest.cpp.o
+
+Project2/testing/VotingPageTest.i: Project2/testing/VotingPageTest.cpp.i
+.PHONY : Project2/testing/VotingPageTest.i
+
+# target to preprocess a source file
+Project2/testing/VotingPageTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.i
+.PHONY : Project2/testing/VotingPageTest.cpp.i
+
+Project2/testing/VotingPageTest.s: Project2/testing/VotingPageTest.cpp.s
+.PHONY : Project2/testing/VotingPageTest.s
+
+# target to generate assembly for a file
+Project2/testing/VotingPageTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VotingPageTest.dir/build.make CMakeFiles/VotingPageTest.dir/Project2/testing/VotingPageTest.cpp.s
+.PHONY : Project2/testing/VotingPageTest.cpp.s
 
 ResultsPageTest_autogen/mocs_compilation.o: ResultsPageTest_autogen/mocs_compilation.cpp.o
 .PHONY : ResultsPageTest_autogen/mocs_compilation.o
@@ -1696,84 +1876,99 @@ help:
 	@echo "... MainWindowTest_autogen/mocs_compilation.o"
 	@echo "... MainWindowTest_autogen/mocs_compilation.i"
 	@echo "... MainWindowTest_autogen/mocs_compilation.s"
-	@echo "... Project1/src/AuditLogWriter.o"
-	@echo "... Project1/src/AuditLogWriter.i"
-	@echo "... Project1/src/AuditLogWriter.s"
-	@echo "... Project1/src/Ballot.o"
-	@echo "... Project1/src/Ballot.i"
-	@echo "... Project1/src/Ballot.s"
-	@echo "... Project1/src/BallotFileReader.o"
-	@echo "... Project1/src/BallotFileReader.i"
-	@echo "... Project1/src/BallotFileReader.s"
-	@echo "... Project1/src/Candidate.o"
-	@echo "... Project1/src/Candidate.i"
-	@echo "... Project1/src/Candidate.s"
-	@echo "... Project1/src/HelpPage.o"
-	@echo "... Project1/src/HelpPage.i"
-	@echo "... Project1/src/HelpPage.s"
-	@echo "... Project1/src/Input.o"
-	@echo "... Project1/src/Input.i"
-	@echo "... Project1/src/Input.s"
-	@echo "... Project1/src/Interface.o"
-	@echo "... Project1/src/Interface.i"
-	@echo "... Project1/src/Interface.s"
-	@echo "... Project1/src/MainWindow.o"
-	@echo "... Project1/src/MainWindow.i"
-	@echo "... Project1/src/MainWindow.s"
-	@echo "... Project1/src/PluralityVoting.o"
-	@echo "... Project1/src/PluralityVoting.i"
-	@echo "... Project1/src/PluralityVoting.s"
-	@echo "... Project1/src/ResultsPage.o"
-	@echo "... Project1/src/ResultsPage.i"
-	@echo "... Project1/src/ResultsPage.s"
-	@echo "... Project1/src/STVVoting.o"
-	@echo "... Project1/src/STVVoting.i"
-	@echo "... Project1/src/STVVoting.s"
-	@echo "... Project1/src/VotingAlgorithm.o"
-	@echo "... Project1/src/VotingAlgorithm.i"
-	@echo "... Project1/src/VotingAlgorithm.s"
-	@echo "... Project1/src/VotingPage.o"
-	@echo "... Project1/src/VotingPage.i"
-	@echo "... Project1/src/VotingPage.s"
-	@echo "... Project1/src/main.o"
-	@echo "... Project1/src/main.i"
-	@echo "... Project1/src/main.s"
-	@echo "... Project1/testing/AuditLogWriterTest.o"
-	@echo "... Project1/testing/AuditLogWriterTest.i"
-	@echo "... Project1/testing/AuditLogWriterTest.s"
-	@echo "... Project1/testing/BallotFileReaderTest.o"
-	@echo "... Project1/testing/BallotFileReaderTest.i"
-	@echo "... Project1/testing/BallotFileReaderTest.s"
-	@echo "... Project1/testing/BallotTest.o"
-	@echo "... Project1/testing/BallotTest.i"
-	@echo "... Project1/testing/BallotTest.s"
-	@echo "... Project1/testing/HelpPageTest.o"
-	@echo "... Project1/testing/HelpPageTest.i"
-	@echo "... Project1/testing/HelpPageTest.s"
-	@echo "... Project1/testing/InputTest.o"
-	@echo "... Project1/testing/InputTest.i"
-	@echo "... Project1/testing/InputTest.s"
-	@echo "... Project1/testing/InterfaceTest.o"
-	@echo "... Project1/testing/InterfaceTest.i"
-	@echo "... Project1/testing/InterfaceTest.s"
-	@echo "... Project1/testing/MainWindowTest.o"
-	@echo "... Project1/testing/MainWindowTest.i"
-	@echo "... Project1/testing/MainWindowTest.s"
-	@echo "... Project1/testing/PluralityVotingTest.o"
-	@echo "... Project1/testing/PluralityVotingTest.i"
-	@echo "... Project1/testing/PluralityVotingTest.s"
-	@echo "... Project1/testing/ResultsPageTest.o"
-	@echo "... Project1/testing/ResultsPageTest.i"
-	@echo "... Project1/testing/ResultsPageTest.s"
-	@echo "... Project1/testing/STVVotingTest.o"
-	@echo "... Project1/testing/STVVotingTest.i"
-	@echo "... Project1/testing/STVVotingTest.s"
-	@echo "... Project1/testing/SystemTest.o"
-	@echo "... Project1/testing/SystemTest.i"
-	@echo "... Project1/testing/SystemTest.s"
-	@echo "... Project1/testing/VotingPageTest.o"
-	@echo "... Project1/testing/VotingPageTest.i"
-	@echo "... Project1/testing/VotingPageTest.s"
+	@echo "... Project2/src/AuditLogWriter.o"
+	@echo "... Project2/src/AuditLogWriter.i"
+	@echo "... Project2/src/AuditLogWriter.s"
+	@echo "... Project2/src/Ballot.o"
+	@echo "... Project2/src/Ballot.i"
+	@echo "... Project2/src/Ballot.s"
+	@echo "... Project2/src/BallotFileReader.o"
+	@echo "... Project2/src/BallotFileReader.i"
+	@echo "... Project2/src/BallotFileReader.s"
+	@echo "... Project2/src/Candidate.o"
+	@echo "... Project2/src/Candidate.i"
+	@echo "... Project2/src/Candidate.s"
+	@echo "... Project2/src/HelpPage.o"
+	@echo "... Project2/src/HelpPage.i"
+	@echo "... Project2/src/HelpPage.s"
+	@echo "... Project2/src/Input.o"
+	@echo "... Project2/src/Input.i"
+	@echo "... Project2/src/Input.s"
+	@echo "... Project2/src/Interface.o"
+	@echo "... Project2/src/Interface.i"
+	@echo "... Project2/src/Interface.s"
+	@echo "... Project2/src/MainWindow.o"
+	@echo "... Project2/src/MainWindow.i"
+	@echo "... Project2/src/MainWindow.s"
+	@echo "... Project2/src/MunicipalVoting.o"
+	@echo "... Project2/src/MunicipalVoting.i"
+	@echo "... Project2/src/MunicipalVoting.s"
+	@echo "... Project2/src/PluralityVoting.o"
+	@echo "... Project2/src/PluralityVoting.i"
+	@echo "... Project2/src/PluralityVoting.s"
+	@echo "... Project2/src/ResultsPage.o"
+	@echo "... Project2/src/ResultsPage.i"
+	@echo "... Project2/src/ResultsPage.s"
+	@echo "... Project2/src/STVBallotErrorWriter.o"
+	@echo "... Project2/src/STVBallotErrorWriter.i"
+	@echo "... Project2/src/STVBallotErrorWriter.s"
+	@echo "... Project2/src/STVVoting.o"
+	@echo "... Project2/src/STVVoting.i"
+	@echo "... Project2/src/STVVoting.s"
+	@echo "... Project2/src/VotingAlgorithm.o"
+	@echo "... Project2/src/VotingAlgorithm.i"
+	@echo "... Project2/src/VotingAlgorithm.s"
+	@echo "... Project2/src/VotingPage.o"
+	@echo "... Project2/src/VotingPage.i"
+	@echo "... Project2/src/VotingPage.s"
+	@echo "... Project2/src/main.o"
+	@echo "... Project2/src/main.i"
+	@echo "... Project2/src/main.s"
+	@echo "... Project2/testing/AuditLogWriterTest.o"
+	@echo "... Project2/testing/AuditLogWriterTest.i"
+	@echo "... Project2/testing/AuditLogWriterTest.s"
+	@echo "... Project2/testing/BallotFileReaderTest.o"
+	@echo "... Project2/testing/BallotFileReaderTest.i"
+	@echo "... Project2/testing/BallotFileReaderTest.s"
+	@echo "... Project2/testing/BallotTest.o"
+	@echo "... Project2/testing/BallotTest.i"
+	@echo "... Project2/testing/BallotTest.s"
+	@echo "... Project2/testing/CandidateTest.o"
+	@echo "... Project2/testing/CandidateTest.i"
+	@echo "... Project2/testing/CandidateTest.s"
+	@echo "... Project2/testing/HelpPageTest.o"
+	@echo "... Project2/testing/HelpPageTest.i"
+	@echo "... Project2/testing/HelpPageTest.s"
+	@echo "... Project2/testing/InputTest.o"
+	@echo "... Project2/testing/InputTest.i"
+	@echo "... Project2/testing/InputTest.s"
+	@echo "... Project2/testing/InterfaceTest.o"
+	@echo "... Project2/testing/InterfaceTest.i"
+	@echo "... Project2/testing/InterfaceTest.s"
+	@echo "... Project2/testing/MainWindowTest.o"
+	@echo "... Project2/testing/MainWindowTest.i"
+	@echo "... Project2/testing/MainWindowTest.s"
+	@echo "... Project2/testing/MunicipalVotingTest.o"
+	@echo "... Project2/testing/MunicipalVotingTest.i"
+	@echo "... Project2/testing/MunicipalVotingTest.s"
+	@echo "... Project2/testing/PluralityVotingTest.o"
+	@echo "... Project2/testing/PluralityVotingTest.i"
+	@echo "... Project2/testing/PluralityVotingTest.s"
+	@echo "... Project2/testing/ResultsPageTest.o"
+	@echo "... Project2/testing/ResultsPageTest.i"
+	@echo "... Project2/testing/ResultsPageTest.s"
+	@echo "... Project2/testing/STVBallotErrorWriterTest.o"
+	@echo "... Project2/testing/STVBallotErrorWriterTest.i"
+	@echo "... Project2/testing/STVBallotErrorWriterTest.s"
+	@echo "... Project2/testing/STVVotingTest.o"
+	@echo "... Project2/testing/STVVotingTest.i"
+	@echo "... Project2/testing/STVVotingTest.s"
+	@echo "... Project2/testing/SystemTest.o"
+	@echo "... Project2/testing/SystemTest.i"
+	@echo "... Project2/testing/SystemTest.s"
+	@echo "... Project2/testing/VotingPageTest.o"
+	@echo "... Project2/testing/VotingPageTest.i"
+	@echo "... Project2/testing/VotingPageTest.s"
 	@echo "... ResultsPageTest_autogen/mocs_compilation.o"
 	@echo "... ResultsPageTest_autogen/mocs_compilation.i"
 	@echo "... ResultsPageTest_autogen/mocs_compilation.s"

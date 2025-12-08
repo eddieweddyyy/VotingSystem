@@ -1,5 +1,5 @@
-if(EXISTS "/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test[1]_tests.cmake")
-  include("/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test[1]_tests.cmake")
+if(EXISTS "/home/emily/repo-Team5/build/Test[1]_tests.cmake")
+  include("/home/emily/repo-Team5/build/Test[1]_tests.cmake")
 else()
   add_test(Test_NOT_BUILT Test_NOT_BUILT)
 endif()

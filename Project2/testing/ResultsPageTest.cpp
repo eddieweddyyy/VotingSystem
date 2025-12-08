@@ -42,6 +42,7 @@ void ResultsPageTest::cleanupTestCase()
 void ResultsPageTest::init()
 {
     resultsPage = new ResultsPage();
+    resultsPage->show();
 }
 
 void ResultsPageTest::cleanup()

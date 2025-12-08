@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/Test.dir/depend.make
@@ -69,140 +69,188 @@ include CMakeFiles/Test.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/Test.dir/flags.make
 
-Test_autogen/timestamp: /usr/lib/qt6/libexec/moc
-Test_autogen/timestamp: /usr/lib/qt6/libexec/uic
+Test_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/moc
+Test_autogen/timestamp: /home/emily/repo-Team5/Lib/qt_linux/qt_install/libexec/uic
 Test_autogen/timestamp: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target Test"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/Test_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target Test"
+	/usr/bin/cmake -E cmake_autogen /home/emily/repo-Team5/build/CMakeFiles/Test_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/emily/repo-Team5/build/Test_autogen/timestamp
 
 CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o: CMakeFiles/Test.dir/flags.make
 CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o: Test_autogen/mocs_compilation.cpp
 CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o -MF CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o -MF CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o -c /home/emily/repo-Team5/build/Test_autogen/mocs_compilation.cpp
 
 CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test_autogen/mocs_compilation.cpp > CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/build/Test_autogen/mocs_compilation.cpp > CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test_autogen/mocs_compilation.cpp -o CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/build/Test_autogen/mocs_compilation.cpp -o CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.s
 
-CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o: CMakeFiles/Test.dir/flags.make
-CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotTest.cpp
-CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o -MF CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o.d -o CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotTest.cpp
+CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o: /home/emily/repo-Team5/Project2/testing/CandidateTest.cpp
+CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/CandidateTest.cpp
 
-CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotTest.cpp > CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.i
+CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/CandidateTest.cpp > CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.i
 
-CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotTest.cpp -o CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.s
+CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/CandidateTest.cpp -o CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.s
 
-CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o: CMakeFiles/Test.dir/flags.make
-CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotFileReaderTest.cpp
-CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o -MF CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o.d -o CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotFileReaderTest.cpp
+CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o: /home/emily/repo-Team5/Project2/testing/BallotTest.cpp
+CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/BallotTest.cpp
 
-CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotFileReaderTest.cpp > CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.i
+CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/BallotTest.cpp > CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.i
 
-CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/BallotFileReaderTest.cpp -o CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.s
+CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/BallotTest.cpp -o CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.s
 
-CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
-CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/STVVotingTest.cpp
-CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/STVVotingTest.cpp
+CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o: /home/emily/repo-Team5/Project2/testing/BallotFileReaderTest.cpp
+CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/BallotFileReaderTest.cpp
 
-CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/STVVotingTest.cpp > CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.i
+CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/BallotFileReaderTest.cpp > CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.i
 
-CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/STVVotingTest.cpp -o CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.s
+CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/BallotFileReaderTest.cpp -o CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.s
 
-CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o: CMakeFiles/Test.dir/flags.make
-CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/AuditLogWriterTest.cpp
-CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o -MF CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o.d -o CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/AuditLogWriterTest.cpp
+CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o: /home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp
+CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp
 
-CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/AuditLogWriterTest.cpp > CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.i
+CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp > CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.i
 
-CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/AuditLogWriterTest.cpp -o CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.s
+CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/STVVotingTest.cpp -o CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.s
 
-CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o: CMakeFiles/Test.dir/flags.make
-CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InputTest.cpp
-CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o -MF CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o.d -o CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InputTest.cpp
+CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o: /home/emily/repo-Team5/Project2/testing/AuditLogWriterTest.cpp
+CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/AuditLogWriterTest.cpp
 
-CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InputTest.cpp > CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.i
+CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/AuditLogWriterTest.cpp > CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.i
 
-CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/InputTest.cpp -o CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.s
+CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/AuditLogWriterTest.cpp -o CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.s
 
-CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
-CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o: /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/PluralityVotingTest.cpp
-CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o -c /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/PluralityVotingTest.cpp
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o: /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp
 
-CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/PluralityVotingTest.cpp > CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.i
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp > CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.i
 
-CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/Project1/testing/PluralityVotingTest.cpp -o CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.s
+CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/STVBallotErrorWriterTest.cpp -o CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.s
+
+CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: /home/emily/repo-Team5/Project2/testing/InputTest.cpp
+CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/InputTest.cpp
+
+CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/InputTest.cpp > CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.i
+
+CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/InputTest.cpp -o CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.s
+
+CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o: /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp
+CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp
+
+CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp > CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.i
+
+CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/PluralityVotingTest.cpp -o CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.s
+
+CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o: CMakeFiles/Test.dir/flags.make
+CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o: /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp
+CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o: CMakeFiles/Test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o -MF CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o.d -o CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o -c /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp
+
+CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp > CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.i
+
+CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/emily/repo-Team5/Project2/testing/MunicipalVotingTest.cpp -o CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.s
 
 # Object files for target Test
 Test_OBJECTS = \
 "CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o" \
-"CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o" \
-"CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o" \
-"CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o" \
-"CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o" \
-"CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o"
+"CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o" \
+"CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o"
 
 # External object files for target Test
 Test_EXTERNAL_OBJECTS =
 
 Test: CMakeFiles/Test.dir/Test_autogen/mocs_compilation.cpp.o
-Test: CMakeFiles/Test.dir/Project1/testing/BallotTest.cpp.o
-Test: CMakeFiles/Test.dir/Project1/testing/BallotFileReaderTest.cpp.o
-Test: CMakeFiles/Test.dir/Project1/testing/STVVotingTest.cpp.o
-Test: CMakeFiles/Test.dir/Project1/testing/AuditLogWriterTest.cpp.o
-Test: CMakeFiles/Test.dir/Project1/testing/InputTest.cpp.o
-Test: CMakeFiles/Test.dir/Project1/testing/PluralityVotingTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/CandidateTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/BallotTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/BallotFileReaderTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/STVVotingTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/AuditLogWriterTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/STVBallotErrorWriterTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/InputTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/PluralityVotingTest.cpp.o
+Test: CMakeFiles/Test.dir/Project2/testing/MunicipalVotingTest.cpp.o
 Test: CMakeFiles/Test.dir/build.make
-Test: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+Test: /home/emily/repo-Team5/Lib/qt_linux/qt_install/lib/libQt6Core.so.6.9.2
 Test: libElection.a
 Test: lib/libgtest_main.a
 Test: lib/libgtest.a
 Test: CMakeFiles/Test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable Test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/emily/repo-Team5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable Test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Test.dir/link.txt --verbose=$(VERBOSE)
-	/usr/bin/cmake -D TEST_TARGET=Test -D TEST_EXECUTABLE=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=Test_TESTS -D CTEST_FILE=/mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/Test[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake-3.28/Modules/GoogleTestAddTests.cmake
+	/usr/bin/cmake -D TEST_TARGET=Test -D TEST_EXECUTABLE=/home/emily/repo-Team5/build/Test -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/home/emily/repo-Team5/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=Test_TESTS -D CTEST_FILE=/home/emily/repo-Team5/build/Test[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake-3.28/Modules/GoogleTestAddTests.cmake
 
 # Rule to build all files generated by this target.
 CMakeFiles/Test.dir/build: Test
@@ -213,6 +261,6 @@ CMakeFiles/Test.dir/clean:
 .PHONY : CMakeFiles/Test.dir/clean
 
 CMakeFiles/Test.dir/depend: Test_autogen/timestamp
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5 /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles/Test.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/emily/repo-Team5 /home/emily/repo-Team5 /home/emily/repo-Team5/build /home/emily/repo-Team5/build /home/emily/repo-Team5/build/CMakeFiles/Test.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/Test.dir/depend
 

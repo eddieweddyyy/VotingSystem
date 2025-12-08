@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5
+CMAKE_SOURCE_DIR = /home/emily/repo-Team5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build
+CMAKE_BINARY_DIR = /home/emily/repo-Team5/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,14 +142,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/_deps/googletest-build/googletest//CMakeFiles/progress.marks
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build/CMakeFiles 0
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/emily/repo-Team5/build/CMakeFiles /home/emily/repo-Team5/build/_deps/googletest-build/googletest//CMakeFiles/progress.marks
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/emily/repo-Team5/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/clean
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/clean
 .PHONY : clean
 
 # The main clean target
@@ -158,22 +158,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/preinstall
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/preinstall
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule
 
 # Convenience name for target.
@@ -182,12 +182,12 @@ gtest: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/rule
 
 # fast build rule for target.
 gtest/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build
 .PHONY : gtest/fast
 
 # Convenience name for target.
 _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule
 
 # Convenience name for target.
@@ -196,12 +196,12 @@ gtest_main: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/rule
 
 # fast build rule for target.
 gtest_main/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
 .PHONY : gtest_main/fast
 
 # Convenience name for target.
 _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/rule:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/rule
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/rule
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/rule
 
 # Convenience name for target.
@@ -210,12 +210,12 @@ gtest_autogen_timestamp_deps: _deps/googletest-build/googletest/CMakeFiles/gtest
 
 # fast build rule for target.
 gtest_autogen_timestamp_deps/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/build
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_autogen_timestamp_deps.dir/build
 .PHONY : gtest_autogen_timestamp_deps/fast
 
 # Convenience name for target.
 _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/rule:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/rule
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/rule
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/rule
 
 # Convenience name for target.
@@ -224,12 +224,12 @@ gtest_autogen: _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/ru
 
 # fast build rule for target.
 gtest_autogen/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/build
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/build
 .PHONY : gtest_autogen/fast
 
 # Convenience name for target.
 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/rule:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/rule
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/rule
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/rule
 
 # Convenience name for target.
@@ -238,12 +238,12 @@ gtest_main_autogen_timestamp_deps: _deps/googletest-build/googletest/CMakeFiles/
 
 # fast build rule for target.
 gtest_main_autogen_timestamp_deps/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/build
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen_timestamp_deps.dir/build
 .PHONY : gtest_main_autogen_timestamp_deps/fast
 
 # Convenience name for target.
 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/rule:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/rule
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/rule
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/rule
 
 # Convenience name for target.
@@ -252,7 +252,7 @@ gtest_main_autogen: _deps/googletest-build/googletest/CMakeFiles/gtest_main_auto
 
 # fast build rule for target.
 gtest_main_autogen/fast:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/build
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main_autogen.dir/build
 .PHONY : gtest_main_autogen/fast
 
 gtest_autogen/mocs_compilation.o: gtest_autogen/mocs_compilation.cpp.o
@@ -260,7 +260,7 @@ gtest_autogen/mocs_compilation.o: gtest_autogen/mocs_compilation.cpp.o
 
 # target to build an object file
 gtest_autogen/mocs_compilation.cpp.o:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.o
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.o
 .PHONY : gtest_autogen/mocs_compilation.cpp.o
 
 gtest_autogen/mocs_compilation.i: gtest_autogen/mocs_compilation.cpp.i
@@ -268,7 +268,7 @@ gtest_autogen/mocs_compilation.i: gtest_autogen/mocs_compilation.cpp.i
 
 # target to preprocess a source file
 gtest_autogen/mocs_compilation.cpp.i:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.i
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.i
 .PHONY : gtest_autogen/mocs_compilation.cpp.i
 
 gtest_autogen/mocs_compilation.s: gtest_autogen/mocs_compilation.cpp.s
@@ -276,7 +276,7 @@ gtest_autogen/mocs_compilation.s: gtest_autogen/mocs_compilation.cpp.s
 
 # target to generate assembly for a file
 gtest_autogen/mocs_compilation.cpp.s:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.s
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.s
 .PHONY : gtest_autogen/mocs_compilation.cpp.s
 
 gtest_main_autogen/mocs_compilation.o: gtest_main_autogen/mocs_compilation.cpp.o
@@ -284,7 +284,7 @@ gtest_main_autogen/mocs_compilation.o: gtest_main_autogen/mocs_compilation.cpp.o
 
 # target to build an object file
 gtest_main_autogen/mocs_compilation.cpp.o:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.o
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.o
 .PHONY : gtest_main_autogen/mocs_compilation.cpp.o
 
 gtest_main_autogen/mocs_compilation.i: gtest_main_autogen/mocs_compilation.cpp.i
@@ -292,7 +292,7 @@ gtest_main_autogen/mocs_compilation.i: gtest_main_autogen/mocs_compilation.cpp.i
 
 # target to preprocess a source file
 gtest_main_autogen/mocs_compilation.cpp.i:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.i
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.i
 .PHONY : gtest_main_autogen/mocs_compilation.cpp.i
 
 gtest_main_autogen/mocs_compilation.s: gtest_main_autogen/mocs_compilation.cpp.s
@@ -300,7 +300,7 @@ gtest_main_autogen/mocs_compilation.s: gtest_main_autogen/mocs_compilation.cpp.s
 
 # target to generate assembly for a file
 gtest_main_autogen/mocs_compilation.cpp.s:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.s
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.s
 .PHONY : gtest_main_autogen/mocs_compilation.cpp.s
 
 src/gtest-all.o: src/gtest-all.cc.o
@@ -308,7 +308,7 @@ src/gtest-all.o: src/gtest-all.cc.o
 
 # target to build an object file
 src/gtest-all.cc.o:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
 .PHONY : src/gtest-all.cc.o
 
 src/gtest-all.i: src/gtest-all.cc.i
@@ -316,7 +316,7 @@ src/gtest-all.i: src/gtest-all.cc.i
 
 # target to preprocess a source file
 src/gtest-all.cc.i:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.i
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.i
 .PHONY : src/gtest-all.cc.i
 
 src/gtest-all.s: src/gtest-all.cc.s
@@ -324,7 +324,7 @@ src/gtest-all.s: src/gtest-all.cc.s
 
 # target to generate assembly for a file
 src/gtest-all.cc.s:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.s
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.s
 .PHONY : src/gtest-all.cc.s
 
 src/gtest_main.o: src/gtest_main.cc.o
@@ -332,7 +332,7 @@ src/gtest_main.o: src/gtest_main.cc.o
 
 # target to build an object file
 src/gtest_main.cc.o:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
 .PHONY : src/gtest_main.cc.o
 
 src/gtest_main.i: src/gtest_main.cc.i
@@ -340,7 +340,7 @@ src/gtest_main.i: src/gtest_main.cc.i
 
 # target to preprocess a source file
 src/gtest_main.cc.i:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.i
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.i
 .PHONY : src/gtest_main.cc.i
 
 src/gtest_main.s: src/gtest_main.cc.s
@@ -348,7 +348,7 @@ src/gtest_main.s: src/gtest_main.cc.s
 
 # target to generate assembly for a file
 src/gtest_main.cc.s:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.s
+	cd /home/emily/repo-Team5/build && $(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.s
 .PHONY : src/gtest_main.cc.s
 
 # Help Target
@@ -393,6 +393,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /mnt/c/Users/emily/OneDrive/Documents/GitHub/repo-Team5/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/emily/repo-Team5/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

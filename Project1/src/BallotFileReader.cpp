@@ -1,25 +1,59 @@
 #include "BallotFileReader.h"
 #include "Ballot.h"
 #include "Candidate.h"
+#include <iostream>
 
 BallotFileReader::BallotFileReader(std::string ballotFileName) {
     this->ballotFileName = ballotFileName;
+    this->numSeats = 0;
+    this->electionType = "";
 }
 
 std::vector<Ballot*> BallotFileReader::getBallots() {
     return ballots;
 }
 
+std::vector<Ballot*> BallotFileReader::getInvalidBallots() {
+    return invalidBallots;
+}
+
 std::vector<Candidate*> BallotFileReader::getCandidates() {
     return candidates;
 }
 
+std::string BallotFileReader::getElectionType() {
+    return electionType;
+}
+
+int BallotFileReader::getNumSeats() {
+    return numSeats;
+}
+
+int BallotFileReader::isValidSTV(std::vector<Candidate*> ballot) {
+    if (this->candidates.size() <= 0) {
+        return 1;
+    }
+    // std::cout << (std::to_string((static_cast<float>(ballot.size()) / static_cast<float>(this->candidates.size())))) << "\n";
+    if ((static_cast<float>(ballot.size()) / static_cast<float>(this->candidates.size())) < 0.6) {
+        return 1;
+    }
+    return 0;
+}
+
 int BallotFileReader::read(int ballotId) {
     std::ifstream ballotFile(ballotFileName);
-
     std::string line;
-    getline(ballotFile, line);
 
+    // 1. Read election type
+    getline(ballotFile, line);
+    this->electionType = line;
+
+    // 2. Read number of seats
+    getline(ballotFile, line);
+    this->numSeats = stoi(line);
+
+    // 3. Read candidates
+    getline(ballotFile, line);
     for (size_t i = 0; i < line.length(); i++) {
         std::string name = "";
         std::string party = "";
@@ -43,6 +77,7 @@ int BallotFileReader::read(int ballotId) {
         i += 1; 
     }
 
+    // 4. Read ballots
     while (getline(ballotFile, line)) {
         std::vector<Candidate*> ballotCandidates {};
         ballotCandidates.assign(candidates.size(), nullptr);
@@ -82,8 +117,14 @@ int BallotFileReader::read(int ballotId) {
             }
         }
 
-        ballots.push_back(new Ballot(ballotId, actualCandidates));
-        ballotId++;
+        if ((electionType == "STV") && (isValidSTV(actualCandidates) != 0)) {
+            // STV Ballot with less than 60% of candidates ranked
+            invalidBallots.push_back(new Ballot(1, actualCandidates));
+        } else {
+            // Only add ballot if not invalid (or not STV, in which case we assume valid)
+            ballots.push_back(new Ballot(ballotId, actualCandidates));
+            ballotId++;
+        }
     }
 
     return ballotId;

@@ -44,7 +44,7 @@ std::tuple<std::vector<Candidate*>, std::vector<Candidate*>> MunicipalVoting::ca
                 maxCand = cand;
             }
         }
-
+        //allow multiple tied winners
         std::vector<Candidate*> tiedCandidates;
         for (Candidate* cand : this->candidates) {
             if (cand->getNumBallots() == maxCand->getNumBallots()) {
@@ -73,7 +73,7 @@ Candidate* MunicipalVoting::tieBreaker(std::vector<Candidate*> candidatevector) 
     //random coin toss
 	// choice ← random choice between 0 and 1
     srand(time(0));
-    int choice = std::rand() % 2;
+    int choice = std::rand() % candidatevector.size();
     return candidatevector[choice];
 }
 
