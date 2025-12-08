@@ -147,9 +147,12 @@ void SystemTest::testCompleteVotingWorkflowPlurality()
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
-
+    QTest::qWait(50);
+    QApplication::processEvents();
     QCOMPARE(stack->currentIndex(), 2);
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
     QCOMPARE(stack->currentIndex(), 1);
 
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
@@ -159,10 +162,7 @@ void SystemTest::testCompleteVotingWorkflowPlurality()
     QVERIFY(!resultsText->toPlainText().isEmpty());
     QVERIFY(resultsText->toPlainText().contains("Plurality"));
 
-    
-
     QSignalSpy spy1(resultsPage, &ResultsPage::quit);
-
     QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
     QTest::mouseClick(quitButton, Qt::LeftButton);
     QCoreApplication::processEvents();
@@ -200,11 +200,14 @@ void SystemTest::testCompleteVotingWorkflowSTV()
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
-
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
     QCOMPARE(stack->currentIndex(), 1);
 
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
@@ -266,11 +269,14 @@ void SystemTest::testCompleteVotingWorkflowSTVWithShuffle()
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
-
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
     QCOMPARE(stack->currentIndex(), 1);
 
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
@@ -322,9 +328,14 @@ void SystemTest::testCompleteVotingWorkflowMV(){
     QCoreApplication::processEvents();
 
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 1);
 
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
@@ -361,6 +372,9 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyHelp1]() { return spyHelp1.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 3);
     
     HelpPage* helpPage = qobject_cast<HelpPage*>(stack->widget(3));
@@ -395,6 +409,9 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyBeginVoting]() { return spyBeginVoting.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 2);
     
     // Test 3: Help from voting page (BEFORE voting finishes)
@@ -408,6 +425,9 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     helpButton->click();
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyHelp2]() { return spyHelp2.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 3);
     
     QSignalSpy spyReturn2(helpPage, &HelpPage::returnToPage);
@@ -443,6 +463,9 @@ void SystemTest::testHelpPageAccessibleFromAllPages(){
     
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyHelp3]() { return spyHelp3.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 3);
     
     QSignalSpy spyReturn3(helpPage, &HelpPage::returnToPage);
@@ -481,10 +504,15 @@ void SystemTest::testMultipleVotingRounds(){
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 1);
 
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
@@ -506,6 +534,8 @@ void SystemTest::testMultipleVotingRounds(){
     for (const QString &log : existingLogs) {
         preExistingLogs.insert(log);
     }
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 0);
 
@@ -518,10 +548,15 @@ void SystemTest::testMultipleVotingRounds(){
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy2]() { return spy2.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 1; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 1);
 
     QVERIFY(!resultsText->toPlainText().isEmpty());
@@ -664,10 +699,15 @@ void SystemTest::test60PercentBallots(){
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 1);
 
     ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
@@ -684,6 +724,8 @@ void SystemTest::test60PercentBallots(){
 
     // Test 2: Ballot with less than 60% ranked (should create error log)
     interface->goToMainWindow();
+    QTest::qWait(50);
+    QApplication::processEvents();
     QCOMPARE(stack->currentIndex(), 0);
     
     ballotInput->setText("test_stv_ballot_invalid_59percent.csv");
@@ -696,10 +738,15 @@ void SystemTest::test60PercentBallots(){
     QTest::mouseClick(beginVotingButton, Qt::LeftButton);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spy2]() { return spy2.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
 
     QCOMPARE(stack->currentIndex(), 2);
     QCoreApplication::processEvents();
     QVERIFY(QTest::qWaitFor([&spyv2]() { return spyv2.count() > 0; }, 1000));
+    QTest::qWait(50);
+    QApplication::processEvents();
+
     QCOMPARE(stack->currentIndex(), 1);
 
     QStringList currentLogs = dir.entryList(QStringList() << "STVBallotErrors*", QDir::Files);
@@ -740,6 +787,8 @@ void SystemTest::test60PercentBallots(){
 
     // Test 3: Mixed valid and invalid ballots
     interface->goToMainWindow();
+    QTest::qWait(50);
+    QApplication::processEvents();
     QCOMPARE(stack->currentIndex(), 0);
     
     ballotInput->setText("test_stv_ballot_mixed_validity.csv");

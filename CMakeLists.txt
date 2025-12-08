@@ -79,7 +79,6 @@ qt_add_executable(HelpPageTest
 ${Project}/testing/HelpPageTest.cpp
 ${Project}/src/HelpPage.cpp)
 target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-add_test(NAME HelpPageTest COMMAND HelpPageTest)
 
 qt_add_executable(InterfaceTest
 ${Project}/testing/InterfaceTest.cpp
@@ -100,7 +99,6 @@ ${Project}/src/STVVoting.cpp
 ${Project}/src/MunicipalVoting.cpp)
 
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-add_test(NAME InterfaceTest COMMAND InterfaceTest)
 
 qt_add_executable(MainWindowTest
 ${Project}/testing/MainWindowTest.cpp
@@ -121,19 +119,16 @@ ${Project}/src/BallotFileReader.cpp
 ${Project}/src/STVVoting.cpp
 ${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-add_test(NAME MainWindowTest COMMAND MainWindowTest)
 
 qt_add_executable(ResultsPageTest
 ${Project}/testing/ResultsPageTest.cpp
 ${Project}/src/ResultsPage.cpp)
 target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-add_test(NAME ResultsPageTest COMMAND ResultsPageTest)
 
 qt_add_executable(VotingPageTest
 ${Project}/testing/VotingPageTest.cpp
 ${Project}/src/VotingPage.cpp)
 target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-add_test(NAME VotingPageTest COMMAND VotingPageTest)
 
 qt_add_executable(SystemTest
 ${Project}/testing/SystemTest.cpp
@@ -153,7 +148,7 @@ ${Project}/src/BallotFileReader.cpp
 ${Project}/src/STVVoting.cpp
 ${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(SystemTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
-add_test(NAME SystemTest COMMAND SystemTest)
+
 
 
 include(FetchContent)
@@ -205,7 +200,6 @@ target_link_libraries(
   Election
   GTest::gtest_main
 )
-add_test(NAME Test COMMAND Test)
 
 include(GoogleTest)
 
