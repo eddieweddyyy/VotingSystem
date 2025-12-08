@@ -86,6 +86,7 @@ void Interface::beginVoting(std::vector<std::string> ballotFiles, bool shuffleEn
             qWarning() << "ResultsPage was deleted before timer fired";
             return;
         }
+        Input* input = safeThis->input;
 
         input->runElection();
         emit safeThis->finishedVoting();
