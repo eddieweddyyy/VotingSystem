@@ -100,6 +100,10 @@ private slots:
      * @brief Test: Ensures STV ballots with less than 60% of ballot filled out act correctly
      */
     void test60PercentBallots();
+    /**
+     * @brief Test: Ensure that the system runs in less than 5 minutes with 100,000 ballots
+     */
+    void test5MinRule();
 
 private:
     Interface* interface;
@@ -785,6 +789,71 @@ void SystemTest::test60PercentBallots(){
         QFile::remove(logFile);
         qDebug() << "Cleaned up test file:" << logFile;
     }
+}
+
+void SystemTest::test5MinRule(){
+    int MAX_RUNTIME_MS = 5 * 60 * 1000;
+    QDir dir(".");
+    QSet<QString> preExistingLogs;
+    QStringList existingLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    for (const QString &log : existingLogs) {
+        preExistingLogs.insert(log);
+    }
+
+    QStackedWidget *stack = interface->findChild<QStackedWidget*>("stackedWidget");
+    QVERIFY(stack != nullptr);
+    MainWindow *mainWindow = qobject_cast<MainWindow*>(stack->widget(0));
+    QVERIFY(mainWindow != nullptr);
+
+    QLineEdit *ballotInput = mainWindow->findChild<QLineEdit*>("ballotFileInput");
+    QPushButton *addButton = mainWindow->findChild<QPushButton*>("addBallotButton");
+    ballotInput->setText("test_5min_stv_ballot.csv");
+    QTest::mouseClick(addButton, Qt::LeftButton);
+    QVERIFY(ballotInput->text().isEmpty());
+
+    QSignalSpy spy(mainWindow, &MainWindow::beginVotingSignal);
+    QSignalSpy spyv(interface, &Interface::finishedVoting);
+    QElapsedTimer timer;
+    QPushButton *beginVotingButton = mainWindow->findChild<QPushButton*>("beginVotingButton");
+    QTest::mouseClick(beginVotingButton, Qt::LeftButton);
+    timer.start();
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spy]() { return spy.count() > 0; }, 1000));
+
+
+    QCOMPARE(stack->currentIndex(), 2);
+    QCoreApplication::processEvents();
+    QVERIFY(QTest::qWaitFor([&spyv]() { return spyv.count() > 0; }, 1000));
+    QCOMPARE(stack->currentIndex(), 1);
+
+    ResultsPage *resultsPage = qobject_cast<ResultsPage*>(stack->widget(1));
+    QVERIFY(resultsPage != nullptr);
+    QTextEdit *resultsText = resultsPage->findChild<QTextEdit*>("resultsText");
+    QVERIFY(resultsText != nullptr);
+    QVERIFY(!resultsText->toPlainText().isEmpty());
+    QVERIFY(resultsText->toPlainText().contains("STV"));
+    qint64 totalTime = timer.elapsed();
+
+    QSignalSpy spy1(resultsPage, &ResultsPage::quit);
+
+    QPushButton *quitButton = resultsPage->findChild<QPushButton*>("quitButton");
+    QTest::mouseClick(quitButton, Qt::LeftButton);
+    QCoreApplication::processEvents();
+    QVERIFY2(totalTime < MAX_RUNTIME_MS, 
+                QString("Election took %1 ms (limit: %2 ms)")
+                .arg(totalTime)
+                .arg(MAX_RUNTIME_MS)
+                .toUtf8());
+    QVERIFY(QTest::qWaitFor([&spy1]() { return spy1.count() > 0; }, 1000));
+    QStringList currentLogs = dir.entryList(QStringList() << "SRSElection*", QDir::Files);
+    QStringList createdFiles;
+    for (const QString &log : currentLogs) {
+        if (!preExistingLogs.contains(log)){
+            createdFiles.append(log);
+            QFile::remove(log);
+        }
+    }
+    QVERIFY(createdFiles.size() == 1);
 }
 
 QTEST_MAIN(SystemTest)
