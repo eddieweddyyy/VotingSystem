@@ -29,7 +29,6 @@ void HelpPageTest::init()
 {
     helpPage = new HelpPage();
     helpPage->show();
-    QTest::qWaitForWindowExposed(helpPage);
 }
 
 void HelpPageTest::cleanup()
