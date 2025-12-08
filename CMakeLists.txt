@@ -189,7 +189,7 @@ target_include_directories(Election
   PUBLIC ${Project}/src
 )
 
-qt_add_executable(Test
+add_executable(Test
 ${CMAKE_SOURCE_DIR}/${TESTING}
 ${CMAKE_SOURCE_DIR}/${ELECTION}
 )

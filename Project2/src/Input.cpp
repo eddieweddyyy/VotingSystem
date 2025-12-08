@@ -21,6 +21,7 @@ void Input::chooseElectionType(std::string type){
 
 void Input::loadBallots(std::vector<std::string> ballotFiles){
     int i = -1;
+    ballots = {};
     BallotFileReader fileReader = BallotFileReader(ballotFiles[0]);
     for(std::string ballotFile : ballotFiles){
         fileReader.setBallotFileName(ballotFile);
