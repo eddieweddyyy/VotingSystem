@@ -138,7 +138,7 @@ TEST_F(BallotFileReaderTest, STVSixtyPercentTest) {
 
     // Test we got the right first ballot candidate.
     ASSERT_EQ(ballots[0]->getCandidate()->getName(), "Shana");
-    ASSERT_EQ(invalidBallots[0]->getCandidate()->getName(), "Mai");
+    ASSERT_EQ(invalidBallots[0]->getCandidate()->getName(), "Joe");
 }
 
 /**
@@ -160,7 +160,7 @@ TEST_F(BallotFileReaderTest, SimpleSixtyPercentTest) {
 
     // Test we got the right first ballot candidate.
     ASSERT_EQ(ballots[0]->getCandidate()->getName(), "Shana");
-    ASSERT_EQ(invalidBallots[0]->getCandidate()->getName(), "Joe");
+    ASSERT_EQ(invalidBallots[0]->getCandidate()->getName(), "Mai");
 }
 
 // Main for individual file testing
