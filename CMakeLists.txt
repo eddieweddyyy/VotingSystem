@@ -76,12 +76,12 @@ target_link_libraries(VotingSystem
 
 # Each QT Test has its own main, so it has to have its own executable
 qt_add_executable(HelpPageTest
-${Project}/testing/HelpPageTest.cpp
+${Project}/src/HelpPageTest.cpp
 ${Project}/src/HelpPage.cpp)
 target_link_libraries(HelpPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(InterfaceTest
-${Project}/testing/InterfaceTest.cpp
+${Project}/src/InterfaceTest.cpp
 ${Project}/src/Interface.cpp
 ${Project}/src/HelpPage.cpp
 ${Project}/src/MainWindow.cpp
@@ -101,7 +101,7 @@ ${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(InterfaceTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(MainWindowTest
-${Project}/testing/MainWindowTest.cpp
+${Project}/src/MainWindowTest.cpp
 ${Project}/src/MainWindow.cpp
 ${Project}/src/Interface.cpp
 ${Project}/src/HelpPage.cpp
@@ -121,17 +121,17 @@ ${Project}/src/MunicipalVoting.cpp)
 target_link_libraries(MainWindowTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(ResultsPageTest
-${Project}/testing/ResultsPageTest.cpp
+${Project}/src/ResultsPageTest.cpp
 ${Project}/src/ResultsPage.cpp)
 target_link_libraries(ResultsPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(VotingPageTest
-${Project}/testing/VotingPageTest.cpp
+${Project}/src/VotingPageTest.cpp
 ${Project}/src/VotingPage.cpp)
 target_link_libraries(VotingPageTest PRIVATE Qt6::Gui Qt6::Test Qt6::Widgets)
 
 qt_add_executable(SystemTest
-${Project}/testing/SystemTest.cpp
+${Project}/src/SystemTest.cpp
 ${Project}/src/Interface.cpp
 ${Project}/src/HelpPage.cpp
 ${Project}/src/MainWindow.cpp
@@ -174,15 +174,15 @@ add_library(Election
 )
 
 set(TESTING
-${Project}/testing/CandidateTest.cpp
-${Project}/testing/BallotTest.cpp
-${Project}/testing/BallotFileReaderTest.cpp
-${Project}/testing/STVVotingTest.cpp
-${Project}/testing/AuditLogWriterTest.cpp
-${Project}/testing/STVBallotErrorWriterTest.cpp
-${Project}/testing/InputTest.cpp
-${Project}/testing/PluralityVotingTest.cpp
-${Project}/testing/MunicipalVotingTest.cpp
+${Project}/src/CandidateTest.cpp
+${Project}/src/BallotTest.cpp
+${Project}/src/BallotFileReaderTest.cpp
+${Project}/src/STVVotingTest.cpp
+${Project}/src/AuditLogWriterTest.cpp
+${Project}/src/STVBallotErrorWriterTest.cpp
+${Project}/src/InputTest.cpp
+${Project}/src/PluralityVotingTest.cpp
+${Project}/src/MunicipalVotingTest.cpp
 )
 
 target_include_directories(Election
