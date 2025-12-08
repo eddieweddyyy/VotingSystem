@@ -1,0 +1,146 @@
+\doxysection{Candidate Class Reference}
+\hypertarget{classCandidate}{}\label{classCandidate}\index{Candidate@{Candidate}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCandidate_a412fc0077905ad69ed193f1529252fcc}{Candidate}} (std\+::string name, std\+::string party)
+\begin{DoxyCompactList}\small\item\em Creates a new \doxylink{classCandidate}{Candidate} object with no assigned ballots. \end{DoxyCompactList}\item 
+std\+::tuple$<$ std\+::string, std\+::string $>$ \mbox{\hyperlink{classCandidate_a6ca930fd02a79a0bdc9ba311fe868bc1}{get\+Info}} ()
+\begin{DoxyCompactList}\small\item\em Get the candidate\textquotesingle{}s name and party as a tuple, respectively. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classCandidate_af862d92e21d66d74f1d5cae92937d3da}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Get the candidate\textquotesingle{}s name. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classCandidate_a459c7d0c4e5708ded61d1ad33182a1e3}{get\+Party}} ()
+\begin{DoxyCompactList}\small\item\em Get the candidate\textquotesingle{}s party. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCandidate_aa7205e7611acec46dbbe428161dade93}{get\+Num\+Ballots}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of ballots currently assigned this candidate. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCandidate_aee3808828004601191829bce1ce5daa2}{add\+Ballot}} (\mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*}ballot)
+\begin{DoxyCompactList}\small\item\em Assign a ballot to this candidate. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classCandidate_a7cf3c6b0a6fe4b142fe95d2f2b74a5a4}{get\+Ballots}} ()
+\begin{DoxyCompactList}\small\item\em Get the ballots currently assigned to this candidate. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classCandidate_a9c3848020e7b7119f3dde062f175df9f}{remove\+Ballots}} ()
+\begin{DoxyCompactList}\small\item\em Remove all ballots currently assigned to this candidate and return them. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classCandidate_a412fc0077905ad69ed193f1529252fcc}\label{classCandidate_a412fc0077905ad69ed193f1529252fcc} 
+\index{Candidate@{Candidate}!Candidate@{Candidate}}
+\index{Candidate@{Candidate}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{Candidate()}{Candidate()}}
+{\footnotesize\ttfamily Candidate\+::\+Candidate (\begin{DoxyParamCaption}\item[{std\+::string}]{name,  }\item[{std\+::string}]{party }\end{DoxyParamCaption})}
+
+
+
+Creates a new \doxylink{classCandidate}{Candidate} object with no assigned ballots. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of this candidate. \\
+\hline
+{\em party} & The party of this candidate. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classCandidate_aee3808828004601191829bce1ce5daa2}\label{classCandidate_aee3808828004601191829bce1ce5daa2} 
+\index{Candidate@{Candidate}!addBallot@{addBallot}}
+\index{addBallot@{addBallot}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{addBallot()}{addBallot()}}
+{\footnotesize\ttfamily int Candidate\+::add\+Ballot (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*}}]{ballot }\end{DoxyParamCaption})}
+
+
+
+Assign a ballot to this candidate. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballot} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+\Hypertarget{classCandidate_a7cf3c6b0a6fe4b142fe95d2f2b74a5a4}\label{classCandidate_a7cf3c6b0a6fe4b142fe95d2f2b74a5a4} 
+\index{Candidate@{Candidate}!getBallots@{getBallots}}
+\index{getBallots@{getBallots}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{getBallots()}{getBallots()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ Candidate\+::get\+Ballots (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the ballots currently assigned to this candidate. 
+
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Ballot\texorpdfstring{$\ast$}{*}$>$ 
+\end{DoxyReturn}
+\Hypertarget{classCandidate_a6ca930fd02a79a0bdc9ba311fe868bc1}\label{classCandidate_a6ca930fd02a79a0bdc9ba311fe868bc1} 
+\index{Candidate@{Candidate}!getInfo@{getInfo}}
+\index{getInfo@{getInfo}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{getInfo()}{getInfo()}}
+{\footnotesize\ttfamily std\+::tuple$<$ std\+::string, std\+::string $>$ Candidate\+::get\+Info (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the candidate\textquotesingle{}s name and party as a tuple, respectively. 
+
+\begin{DoxyReturn}{Returns}
+std\+::tuple$<$std\+::string, std\+::string$>$ 
+\end{DoxyReturn}
+\Hypertarget{classCandidate_af862d92e21d66d74f1d5cae92937d3da}\label{classCandidate_af862d92e21d66d74f1d5cae92937d3da} 
+\index{Candidate@{Candidate}!getName@{getName}}
+\index{getName@{getName}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily std\+::string Candidate\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the candidate\textquotesingle{}s name. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string 
+\end{DoxyReturn}
+\Hypertarget{classCandidate_aa7205e7611acec46dbbe428161dade93}\label{classCandidate_aa7205e7611acec46dbbe428161dade93} 
+\index{Candidate@{Candidate}!getNumBallots@{getNumBallots}}
+\index{getNumBallots@{getNumBallots}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{getNumBallots()}{getNumBallots()}}
+{\footnotesize\ttfamily int Candidate\+::get\+Num\+Ballots (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the number of ballots currently assigned this candidate. 
+
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+\Hypertarget{classCandidate_a459c7d0c4e5708ded61d1ad33182a1e3}\label{classCandidate_a459c7d0c4e5708ded61d1ad33182a1e3} 
+\index{Candidate@{Candidate}!getParty@{getParty}}
+\index{getParty@{getParty}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{getParty()}{getParty()}}
+{\footnotesize\ttfamily std\+::string Candidate\+::get\+Party (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the candidate\textquotesingle{}s party. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string 
+\end{DoxyReturn}
+\Hypertarget{classCandidate_a9c3848020e7b7119f3dde062f175df9f}\label{classCandidate_a9c3848020e7b7119f3dde062f175df9f} 
+\index{Candidate@{Candidate}!removeBallots@{removeBallots}}
+\index{removeBallots@{removeBallots}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{removeBallots()}{removeBallots()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ Candidate\+::remove\+Ballots (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Remove all ballots currently assigned to this candidate and return them. 
+
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Ballot\texorpdfstring{$\ast$}{*}$>$ The removed ballots. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Candidate.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Candidate.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,46 @@
+\doxysection{Ballot\+File\+Reader.\+h}
+\hypertarget{BallotFileReader_8h_source}{}\label{BallotFileReader_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/BallotFileReader.h@{/home/emily/repo-\/Team5/Project2/src/BallotFileReader.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ BALLOT\_FILE\_READER\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ BALLOT\_FILE\_READER\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallot}{Ballot}};}
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCandidate}{Candidate}};}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallotFileReader}{BallotFileReader}}\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ std::string\ ballotFileName;}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ ballots\ \{\};}
+\DoxyCodeLine{00015\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ invalidBallots\ \{\};}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ std::vector<Candidate*>\ candidates\ \{\};}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ numSeats;}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ std::string\ electionType;\ }
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ isValidSTV(std::vector<Candidate*>\ ballot);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classBallotFileReader}{BallotFileReader}}(std::string\ ballotFileName);}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classBallotFileReader_a7f50f63d3098e79c5dbc4df99b2698df}{getElectionType}}();}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classBallotFileReader_a24ee326643762c15154f6d94184fdfff}{getNumSeats}}();}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classBallotFileReader_a8bcc9789bf627f4d8337f64d20751eab}{setBallotFileName}}(std::string\ name);}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ \mbox{\hyperlink{classBallotFileReader_aada46f0f9f70c36f59dd4f20cd7d6b45}{getBallots}}();}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ \mbox{\hyperlink{classBallotFileReader_abb93c7ff6f420944e531c524832ecfd4}{getInvalidBallots}}();}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ std::vector<Candidate*>\ \mbox{\hyperlink{classBallotFileReader_a73892b9facc8c131dfd006dc18653414}{getCandidates}}();}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classBallotFileReader_ad902b3e18d850d6ffa39c76d7151657c}{read}}(\textcolor{keywordtype}{int}\ startBallotId);}
+\DoxyCodeLine{00103\ \};}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00105\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

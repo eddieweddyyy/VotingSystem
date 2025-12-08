@@ -1,0 +1,76 @@
+\doxysection{/home/emily/repo-\/\+Team5/\+Project2/src/\+Ballot\+File\+Reader\+Test.cpp File Reference}
+\hypertarget{BallotFileReaderTest_8cpp}{}\label{BallotFileReaderTest_8cpp}\index{/home/emily/repo-\/Team5/Project2/src/BallotFileReaderTest.cpp@{/home/emily/repo-\/Team5/Project2/src/BallotFileReaderTest.cpp}}
+
+
+Unit tests for the \doxylink{classBallot}{Ballot} file class via googletest.  
+
+
+{\ttfamily \#include "{}gtest/gtest.\+h"{}}\newline
+{\ttfamily \#include "{}../src/\+Ballot.\+h"{}}\newline
+{\ttfamily \#include "{}../src/\+Candidate.\+h"{}}\newline
+{\ttfamily \#include "{}../src/\+Ballot\+File\+Reader.\+h"{}}\newline
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{BallotFileReaderTest_8cpp_aa8b7447b1a2171bc07a8f8a8cb03c057}{TEST\+\_\+F}} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Header\+Election\+Type)
+\begin{DoxyCompactList}\small\item\em Test we get the correct election type strings from ballot files on line 1. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{BallotFileReaderTest_8cpp_a234bb2649404bd734cafc5c75def9000}{TEST\+\_\+F}} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Header\+Num\+Seats)
+\begin{DoxyCompactList}\small\item\em Test we get the correct number of seats from ballot files on line 2. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_aac4fb864960cc9eef74a108f30657007}\label{BallotFileReaderTest_8cpp_aac4fb864960cc9eef74a108f30657007} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Test\+No\+Ballots\+Before\+Read)
+\begin{DoxyCompactList}\small\item\em Test no ballots before read. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_aca6729ec4620071edd804e9d255b70d7}\label{BallotFileReaderTest_8cpp_aca6729ec4620071edd804e9d255b70d7} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Test\+No\+Candidates\+Before\+Read)
+\begin{DoxyCompactList}\small\item\em Test no candidates before read. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_a3da353111abe93bf8fcc64440cda11f2}\label{BallotFileReaderTest_8cpp_a3da353111abe93bf8fcc64440cda11f2} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Right\+Candidates\+Read)
+\begin{DoxyCompactList}\small\item\em Test we get the right candidate from read. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_ada6f04f10d33a3023bdb35d140b4eba6}\label{BallotFileReaderTest_8cpp_ada6f04f10d33a3023bdb35d140b4eba6} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Right\+Ballots\+Read)
+\begin{DoxyCompactList}\small\item\em Test we get the right ballot from read. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_a962cd5d479fdc9971b08b66e9d69f986}\label{BallotFileReaderTest_8cpp_a962cd5d479fdc9971b08b66e9d69f986} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, STVSixty\+Percent\+Test)
+\begin{DoxyCompactList}\small\item\em Test the invalid ballots are recognizzed in read. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_a25765d2842a2f3744ee87fe7b371e9cc}\label{BallotFileReaderTest_8cpp_a25765d2842a2f3744ee87fe7b371e9cc} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}, Simple\+Sixty\+Percent\+Test)
+\begin{DoxyCompactList}\small\item\em Test the invalid ballots are recognizzed in read. \end{DoxyCompactList}\item 
+\Hypertarget{BallotFileReaderTest_8cpp_a3c04138a5bfe5d72780bb7e82a18e627}\label{BallotFileReaderTest_8cpp_a3c04138a5bfe5d72780bb7e82a18e627} 
+int {\bfseries main} (int argc, char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}argv)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Unit tests for the \doxylink{classBallot}{Ballot} file class via googletest. 
+
+\begin{DoxyAuthor}{Author}
+Cole Hansen 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{BallotFileReaderTest_8cpp_aa8b7447b1a2171bc07a8f8a8cb03c057}\label{BallotFileReaderTest_8cpp_aa8b7447b1a2171bc07a8f8a8cb03c057} 
+\index{BallotFileReaderTest.cpp@{BallotFileReaderTest.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!BallotFileReaderTest.cpp@{BallotFileReaderTest.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}}]{,  }\item[{Header\+Election\+Type}]{ }\end{DoxyParamCaption})}
+
+
+
+Test we get the correct election type strings from ballot files on line 1. 
+
+Uses test files\+: bfr\+\_\+header\+\_\+test\+\_\+mv\+\_\+3.\+csv (MV, 3 seats) bfr\+\_\+header\+\_\+test\+\_\+stv\+\_\+2.\+csv (STV, 2 seats) bfr\+\_\+header\+\_\+test\+\_\+pv\+\_\+1.\+csv (PV, 1 seat) \Hypertarget{BallotFileReaderTest_8cpp_a234bb2649404bd734cafc5c75def9000}\label{BallotFileReaderTest_8cpp_a234bb2649404bd734cafc5c75def9000} 
+\index{BallotFileReaderTest.cpp@{BallotFileReaderTest.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!BallotFileReaderTest.cpp@{BallotFileReaderTest.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classBallotFileReaderTest}{Ballot\+File\+Reader\+Test}}}]{,  }\item[{Header\+Num\+Seats}]{ }\end{DoxyParamCaption})}
+
+
+
+Test we get the correct number of seats from ballot files on line 2. 
+
+Uses test files\+: bfr\+\_\+header\+\_\+test\+\_\+mv\+\_\+3.\+csv (MV, 3 seats) bfr\+\_\+header\+\_\+test\+\_\+stv\+\_\+2.\+csv (STV, 2 seats) bfr\+\_\+header\+\_\+test\+\_\+pv\+\_\+1.\+csv (PV, 1 seat) 

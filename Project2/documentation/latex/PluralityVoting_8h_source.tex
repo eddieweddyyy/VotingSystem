@@ -1,0 +1,35 @@
+\doxysection{Plurality\+Voting.\+h}
+\hypertarget{PluralityVoting_8h_source}{}\label{PluralityVoting_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/PluralityVoting.h@{/home/emily/repo-\/Team5/Project2/src/PluralityVoting.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ PLURALITYVOTING\_H\_}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ PLURALITYVOTING\_H\_}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}VotingAlgorithm.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <cstdlib>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <ctime>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <iomanip>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallot}{Ballot}};}
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCandidate}{Candidate}};}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classPluralityVoting}{PluralityVoting}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}\ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPluralityVoting}{PluralityVoting}}(\textcolor{keywordtype}{int}\ numSeats);}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ std::tuple<std::vector<Candidate*>,\ std::vector<Candidate*>>\ \mbox{\hyperlink{classPluralityVoting_a9696e33240daf274a6a3a1540ebd95c3}{calculateWinners}}(std::vector<Ballot*>\ ballots,\ std::vector<Candidate*>\ candidatevector)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classPluralityVoting_a10bbbec9e32b9c39ce93bc959a4da24c}{displayResults}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCandidate}{Candidate}}*\ \mbox{\hyperlink{classPluralityVoting_a92062d1ba8dd7637f2d36d7041bde2e7}{tieBreaker}}(std::vector<Candidate*>\ candidatevector)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00050\ \};}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ PLURALITYVOTING\_H\_}}
+
+\end{DoxyCode}

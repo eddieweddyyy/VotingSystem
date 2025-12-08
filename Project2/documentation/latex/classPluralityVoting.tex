@@ -1,0 +1,154 @@
+\doxysection{Plurality\+Voting Class Reference}
+\hypertarget{classPluralityVoting}{}\label{classPluralityVoting}\index{PluralityVoting@{PluralityVoting}}
+Inheritance diagram for Plurality\+Voting\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classPluralityVoting}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPluralityVoting_a0d7ec94575ac9c3958dacc9968050065}{Plurality\+Voting}} (int num\+Seats)
+\begin{DoxyCompactList}\small\item\em Construct a new Plurality Voting object. \end{DoxyCompactList}\item 
+std\+::tuple$<$ std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ $>$ \mbox{\hyperlink{classPluralityVoting_a9696e33240daf274a6a3a1540ebd95c3}{calculate\+Winners}} (std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ ballots, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ candidatevector) override
+\begin{DoxyCompactList}\small\item\em Calculate winners of the election based on plurality voting alogrithm. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classPluralityVoting_a10bbbec9e32b9c39ce93bc959a4da24c}{display\+Results}} () override
+\begin{DoxyCompactList}\small\item\em Displays the result of the election. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classVotingAlgorithm_aee26caa7a65d3839b1840c4b8387e6e5}{Voting\+Algorithm}} (int num\+Seats, int ballot\+Count)
+\begin{DoxyCompactList}\small\item\em Construct a new Voting Algorithm object. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classVotingAlgorithm_a22c80a58aed246d7cbcdd4a1d87e31c5}{get\+Seats}} () const
+\begin{DoxyCompactList}\small\item\em Get the Seats object. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classVotingAlgorithm_a7c390397afe70456bfcdda3924ec98ce}{get\+Candidate\+List}} () const
+\begin{DoxyCompactList}\small\item\em Get the \doxylink{classCandidate}{Candidate} List object. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classVotingAlgorithm_a7e1893fe46949de41b565026dff34bca}{get\+Num\+Ballots}} () const
+\begin{DoxyCompactList}\small\item\em Get the Num Ballots object. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classVotingAlgorithm_a32a8507899a5844e6404cd9d1c812f4d}{get\+Winners}} () const
+\begin{DoxyCompactList}\small\item\em Get the Winners object. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classVotingAlgorithm_a3fef7f1de7a17b59fab4f329eecc489f}{get\+Eliminated}} () const
+\begin{DoxyCompactList}\small\item\em Get the Eliminated object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVotingAlgorithm_a81ca817f1693139172be466f8d1d2258}{set\+Seats}} (int num\+Seats)
+\begin{DoxyCompactList}\small\item\em Set the Seats object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classPluralityVoting_a92062d1ba8dd7637f2d36d7041bde2e7}{tie\+Breaker}} (std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ candidatevector) override
+\begin{DoxyCompactList}\small\item\em Random coin toss to choose the winner in case of a tie between two candidates. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions inherited from \mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classVotingAlgorithm_a689e1d82bd0a1192fd30942abeffe0fe}{find\+Candidate}} (const std\+::string \&name, const std\+::string \&party)
+\begin{DoxyCompactList}\small\item\em Find a candidate by name and party. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVotingAlgorithm_a8b3f7033cbd5becf9a179fcaed21db3c}{elect\+Candidate}} (\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*}candidate)
+\begin{DoxyCompactList}\small\item\em Move a candidate to the winners list. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classVotingAlgorithm_a44ade9836a259f198572090f8fcbaee0}{eliminate\+Candidate}} (\mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*}candidate)
+\begin{DoxyCompactList}\small\item\em Move a candidate to the eliminated list. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classVotingAlgorithm}{Voting\+Algorithm}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries winners}
+\begin{DoxyCompactList}\small\item\em Protected member variables accessible to derived classes. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries eliminated}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries candidates}
+\item 
+int {\bfseries seats}
+\item 
+int {\bfseries num\+Ballots}
+\item 
+int {\bfseries candidate\+Count}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classPluralityVoting_a0d7ec94575ac9c3958dacc9968050065}\label{classPluralityVoting_a0d7ec94575ac9c3958dacc9968050065} 
+\index{PluralityVoting@{PluralityVoting}!PluralityVoting@{PluralityVoting}}
+\index{PluralityVoting@{PluralityVoting}!PluralityVoting@{PluralityVoting}}
+\doxysubsubsection{\texorpdfstring{PluralityVoting()}{PluralityVoting()}}
+{\footnotesize\ttfamily Plurality\+Voting\+::\+Plurality\+Voting (\begin{DoxyParamCaption}\item[{int}]{num\+Seats }\end{DoxyParamCaption})}
+
+
+
+Construct a new Plurality Voting object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em num\+Seats} & \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classPluralityVoting_a9696e33240daf274a6a3a1540ebd95c3}\label{classPluralityVoting_a9696e33240daf274a6a3a1540ebd95c3} 
+\index{PluralityVoting@{PluralityVoting}!calculateWinners@{calculateWinners}}
+\index{calculateWinners@{calculateWinners}!PluralityVoting@{PluralityVoting}}
+\doxysubsubsection{\texorpdfstring{calculateWinners()}{calculateWinners()}}
+{\footnotesize\ttfamily std\+::tuple$<$ std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ $>$ Plurality\+Voting\+::calculate\+Winners (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$}]{ballots,  }\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{candidatevector }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Calculate winners of the election based on plurality voting alogrithm. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ballots} & \\
+\hline
+{\em candidates} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+std\+::tuple\texorpdfstring{$<$}{<}std\+::vector$<$\+Candidate\texorpdfstring{$\ast$}{*}$>$, std\+::vector$<$\+Candidate\texorpdfstring{$\ast$}{*}$>$\texorpdfstring{$>$}{>} tuple of (winners, eliminated) 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classVotingAlgorithm_a4394260b5926274473ff57c98935af83}{Voting\+Algorithm}}.
+
+\Hypertarget{classPluralityVoting_a10bbbec9e32b9c39ce93bc959a4da24c}\label{classPluralityVoting_a10bbbec9e32b9c39ce93bc959a4da24c} 
+\index{PluralityVoting@{PluralityVoting}!displayResults@{displayResults}}
+\index{displayResults@{displayResults}!PluralityVoting@{PluralityVoting}}
+\doxysubsubsection{\texorpdfstring{displayResults()}{displayResults()}}
+{\footnotesize\ttfamily std\+::string Plurality\+Voting\+::display\+Results (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Displays the result of the election. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string the string of what should be displayed 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classVotingAlgorithm_a19d63aad726850294c12beeb8902b5fc}{Voting\+Algorithm}}.
+
+\Hypertarget{classPluralityVoting_a92062d1ba8dd7637f2d36d7041bde2e7}\label{classPluralityVoting_a92062d1ba8dd7637f2d36d7041bde2e7} 
+\index{PluralityVoting@{PluralityVoting}!tieBreaker@{tieBreaker}}
+\index{tieBreaker@{tieBreaker}!PluralityVoting@{PluralityVoting}}
+\doxysubsubsection{\texorpdfstring{tieBreaker()}{tieBreaker()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} Plurality\+Voting\+::tie\+Breaker (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{candidatevector }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}, {\ttfamily [virtual]}}
+
+
+
+Random coin toss to choose the winner in case of a tie between two candidates. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em candidatevector} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Candiadate\texorpdfstring{$\ast$}{*} 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classVotingAlgorithm_a020f25fcdc7f044167ff15cb2f7ae868}{Voting\+Algorithm}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Plurality\+Voting.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Plurality\+Voting.\+cpp\end{DoxyCompactItemize}

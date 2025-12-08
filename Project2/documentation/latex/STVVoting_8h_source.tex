@@ -1,0 +1,59 @@
+\doxysection{STVVoting.\+h}
+\hypertarget{STVVoting_8h_source}{}\label{STVVoting_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/STVVoting.h@{/home/emily/repo-\/Team5/Project2/src/STVVoting.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ STVVOTING\_H\_}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ STVVOTING\_H\_}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}Ballot.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}Candidate.h"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}AuditLogWriter.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}VotingAlgorithm.h"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <cstdlib>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <random>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <list>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <cmath>}}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallot}{Ballot}};}
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCandidate}{Candidate}};}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSTVVoting}{STVVoting}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}\ \{}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAuditLogWriter}{AuditLogWriter}}\ audit;}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ shuffleEnabled;}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ calcDroopQuota(\textcolor{keywordtype}{int}\ numSeats,\ \textcolor{keywordtype}{int}\ ballotNum);}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSTVVoting}{STVVoting}}(\textcolor{keywordtype}{int}\ numSeats,\ \textcolor{keywordtype}{int}\ candNum);}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSTVVoting_a11f007caff90d00ae1637a3c3eae3ff0}{eliminateCandidate}}();}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classSTVVoting_a5387e984a4d0280f1ed26987e7f36bea}{displayResults}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSTVVoting_a494e37a1f863b3f9222f70e2e948b944}{generateAuditLog}}(std::vector<Ballot*>\ ballots);}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ \mbox{\hyperlink{classSTVVoting_ae95619fce4d694b0ec2bc468162875ee}{shuffleBallots}}(std::vector<Ballot*>\ ballots);}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSTVVoting_a47f2018afca75d0d82aab2b12fe05c81}{enableShuffle}}();}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSTVVoting_a46ab958e262d46014b72872cc61322f0}{disableShuffle}}();}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ std::tuple<std::vector<Candidate*>,\ std::vector<Candidate*>>\ \mbox{\hyperlink{classSTVVoting_a32c32ea2ccf9ea9e449542001cc3a6cf}{calculateWinners}}(std::vector<Ballot*>\ ballots,\ std::vector<Candidate*>\ candidates)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00092\ \ \ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ seats;}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ numBallots;}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ candidateCount;}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCandidate}{Candidate}}*\ \mbox{\hyperlink{classSTVVoting_a9d651ec6f8c8c1b7aa92cbe0823335f6}{tieBreaker}}(std::vector<Candidate*>\ tiedCandidates);}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00105\ \};}
+\DoxyCodeLine{00106\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ STVVOTING\_H\_}}
+
+\end{DoxyCode}

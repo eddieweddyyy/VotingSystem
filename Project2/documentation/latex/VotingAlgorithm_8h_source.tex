@@ -1,0 +1,54 @@
+\doxysection{Voting\+Algorithm.\+h}
+\hypertarget{VotingAlgorithm_8h_source}{}\label{VotingAlgorithm_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/VotingAlgorithm.h@{/home/emily/repo-\/Team5/Project2/src/VotingAlgorithm.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ VOTINGALGORITHM\_H\_}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ VOTINGALGORITHM\_H\_}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <utility>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}Candidate.h"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}Ballot.h"{}}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}\ \{}
+\DoxyCodeLine{00015\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00020\ \ \ \ \ std::vector<Candidate*>\ \mbox{\hyperlink{classVotingAlgorithm_adbf0fcebbeab8f7a9c3fc1cc94168b85}{winners}};}
+\DoxyCodeLine{00021\ \ \ \ \ std::vector<Candidate*>\ eliminated;}
+\DoxyCodeLine{00022\ \ \ \ \ std::vector<Candidate*>\ candidates;}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{int}\ seats;}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{int}\ numBallots;}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{int}\ candidateCount;}
+\DoxyCodeLine{00026\ \ \ \ \ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classCandidate}{Candidate}}*\ \mbox{\hyperlink{classVotingAlgorithm_a020f25fcdc7f044167ff15cb2f7ae868}{tieBreaker}}(std::vector<Candidate*>\ tiedCandidates)\ =\ 0;}
+\DoxyCodeLine{00034\ \ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{classCandidate}{Candidate}}*\ \mbox{\hyperlink{classVotingAlgorithm_a689e1d82bd0a1192fd30942abeffe0fe}{findCandidate}}(\textcolor{keyword}{const}\ std::string\&\ name,\ \textcolor{keyword}{const}\ std::string\&\ party);}
+\DoxyCodeLine{00043\ \ \ \ \ }
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classVotingAlgorithm_a8b3f7033cbd5becf9a179fcaed21db3c}{electCandidate}}(\mbox{\hyperlink{classCandidate}{Candidate}}*\ candidate);}
+\DoxyCodeLine{00050\ \ \ \ \ }
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classVotingAlgorithm_a44ade9836a259f198572090f8fcbaee0}{eliminateCandidate}}(\mbox{\hyperlink{classCandidate}{Candidate}}*\ candidate);}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00065\ \ \ \ \ \mbox{\hyperlink{classVotingAlgorithm}{VotingAlgorithm}}(\textcolor{keywordtype}{int}\ numSeats,\ \textcolor{keywordtype}{int}\ ballotCount);}
+\DoxyCodeLine{00066\ \ \ \ \ }
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keyword}{virtual}\ std::tuple<std::vector<Candidate*>,\ std::vector<Candidate*>>\ \mbox{\hyperlink{classVotingAlgorithm_a4394260b5926274473ff57c98935af83}{calculateWinners}}(std::vector<Ballot*>\ ballots,\ std::vector<Candidate*>\ candidates)\ =\ 0;}
+\DoxyCodeLine{00075\ \ \ \ \ }
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classVotingAlgorithm_a22c80a58aed246d7cbcdd4a1d87e31c5}{getSeats}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00088\ \ \ \ \ std::vector<Candidate*>\ \mbox{\hyperlink{classVotingAlgorithm_a7c390397afe70456bfcdda3924ec98ce}{getCandidateList}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classVotingAlgorithm_a7e1893fe46949de41b565026dff34bca}{getNumBallots}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00102\ \ \ \ \ std::vector<Candidate*>\ \mbox{\hyperlink{classVotingAlgorithm_a32a8507899a5844e6404cd9d1c812f4d}{getWinners}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00109\ \ \ \ \ std::vector<Candidate*>\ \mbox{\hyperlink{classVotingAlgorithm_a3fef7f1de7a17b59fab4f329eecc489f}{getEliminated}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00110\ \ \ \ \ }
+\DoxyCodeLine{00116\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classVotingAlgorithm_a81ca817f1693139172be466f8d1d2258}{setSeats}}(\textcolor{keywordtype}{int}\ numSeats);}
+\DoxyCodeLine{00117\ \ \ \ \ }
+\DoxyCodeLine{00123\ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \mbox{\hyperlink{classVotingAlgorithm_a19d63aad726850294c12beeb8902b5fc}{displayResults}}()\ =\ 0;}
+\DoxyCodeLine{00124\ \};}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00126\ }
+\DoxyCodeLine{00127\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ VOTINGALGORITHM\_H\_}}
+
+\end{DoxyCode}

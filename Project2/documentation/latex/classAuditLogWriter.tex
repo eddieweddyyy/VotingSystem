@@ -1,0 +1,59 @@
+\doxysection{Audit\+Log\+Writer Class Reference}
+\hypertarget{classAuditLogWriter}{}\label{classAuditLogWriter}\index{AuditLogWriter@{AuditLogWriter}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classAuditLogWriter_a9e1b9d8d9b98eebadab474e3c3edad82}\label{classAuditLogWriter_a9e1b9d8d9b98eebadab474e3c3edad82} 
+{\bfseries Audit\+Log\+Writer} ()
+\begin{DoxyCompactList}\small\item\em Construct a new Audit Log Writer object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classAuditLogWriter_a1913b444884d5a331c301e24fee94b53}{append\+Ballots}} (std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ candidate\+List)
+\begin{DoxyCompactList}\small\item\em Appends current ballot distribution for a round. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classAuditLogWriter_a2348b253ddc411f18f46807a48d0e3c0}{write\+Log}} (int seats, int num\+Candidates, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ elected\+List, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$ eliminated\+List, std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$ ballots)
+\begin{DoxyCompactList}\small\item\em Writes the audit log to a file. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAuditLogWriter_a1913b444884d5a331c301e24fee94b53}\label{classAuditLogWriter_a1913b444884d5a331c301e24fee94b53} 
+\index{AuditLogWriter@{AuditLogWriter}!appendBallots@{appendBallots}}
+\index{appendBallots@{appendBallots}!AuditLogWriter@{AuditLogWriter}}
+\doxysubsubsection{\texorpdfstring{appendBallots()}{appendBallots()}}
+{\footnotesize\ttfamily void Audit\+Log\+Writer\+::append\+Ballots (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{candidate\+List }\end{DoxyParamCaption})}
+
+
+
+Appends current ballot distribution for a round. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em candidate\+List} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classAuditLogWriter_a2348b253ddc411f18f46807a48d0e3c0}\label{classAuditLogWriter_a2348b253ddc411f18f46807a48d0e3c0} 
+\index{AuditLogWriter@{AuditLogWriter}!writeLog@{writeLog}}
+\index{writeLog@{writeLog}!AuditLogWriter@{AuditLogWriter}}
+\doxysubsubsection{\texorpdfstring{writeLog()}{writeLog()}}
+{\footnotesize\ttfamily void Audit\+Log\+Writer\+::write\+Log (\begin{DoxyParamCaption}\item[{int}]{seats,  }\item[{int}]{num\+Candidates,  }\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{elected\+List,  }\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} \texorpdfstring{$\ast$}{*} $>$}]{eliminated\+List,  }\item[{std\+::vector$<$ \mbox{\hyperlink{classBallot}{Ballot}} \texorpdfstring{$\ast$}{*} $>$}]{ballots }\end{DoxyParamCaption})}
+
+
+
+Writes the audit log to a file. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em seats} & \\
+\hline
+{\em num\+Candidates} & \\
+\hline
+{\em elected\+List} & \\
+\hline
+{\em eliminated\+List} & \\
+\hline
+{\em ballots} & \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Audit\+Log\+Writer.\+h\item 
+/home/emily/repo-\/\+Team5/\+Project2/src/Audit\+Log\+Writer.\+cpp\end{DoxyCompactItemize}

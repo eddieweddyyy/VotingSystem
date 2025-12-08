@@ -1,0 +1,58 @@
+\doxysection{Interface.\+h}
+\hypertarget{Interface_8h_source}{}\label{Interface_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/Interface.h@{/home/emily/repo-\/Team5/Project2/src/Interface.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#ifndef\ INTERFACE\_H}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#define\ INTERFACE\_H}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <QMainWindow>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <QApplication>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <QPushButton>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <QTimer>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <QPointer>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}HelpPage.h"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}MainWindow.h"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}ResultsPage.h"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}VotingPage.h"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}Input.h"{}}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}STVVoting.h"{}}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ "{}VotingAlgorithm.h"{}}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{namespace\ }Ui\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classInterface}{Interface}};}
+\DoxyCodeLine{00020\ \}}
+\DoxyCodeLine{00041\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classInterface}{Interface}}\ :\ \textcolor{keyword}{public}\ QMainWindow}
+\DoxyCodeLine{00042\ \{}
+\DoxyCodeLine{00043\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ signals:}
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{void}\ finishedVoting();}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{void}\ accessHelp();}
+\DoxyCodeLine{00048\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classInterface}{Interface}}(QWidget*\ parent\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00058\ \ \ \ \ \mbox{\hyperlink{classInterface_a19179888f29f18f1be54a3dfe98f68c0}{\string~Interface}}();}
+\DoxyCodeLine{00062\ \ \ \ \ \mbox{\hyperlink{classInput}{Input}}*\ \mbox{\hyperlink{classInterface_a2aa3c1ed32ec203c1c5a277bd32c4459}{getInput}}();}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \textcolor{keyword}{public}\ slots:}
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInterface_a214f277ba359365235bb198caac39ff5}{goToMainWindow}}();}
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInterface_aef7630c64f758ee292934fec8e0bc639}{goToResultsPage}}();}
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInterface_aebf63e5e8bcbcd3bfbd45d3d589cc363}{goToVoting}}();}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInterface_af452f60b304f1d058d7eadfb6f648250}{goToHelpPage}}();}
+\DoxyCodeLine{00084\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInterface_a1d69c82d7a61672d9ef51da4b0d3aeb2}{beginVoting}}(std::vector<std::string>\ ballotFiles,\ \textcolor{keywordtype}{bool}\ shuffleEnabled);}
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classInterface_ab9872a57fa056afa5404c03839ec56a2}{returnFromHelpPage}}();}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00090\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00094\ \ \ \ \ Ui::Interface*\ ui;}
+\DoxyCodeLine{00098\ \ \ \ \ \mbox{\hyperlink{classHelpPage}{HelpPage}}*\ helpPage;}
+\DoxyCodeLine{00102\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}*\ mainWindow;}
+\DoxyCodeLine{00106\ \ \ \ \ \mbox{\hyperlink{classResultsPage}{ResultsPage}}*\ resultsPage;}
+\DoxyCodeLine{00110\ \ \ \ \ \mbox{\hyperlink{classVotingPage}{VotingPage}}*\ votingPage;}
+\DoxyCodeLine{00114\ \ \ \ \ \mbox{\hyperlink{classInput}{Input}}*\ input;}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{int}\ lastPage;\ \textcolor{comment}{//\ 0\ =\ mainWindow,\ 1\ =\ resultsPage,\ 2\ =\ voting,\ 3\ =\ helpPage}}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00120\ \};}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00122\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

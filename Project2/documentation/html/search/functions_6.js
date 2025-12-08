@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['generateauditlog_0',['generateAuditLog',['../classSTVVoting.html#a494e37a1f863b3f9222f70e2e948b944',1,'STVVoting']]],
+  ['getballots_1',['getballots',['../classBallotFileReader.html#aada46f0f9f70c36f59dd4f20cd7d6b45',1,'BallotFileReader::getBallots()'],['../classCandidate.html#a7cf3c6b0a6fe4b142fe95d2f2b74a5a4',1,'Candidate::getBallots()'],['../classInput.html#a91dc402e443ac296b1720170ebea388f',1,'Input::getBallots()']]],
+  ['getcandidate_2',['getCandidate',['../classBallot.html#a1d5c21cfef736d63ad3a450d6fed435f',1,'Ballot']]],
+  ['getcandidatelist_3',['getCandidateList',['../classVotingAlgorithm.html#a7c390397afe70456bfcdda3924ec98ce',1,'VotingAlgorithm']]],
+  ['getcandidates_4',['getcandidates',['../classBallot.html#a1a36ce7206694e069b522b03a3c8d09f',1,'Ballot::getCandidates()'],['../classBallotFileReader.html#a73892b9facc8c131dfd006dc18653414',1,'BallotFileReader::getCandidates()'],['../classInput.html#ae9d1f48aaa931d4ec51b565c0ec6234a',1,'Input::getCandidates()']]],
+  ['getelection_5',['getElection',['../classInput.html#a83df74c0d85740df66607eb4fec2bd56',1,'Input']]],
+  ['getelectiontype_6',['getElectionType',['../classBallotFileReader.html#a7f50f63d3098e79c5dbc4df99b2698df',1,'BallotFileReader']]],
+  ['geteliminated_7',['getEliminated',['../classVotingAlgorithm.html#a3fef7f1de7a17b59fab4f329eecc489f',1,'VotingAlgorithm']]],
+  ['getid_8',['getId',['../classBallot.html#a1ff11d3400230f4837fdec904d7e66fd',1,'Ballot']]],
+  ['getinfo_9',['getInfo',['../classCandidate.html#a6ca930fd02a79a0bdc9ba311fe868bc1',1,'Candidate']]],
+  ['getinput_10',['getInput',['../classInterface.html#a2aa3c1ed32ec203c1c5a277bd32c4459',1,'Interface']]],
+  ['getinvalidballots_11',['getInvalidBallots',['../classBallotFileReader.html#abb93c7ff6f420944e531c524832ecfd4',1,'BallotFileReader']]],
+  ['getname_12',['getName',['../classCandidate.html#af862d92e21d66d74f1d5cae92937d3da',1,'Candidate']]],
+  ['getnumballots_13',['getnumballots',['../classCandidate.html#aa7205e7611acec46dbbe428161dade93',1,'Candidate::getNumBallots()'],['../classVotingAlgorithm.html#a7e1893fe46949de41b565026dff34bca',1,'VotingAlgorithm::getNumBallots()']]],
+  ['getnumseats_14',['getNumSeats',['../classBallotFileReader.html#a24ee326643762c15154f6d94184fdfff',1,'BallotFileReader']]],
+  ['getparty_15',['getParty',['../classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3',1,'Candidate']]],
+  ['getseats_16',['getseats',['../classInput.html#a6161db0746bbca1f681b5637ebe773e7',1,'Input::getSeats()'],['../classVotingAlgorithm.html#a22c80a58aed246d7cbcdd4a1d87e31c5',1,'VotingAlgorithm::getSeats()']]],
+  ['getshuffleid_17',['getShuffleId',['../classBallot.html#a3753c552bdce1ddac2d71133b9184214',1,'Ballot']]],
+  ['getwinners_18',['getWinners',['../classVotingAlgorithm.html#a32a8507899a5844e6404cd9d1c812f4d',1,'VotingAlgorithm']]],
+  ['gotohelppage_19',['goToHelpPage',['../classInterface.html#af452f60b304f1d058d7eadfb6f648250',1,'Interface']]],
+  ['gotomainwindow_20',['goToMainWindow',['../classInterface.html#a214f277ba359365235bb198caac39ff5',1,'Interface']]],
+  ['gotoresultspage_21',['goToResultsPage',['../classInterface.html#aef7630c64f758ee292934fec8e0bc639',1,'Interface']]],
+  ['gotovoting_22',['goToVoting',['../classInterface.html#aebf63e5e8bcbcd3bfbd45d3d589cc363',1,'Interface']]]
+];

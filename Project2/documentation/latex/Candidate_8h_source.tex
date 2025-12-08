@@ -1,0 +1,44 @@
+\doxysection{Candidate.\+h}
+\hypertarget{Candidate_8h_source}{}\label{Candidate_8h_source}\index{/home/emily/repo-\/Team5/Project2/src/Candidate.h@{/home/emily/repo-\/Team5/Project2/src/Candidate.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CANDIDATE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CANDIDATE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{comment}{//\ TODO:\ Doxygen\ }}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classBallot}{Ballot}};}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCandidate}{Candidate}}\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00015\ \ \ \ \ \ \ \ \ std::string\ party;}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ ballots;}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ numBallots;}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCandidate}{Candidate}}(std::string\ name,\ std::string\ party);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ std::tuple<std::string,\ std::string>\ \mbox{\hyperlink{classCandidate_a6ca930fd02a79a0bdc9ba311fe868bc1}{getInfo}}();}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classCandidate_af862d92e21d66d74f1d5cae92937d3da}{getName}}();}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classCandidate_a459c7d0c4e5708ded61d1ad33182a1e3}{getParty}}();}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classCandidate_aa7205e7611acec46dbbe428161dade93}{getNumBallots}}();}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classCandidate_aee3808828004601191829bce1ce5daa2}{addBallot}}(\mbox{\hyperlink{classBallot}{Ballot}}*\ ballot);}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ \mbox{\hyperlink{classCandidate_a7cf3c6b0a6fe4b142fe95d2f2b74a5a4}{getBallots}}();}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ std::vector<Ballot*>\ \mbox{\hyperlink{classCandidate_a9c3848020e7b7119f3dde062f175df9f}{removeBallots}}();}
+\DoxyCodeLine{00069\ \};}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
